@@ -1,9 +1,9 @@
 import React from 'react';
 import Link from 'next/link';
-import { Compass, ArrowRight } from 'lucide-react';
+import { Compass, ArrowRight, Clock } from 'lucide-react';
 import { Post } from '@/types';
 import { categories } from '@/data/categories';
-import { authors } from '@/data/authors';
+import { getAuthorForPost } from '@/data/authors';
 
 interface ArticleCardProps {
   post: Post;
@@ -20,7 +20,7 @@ const defaultCovers: Record<string, string> = {
 
 export default function ArticleCard({ post, variant = 'standard' }: ArticleCardProps) {
   const category = categories.find((c) => c.slug === post.categorySlug);
-  const author = authors.find((a) => a.id === post.authorId) || authors[0];
+  const author = getAuthorForPost(post.categorySlug, post.authorId);
   const coverImage = post.coverImage || defaultCovers[post.categorySlug] || defaultCovers['pratik-bilgiler'];
 
   if (variant === 'featured') {
@@ -43,13 +43,17 @@ export default function ArticleCard({ post, variant = 'standard' }: ArticleCardP
             {category && (
               <Link
                 href={`/kategori/${category.slug}`}
-                className="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-blue-600 text-white shadow-sm hover:bg-blue-500 transition-colors"
+                className="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-blue-600 text-white shadow-xs hover:bg-blue-500 transition-colors"
               >
                 {category.title}
               </Link>
             )}
             <span className="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-amber-500/20 text-amber-300 border border-amber-500/30">
               Öne Çıkan Rehber
+            </span>
+            <span className="text-xs text-slate-300 flex items-center gap-1">
+              <Clock className="w-3 h-3 text-blue-400" />
+              {post.readTime || '5 dk'} okuma
             </span>
           </div>
 
@@ -65,9 +69,17 @@ export default function ArticleCard({ post, variant = 'standard' }: ArticleCardP
 
           <div className="flex flex-wrap items-center justify-between gap-4 pt-3 border-t border-white/10 text-xs text-slate-300">
             <div className="flex items-center gap-2">
-              <div className="w-6 h-6 rounded-lg bg-blue-600 flex items-center justify-center text-white">
-                <Compass className="w-3.5 h-3.5" />
-              </div>
+              {author?.avatar ? (
+                <img
+                  src={author.avatar}
+                  alt={author.name}
+                  className="w-6 h-6 rounded-full object-cover ring-1 ring-white/20"
+                />
+              ) : (
+                <div className="w-6 h-6 rounded-lg bg-blue-600 flex items-center justify-center text-white">
+                  <Compass className="w-3.5 h-3.5" />
+                </div>
+              )}
               <span className="font-semibold text-slate-200">{author?.name || 'Bilgi Rotası'}</span>
             </div>
 
@@ -95,8 +107,9 @@ export default function ArticleCard({ post, variant = 'standard' }: ArticleCardP
           />
         </div>
         <div className="flex-1 min-w-0 space-y-1">
-          <div className="flex items-center gap-2 text-[11px] text-blue-600 dark:text-blue-400 font-semibold">
+          <div className="flex items-center justify-between gap-2 text-[11px] text-blue-600 dark:text-blue-400 font-semibold">
             <span>{category?.title}</span>
+            <span className="text-slate-400 font-normal">{post.readTime || '5 dk'}</span>
           </div>
           <h4 className="text-xs sm:text-sm font-semibold text-slate-900 dark:text-slate-100 group-hover:text-blue-600 dark:group-hover:text-blue-400 line-clamp-2 transition-colors">
             <Link href={`/kategori/${post.categorySlug}/${post.slug}`}>
@@ -110,7 +123,7 @@ export default function ArticleCard({ post, variant = 'standard' }: ArticleCardP
 
   if (variant === 'horizontal') {
     return (
-      <article className="group flex flex-col sm:flex-row items-stretch gap-5 sm:gap-6 p-4 sm:p-5 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 hover:border-blue-500/50 hover:shadow-xl transition-all duration-300">
+      <article className="group flex flex-col sm:flex-row gap-5 p-4 sm:p-5 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 hover:border-blue-500/50 hover:shadow-xl transition-all duration-300">
         <Link
           href={`/kategori/${post.categorySlug}/${post.slug}`}
           className="w-full sm:w-56 md:w-64 h-48 sm:h-auto shrink-0 rounded-2xl overflow-hidden relative bg-slate-100 dark:bg-slate-800 block"
@@ -124,7 +137,7 @@ export default function ArticleCard({ post, variant = 'standard' }: ArticleCardP
         </Link>
         <div className="flex-1 flex flex-col justify-between py-1 space-y-3">
           <div className="space-y-2">
-            <div className="flex items-center gap-2">
+            <div className="flex items-center justify-between gap-2">
               {category && (
                 <Link
                   href={`/kategori/${category.slug}`}
@@ -133,6 +146,10 @@ export default function ArticleCard({ post, variant = 'standard' }: ArticleCardP
                   {category.title}
                 </Link>
               )}
+              <span className="text-[11px] text-slate-400 flex items-center gap-1">
+                <Clock className="w-3 h-3 text-slate-400" />
+                {post.readTime || '5 dk'}
+              </span>
             </div>
             <h3 className="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-slate-100 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors leading-snug">
               <Link href={`/kategori/${post.categorySlug}/${post.slug}`}>
@@ -146,9 +163,17 @@ export default function ArticleCard({ post, variant = 'standard' }: ArticleCardP
 
           <div className="flex items-center justify-between pt-3 border-t border-slate-100 dark:border-slate-800/80">
             <div className="flex items-center gap-2.5">
-              <div className="w-7 h-7 rounded-lg bg-gradient-to-tr from-blue-600 to-indigo-600 flex items-center justify-center text-white shadow-2xs shrink-0">
-                <Compass className="w-4 h-4" />
-              </div>
+              {author?.avatar ? (
+                <img
+                  src={author.avatar}
+                  alt={author.name}
+                  className="w-6 h-6 rounded-full object-cover ring-1 ring-slate-200 dark:ring-slate-700"
+                />
+              ) : (
+                <div className="w-6 h-6 rounded-md bg-gradient-to-tr from-blue-600 to-indigo-600 flex items-center justify-center text-white shrink-0">
+                  <Compass className="w-3.5 h-3.5" />
+                </div>
+              )}
               <span className="text-xs font-bold text-slate-700 dark:text-slate-200">
                 {author?.name || 'Bilgi Rotası'}
               </span>
@@ -178,11 +203,17 @@ export default function ArticleCard({ post, variant = 'standard' }: ArticleCardP
         />
         {category && (
           <div className="absolute top-3 left-3">
-            <span className="text-[11px] font-bold px-2.5 py-1 rounded-lg bg-slate-900/80 backdrop-blur-md text-white shadow-xs">
+            <span className="text-[11px] font-bold px-2.5 py-1 rounded-lg bg-slate-900/80 backdrop-blur-md text-white shadow-2xs">
               {category.title}
             </span>
           </div>
         )}
+        <div className="absolute top-3 right-3">
+          <span className="text-[10px] font-medium px-2 py-0.5 rounded-md bg-slate-900/80 backdrop-blur-md text-slate-200 shadow-2xs flex items-center gap-1">
+            <Clock className="w-2.5 h-2.5 text-blue-400" />
+            {post.readTime || '5 dk'}
+          </span>
+        </div>
       </div>
 
       <div className="flex flex-col flex-1 p-5 space-y-3">
@@ -198,9 +229,17 @@ export default function ArticleCard({ post, variant = 'standard' }: ArticleCardP
 
         <div className="pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs">
           <div className="flex items-center gap-2">
-            <div className="w-6 h-6 rounded-md bg-gradient-to-tr from-blue-600 to-indigo-600 flex items-center justify-center text-white shrink-0">
-              <Compass className="w-3.5 h-3.5" />
-            </div>
+            {author?.avatar ? (
+              <img
+                src={author.avatar}
+                alt={author.name}
+                className="w-6 h-6 rounded-full object-cover ring-1 ring-slate-200 dark:ring-slate-700"
+              />
+            ) : (
+              <div className="w-6 h-6 rounded-md bg-gradient-to-tr from-blue-600 to-indigo-600 flex items-center justify-center text-white shrink-0">
+                <Compass className="w-3.5 h-3.5" />
+              </div>
+            )}
             <span className="font-semibold text-slate-700 dark:text-slate-300 truncate max-w-[130px]">
               {author?.name || 'Bilgi Rotası'}
             </span>

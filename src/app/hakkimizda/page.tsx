@@ -1,6 +1,7 @@
 import React from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { authors } from '@/data/authors';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import {
   ShieldCheck,
@@ -162,6 +163,53 @@ export default function AboutPage() {
           >
             Hesaplama Araçlarını İncele &rarr;
           </Link>
+        </div>
+      </section>
+
+      {/* Editöryal Kadro ve Uzman Yazarlar (E-E-A-T) */}
+      <section className="p-6 sm:p-8 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 space-y-6">
+        <div className="flex items-center gap-2.5">
+          <Users className="w-5 h-5 text-blue-600 dark:text-blue-400" />
+          <div>
+            <h2 className="text-lg sm:text-xl font-black text-slate-900 dark:text-white">
+              Editöryal Kadromuz ve Alan Uzmanlarımız
+            </h2>
+            <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+              İçeriklerimiz her biri kendi alanında uzman, doğrulanmış editörlerimiz tarafından araştırılır ve hazırlanır.
+            </p>
+          </div>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+          {authors.map((author) => (
+            <div
+              key={author.id}
+              className="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/70 dark:border-slate-800 space-y-3 flex flex-col justify-between"
+            >
+              <div className="space-y-3">
+                <div className="flex items-center gap-3">
+                  {author.avatar && (
+                    <img
+                      src={author.avatar}
+                      alt={author.name}
+                      className="w-12 h-12 rounded-xl object-cover ring-2 ring-blue-500/20"
+                    />
+                  )}
+                  <div>
+                    <h3 className="font-bold text-sm sm:text-base text-slate-900 dark:text-white">
+                      {author.name}
+                    </h3>
+                    <p className="text-[11px] font-semibold text-blue-600 dark:text-blue-400">
+                      {author.role}
+                    </p>
+                  </div>
+                </div>
+                <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                  {author.bio}
+                </p>
+              </div>
+            </div>
+          ))}
         </div>
       </section>
 

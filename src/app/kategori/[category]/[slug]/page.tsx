@@ -5,7 +5,7 @@ import type { Metadata } from 'next';
 import { getPostBySlug, getRelatedPosts, posts } from '@/data/posts';
 import { Post } from '@/types';
 import { getCategoryBySlug } from '@/data/categories';
-import { getAuthorById, authors } from '@/data/authors';
+import { getAuthorById, getAuthorForPost, authors } from '@/data/authors';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import TableOfContents from '@/components/TableOfContents';
 import SocialShare from '@/components/SocialShare';
@@ -147,7 +147,7 @@ export async function generateMetadata({
   }
 
   const category = getCategoryBySlug(post.categorySlug);
-  const author = getAuthorById(post.authorId || 'author-1') || authors[0];
+  const author = getAuthorForPost(post.categorySlug, post.authorId);
   const coverImage = post.coverImage || defaultCovers[post.categorySlug] || defaultCovers['pratik-bilgiler'];
   const pubDate = post.publishedAt || post.date || '2026-10-07';
   const updDate = post.updatedAt || post.date || pubDate;
@@ -196,7 +196,7 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
   }
 
   const category = getCategoryBySlug(post.categorySlug);
-  const author = getAuthorById(post.authorId || 'author-1') || authors[0];
+  const author = getAuthorForPost(post.categorySlug, post.authorId);
   const relatedPosts = getRelatedPosts(post.id, post.categorySlug, 3);
   const coverImage = post.coverImage || defaultCovers[post.categorySlug] || defaultCovers['pratik-bilgiler'];
   const pubDate = post.publishedAt || post.date || '2026-10-07';
@@ -295,6 +295,13 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
                   <div className="flex items-center gap-3">
                     {author && (
                       <div className="flex items-center gap-2.5">
+                        {author.avatar && (
+                          <img
+                            src={author.avatar}
+                            alt={author.name}
+                            className="w-9 h-9 rounded-xl object-cover ring-1 ring-blue-500/30"
+                          />
+                        )}
                         <div>
                           <p className="font-semibold text-slate-800 dark:text-slate-200">
                             {author.name}
@@ -303,6 +310,17 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
                         </div>
                       </div>
                     )}
+                  </div>
+
+                  <div className="flex flex-wrap items-center gap-3 text-xs">
+                    <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-400 border border-emerald-200/60 dark:border-emerald-800/50 font-medium">
+                      <RefreshCw className="w-3 h-3 text-emerald-500" />
+                      Son Güncelleme: {formattedUpdatedDate}
+                    </span>
+                    <span className="inline-flex items-center gap-1 text-slate-500 dark:text-slate-400">
+                      <Clock className="w-3.5 h-3.5 text-blue-500" />
+                      {post.readTime || '5 dk'} okuma
+                    </span>
                   </div>
                 </div>
               </div>
