@@ -2,6 +2,7 @@ import { Post } from '@/types';
 import { bilgirotasiPosts } from './bilgirotasi-posts';
 import { gamingNewsPosts } from './gaming-news-posts';
 import { kasim2026Makaleler } from './kasim-2026-makaleler';
+import { aralik2026Makaleler } from './aralik-2026-makaleler';
 
 const originalPosts: Post[] = [
   {
@@ -199,17 +200,17 @@ const originalPosts: Post[] = [
   {
     id: 'post-new-3',
     slug: 'valorant-van-1067-ve-tpm-2-0-hatasi-kesin-cozumu',
-    title: 'Valorant Van 1067 Hatası ve TPM 2.0 Çözümü (Windows 10 / 11)',
-    description: 'Valorant açılırken görülen Van 1067 ve Vanguard TPM 2.0 / Secure Boot hatalarında uygulanabilecek kontrol adımları.',
+    title: 'Valorant VAN 1067 Hatası Kesin Çözümü (Windows 11 TPM 2.0 ve Secure Boot - 2026)',
+    description: 'Valorant açılırken ortaya çıkan VAN 1067 hatası nasıl çözülür? BIOS üzerinden TPM 2.0 ve Secure Boot ayarlarını açma, vgc servisi ve kesin çözüm adımları.',
     categorySlug: 'oyun-donanim',
     authorId: 'author-1',
     publishedAt: '2026-10-27',
-    updatedAt: '2026-10-29',
+    updatedAt: '2026-11-30',
     readTime: '5 dk',
     featured: true,
     trending: true,
     coverImage: 'https://images.unsplash.com/photo-1542751371-adc38448a05e?w=1200&auto=format&fit=crop&q=80',
-    tags: ['Valorant', 'Van 1067', 'TPM 2.0', 'Secure Boot', 'Vanguard', 'Hata Çözümü'],
+    tags: ['Valorant', 'van 1067 hatası', 'van 1067', 'TPM 2.0', 'Secure Boot', 'Vanguard', 'Hata Çözümü'],
     sources: [
       { title: 'Riot Games VALORANT Destek', url: 'https://support-valorant.riotgames.com/hc/tr' },
       { title: 'Microsoft: Windows sürücü güncellemeleri', url: 'https://support.microsoft.com/en-us/windows/hardware/drivers/automatically-get-recommended-and-updated-hardware-drivers' }
@@ -280,17 +281,17 @@ const originalPosts: Post[] = [
   {
     id: 'post-new-4',
     slug: 'e-devlet-ikametgah-belgesi-nasil-alinir',
-    title: 'e-Devlet İkametgah (Yerleşim Yeri) Belgesi Nasıl Alınır? (Barkodlu ve Ücretsiz)',
-    description: 'e-Devlet kapısı üzerinden resmi kurumlara vermek üzere barkodlu ikametgah (yerleşim yeri ve diğer adres) belgesi alma adımları.',
+    title: 'e-Devlet İkametgah (Yerleşim Yeri) Belgesi Alma ve Barkodlu PDF İndirme (2026)',
+    description: 'e-Devlet üzerinden yerleşim yeri (ikametgah) belgesi nasıl alınır? Barkodlu belge çıkarma, kurum tipi seçimi ve ikametgah barkod numarası doğrulama adımları.',
     categorySlug: 'e-devlet-basvurular',
     authorId: 'author-1',
     publishedAt: '2026-10-25',
-    updatedAt: '2026-10-27',
-    readTime: '3 dk',
+    updatedAt: '2026-11-30',
+    readTime: '4 dk',
     featured: true,
     trending: true,
     coverImage: 'https://images.unsplash.com/photo-1450133064473-71024230f91b?w=1200&auto=format&fit=crop&q=80',
-    tags: ['e-Devlet', 'İkametgah', 'Yerleşim Yeri Belgesi', 'Barkodlu Belge', 'NVİ'],
+    tags: ['e-Devlet', 'e devlet ikametgah', 'yerleşim yeri belgesi e devlet', 'ikametgah barkod numarası nedir', 'İkametgah Belgesi', 'Barkodlu Belge', 'NVİ'],
     sources: [
       { title: 'NVİ: Nüfus kayıt örneği ve yerleşim yeri belgeleri', url: 'https://www.nvi.gov.tr/nufus-kayit-ornegi-verilmesi' },
       { title: 'NVİ: e-Doğrulamalar', url: 'https://nvi.gov.tr/e-dogrulamalar' }
@@ -1522,17 +1523,17 @@ const originalPosts: Post[] = [
   {
     id: 'post-new-17',
     slug: 'windows-dizustu-pil-sagligi-battery-report-okuma',
-    title: 'Windows Dizüstü Pil Sağlığı: Battery Report Oluşturma ve Okuma',
-    description: 'Windows’un yerleşik battery report raporunu üretme, tasarım kapasitesi ile son dolum kapasitesini karşılaştırma ve pil tüketimini inceleme adımları.',
+    title: 'Battery Report Nedir, Nasıl Alınır? Windows Dizüstü Pil Sağlığı Testi (Adım Adım)',
+    description: 'Windows’ta battery report (pil raporu) nasıl oluşturulur? CMD powercfg /batteryreport komutu, pil sağlığı yüzdesi hesaplama ve batarya ömrü analizi.',
     categorySlug: 'teknoloji-mobil',
     authorId: 'author-1',
     publishedAt: '2026-09-26',
-    updatedAt: '2026-09-28',
+    updatedAt: '2026-11-30',
     readTime: '5 dk',
     featured: false,
     trending: false,
     coverImage: 'https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=1200&auto=format&fit=crop&q=80',
-    tags: ['Windows', 'Dizüstü Bilgisayar', 'Pil Sağlığı', 'Battery Report'],
+    tags: ['Windows', 'battery report', 'Pil Sağlığı', 'Dizüstü Bilgisayar', 'powercfg', 'Batarya Testi'],
     sources: [
       { title: 'Microsoft Support: Windows’ta pil bakımı ve battery report', url: 'https://support.microsoft.com/en-au/windows/experience/power-battery/caring-for-your-battery-in-windows' }
     ],
@@ -1798,7 +1799,7 @@ const originalPosts: Post[] = [
   }
 ];
 
-export const posts: Post[] = [...kasim2026Makaleler, ...gamingNewsPosts, ...bilgirotasiPosts, ...originalPosts];
+export const posts: Post[] = [...aralik2026Makaleler, ...kasim2026Makaleler, ...gamingNewsPosts, ...bilgirotasiPosts, ...originalPosts];
 
 export function getAllPosts(): Post[] {
   return [...posts].sort(
