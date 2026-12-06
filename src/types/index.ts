@@ -31,6 +31,12 @@ export interface PostStep {
   description: string;
 }
 
+export interface PostTable {
+  caption?: string;
+  headers: string[];
+  rows: string[][];
+}
+
 export interface Post {
   id: string;
   slug: string;
@@ -58,6 +64,7 @@ export interface Post {
           paragraphs: string[];
           bullets?: string[];
           steps?: PostStep[];
+          table?: PostTable;
           callout?: {
             type: 'info' | 'warning' | 'tip';
             title: string;

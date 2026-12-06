@@ -55,6 +55,11 @@ interface NormalizedContent {
     paragraphs: string[];
     bullets?: string[];
     steps?: { title: string; description: string }[];
+    table?: {
+      caption?: string;
+      headers: string[];
+      rows: string[][];
+    };
     callout?: {
       type: 'info' | 'warning' | 'tip';
       title: string;
@@ -405,6 +410,51 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
                           </li>
                         ))}
                       </ul>
+                    )}
+
+                    {/* Reference / Comparison Table */}
+                    {section.table && section.table.headers.length > 0 && (
+                      <div className="my-5 overflow-x-auto rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-2xs">
+                        <table className="w-full text-left border-collapse text-xs sm:text-sm">
+                          {section.table.caption && (
+                            <caption className="px-4 py-2.5 text-left text-xs font-bold text-slate-600 dark:text-slate-300 bg-slate-50 dark:bg-slate-800/70 border-b border-slate-200/80 dark:border-slate-800">
+                              {section.table.caption}
+                            </caption>
+                          )}
+                          <thead>
+                            <tr className="bg-slate-100/80 dark:bg-slate-800/80 border-b border-slate-200 dark:border-slate-700">
+                              {section.table.headers.map((header, hIdx) => (
+                                <th
+                                  key={hIdx}
+                                  scope="col"
+                                  className="px-4 py-3 font-bold text-slate-900 dark:text-slate-100 whitespace-nowrap"
+                                >
+                                  {header}
+                                </th>
+                              ))}
+                            </tr>
+                          </thead>
+                          <tbody className="divide-y divide-slate-100 dark:divide-slate-800">
+                            {section.table.rows.map((row, rIdx) => (
+                              <tr
+                                key={rIdx}
+                                className="hover:bg-slate-50/70 dark:hover:bg-slate-800/40 transition-colors"
+                              >
+                                {row.map((cell, cIdx) => (
+                                  <td
+                                    key={cIdx}
+                                    className={`px-4 py-3 text-slate-700 dark:text-slate-300 leading-relaxed ${
+                                      cIdx === 0 ? 'font-semibold text-slate-900 dark:text-slate-100' : ''
+                                    }`}
+                                  >
+                                    {cell}
+                                  </td>
+                                ))}
+                              </tr>
+                            ))}
+                          </tbody>
+                        </table>
+                      </div>
                     )}
 
                     {/* Callouts (tip / warning / info) */}
