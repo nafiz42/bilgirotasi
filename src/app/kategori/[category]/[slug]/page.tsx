@@ -351,7 +351,7 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
               <TableOfContents sections={tocSections} />
 
               {/* In-Article Ad Banner #1 (Arka planda hazır) */}
-              <AdBanner type="in-article" label="Sponsorlu İçerik" />
+              <AdBanner type="in-article" label="Reklamlar" />
 
               {/* Dynamic Content Sections with Automatic Pre-H2 Ad Placement */}
               <div className="space-y-8 text-slate-800 dark:text-slate-200 leading-relaxed text-sm sm:text-base">
@@ -360,7 +360,7 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
                     
                     {/* Secondary In-Article ad before subsequent H2 headers (Arka planda hazır) */}
                     {idx === 2 && (
-                      <AdBanner type="in-article" label="Sponsorlu İçerik" />
+                      <AdBanner type="in-article" label="Reklamlar" />
                     )}
 
                     <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white pt-2 border-b border-slate-100 dark:border-slate-800/80 pb-2">
@@ -577,7 +577,7 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
               {/* Yazı Sonu Reklam Alanı (Arka planda hazır) */}
               <AdBanner
                 type="article-footer"
-                label="Sponsorlu İçerik"
+                label="Reklamlar"
               />
 
               {/* Benzer / İlgili Diğer Rehberler */}

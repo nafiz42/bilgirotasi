@@ -23,7 +23,7 @@ export default function AdBanner({
   adSlotId,
   adClient = ADS_CONFIG.adClient,
   className = '',
-  label = 'Sponsorlu İçerik'
+  label = 'Reklamlar'
 }: AdBannerProps) {
   const adRef = React.useRef<HTMLModElement | null>(null);
 
@@ -108,7 +108,7 @@ export default function AdBanner({
       return (
         <div className="w-full bg-slate-100/60 dark:bg-slate-950/40 border-b border-slate-200/40 dark:border-slate-800/40 py-1">
           <aside
-            aria-label="Sponsorlu Reklam Alanı"
+            aria-label="Reklam Alanı"
             className={`w-full max-w-5xl mx-auto px-4 py-2 ${className}`}
           >
             <div className="relative overflow-hidden rounded-xl border border-dashed border-slate-300 dark:border-slate-700/80 bg-slate-100/70 dark:bg-slate-900/60 p-3 text-center transition-colors">
@@ -130,7 +130,7 @@ export default function AdBanner({
     case 'in-article':
       return (
         <aside
-          aria-label="Makale İçi Sponsorlu İçerik"
+          aria-label="Makale İçi Reklamlar"
           className={`my-8 w-full overflow-hidden ${className}`}
         >
           <div className="rounded-xl border border-dashed border-slate-300 dark:border-slate-700/80 bg-slate-50/80 dark:bg-slate-900/60 p-4 transition-colors">
@@ -158,7 +158,7 @@ export default function AdBanner({
     case 'article-footer':
       return (
         <aside
-          aria-label="Yazı Sonu Sponsorlu Reklam"
+          aria-label="Yazı Sonu Reklamı"
           className={`w-full my-8 ${className}`}
         >
           <div className="rounded-2xl border border-dashed border-slate-300 dark:border-slate-700/80 bg-slate-50 dark:bg-slate-900/60 p-4 sm:p-5">

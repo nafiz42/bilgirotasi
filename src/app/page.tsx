@@ -140,7 +140,7 @@ export default function HomePage() {
               <React.Fragment key={post.id}>
                 <ArticleCard post={post} variant="horizontal" />
                 {idx === 5 && (
-                  <AdBanner type="article-footer" label="Sponsorlu İçerik" />
+                  <AdBanner type="article-footer" label="Reklamlar" />
                 )}
               </React.Fragment>
             ))}

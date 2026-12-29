@@ -140,7 +140,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
                   <ArticleCard post={post} variant="horizontal" />
                   {/* In-feed ad after second post (Arka planda hazır) */}
                   {idx === 1 && (
-                    <AdBanner type="in-article" label="Sponsorlu İçerik" />
+                    <AdBanner type="in-article" label="Reklamlar" />
                   )}
                 </React.Fragment>
               ))}
