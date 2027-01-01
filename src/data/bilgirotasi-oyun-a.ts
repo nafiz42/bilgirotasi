@@ -9,7 +9,7 @@ export const bilgirotasiOyunAPosts: Post[] = [
     "categorySlug": "oyun-donanim",
     "authorId": "author-1",
     "publishedAt": "2026-10-31",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2027-01-01",
     "readTime": "7 dk",
     "coverImage": "https://images.unsplash.com/photo-1614294148960-9aa740632a87?w=1200&auto=format&fit=crop&q=80",
     "tags": [
@@ -21,6 +21,20 @@ export const bilgirotasiOyunAPosts: Post[] = [
       "Konsol Komutları",
       "Oyun Performansı"
     ],
+    "sources": [
+      {
+        "title": "Dexerto: CS2’de FPS gösterme yöntemleri (İngilizce)",
+        "url": "https://dexerto.com/counter-strike-2/how-to-show-fps-in-cs2-counter-strike-2-fps-command-2274924"
+      },
+      {
+        "title": "Total CS: cl_hud_telemetry_frametime_show komutu (İngilizce)",
+        "url": "https://totalcsgo.com/commands/clhudtelemetryframetimeshow"
+      },
+      {
+        "title": "Total CS: cl_showfps komutu (İngilizce)",
+        "url": "https://totalcsgo.com/commands/clshowfps"
+      }
+    ],
     "content": {
       "lead": "Counter-Strike 2 (CS2) oynarken anlık kare hızını (FPS), ağ gecikmesini (ms/ping) ve kare süresi dalgalanmalarını takip etmek, takılma veya gecikme sorunlarının kaynağını bulmanın en hızlı yoludur. CS:GO dönemindeki net_graph 1 komutu CS2’de yerini oyun içi \"Telemetri\" menüsüne ve cl_showfps komutuna bırakmıştır. Bu rehberde konsol açmadan menüden, geliştirici konsoluyla ve Steam arayüzüyle FPS sayacını nasıl etkinleştireceğinizi, komut farklarını ve ani FPS düşüşlerini giderme yollarını adım adım bulabilirsiniz.",
       "sections": [
@@ -29,7 +43,7 @@ export const bilgirotasiOyunAPosts: Post[] = [
           "heading": "1. Yöntem: CS2 Oyun İçi Telemetri Ayarları ile FPS ve Ping Gösterme",
           "paragraphs": [
             "CS2’de herhangi bir konsol komutu yazmadan, doğrudan oyun ayarları içindeki Telemetri bölümü üzerinden hem FPS hem de ağ gecikmesi (ping, paket kaybı ve paket düzensizliği/jitter) verilerini ekranın sağ üst köşesinde gösterebilirsiniz.",
-            "Bu yöntem oyundan çıkıp tekrar girdiğinizde de sıfırlanmaz ve ekranı gereksiz teknik satırlarla doldurmadan en okunaklı görünümü sunar. Üstelik \"Koşullar Kötüyse\" seçeneğini işaretlerseniz sayaç normalde gizli kalır ve yalnızca kare süresi yükseldiğinde veya bağlantı bozulduğunda ekranda belirir."
+            "Bu yöntem ekranı gereksiz teknik satırlarla doldurmadan okunaklı bir görünüm sunar. Üstelik \"Koşullar Kötüyse\" seçeneğini işaretlerseniz sayaç normalde gizli kalır ve yalnızca kare süresi yükseldiğinde veya bağlantı bozulduğunda ekranda belirir."
           ],
           "steps": [
             {
@@ -52,7 +66,7 @@ export const bilgirotasiOyunAPosts: Post[] = [
           "callout": {
             "type": "tip",
             "title": "Neden Telemetri Menüsü Tercih Edilmeli?",
-            "message": "Konsol komutları yalnızca FPS sayısını gösterirken, Telemetri menüsü kare oluşturma süresini (ms) ve ağ jitter değerini de gösterir. Böylece takılmanın ekran kartından mı yoksa internet bağlantısından mı kaynaklandığını kolayca ayırt edebilirsiniz."
+            "message": "cl_showfps 1 yalnızca FPS sayısını gösterirken, Telemetri menüsü kare oluşturma süresini (ms) ve ağ jitter değerini de gösterir. Böylece takılmanın ekran kartından mı yoksa internet bağlantısından mı kaynaklandığını kolayca ayırt edebilirsiniz."
           }
         },
         {
@@ -80,57 +94,49 @@ export const bilgirotasiOyunAPosts: Post[] = [
             "headers": [
               "Yöntem / Komut",
               "Ekranda Gösterdiği Veri",
-              "Kalıcılık",
               "Önerilen Kullanım"
             ],
             "rows": [
               [
                 "Ayarlar > Oyun > Telemetri",
                 "FPS, kare süresi (ms), ping, paket kaybı ve jitter",
-                "Kalıcı (yeniden başlatmada korunur)",
                 "Günlük ve rekabetçi maçlarda en okunaklı ana takip paneli"
               ],
               [
                 "cl_showfps 1",
-                "Anlık FPS sayısı ve harita adı",
-                "Oturumluk (autoexec yoksa sıfırlanır)",
+                "Anlık FPS sayısı",
                 "Hızlı tek maçlık FPS kontrolü"
               ],
               [
                 "cl_showfps 2",
-                "Anlık, ortalama ve en yüksek kare süresi (ms) özeti",
-                "Oturumluk",
+                "Anlık, en düşük ve en yüksek FPS ile kare süresi",
                 "Grafik ayarı değiştirirken takılma (stutter) testi"
               ],
               [
                 "cl_hud_telemetry_frametime_show 2",
                 "Telemetri HUD üzerinde her zaman FPS + ms göstergesi",
-                "Kalıcı (config dosyasına yazılır)",
                 "Menüye girmeden konsoldan Telemetri panelini açmak"
               ],
               [
                 "cl_hud_telemetry_ping_show 2",
                 "Telemetri HUD üzerinde sabit ping (ms) bilgisi",
-                "Kalıcı (config dosyasına yazılır)",
                 "Sunucu gecikmesini maç boyunca gözlemlemek"
               ],
               [
                 "fps_max 0 / fps_max 240",
                 "Kare hızı üst sınırını kaldırır veya belirli değere sabitler",
-                "Kalıcı (autoexec önerilir)",
                 "Isınmayı kontrol etmek veya tutarlı kare süresi sağlamak"
               ],
               [
                 "Steam Oyun İçi FPS Sayacı",
                 "Yalnızca küçük, sade FPS rakamı",
-                "Tüm Steam oyunlarında kalıcı",
                 "Ekran köşesinde minimum yer kaplayan sade gösterge"
               ]
             ]
           },
           "bullets": [
             "cl_showfps 1: Ekranın sol üst köşesinde anlık FPS değerini açar; cl_showfps 0 ile kapanır.",
-            "cl_showfps 2: FPS ile birlikte son karelerin ortalama ve tepe kare süresi istatistiklerini gösterir.",
+            "cl_showfps 2: FPS’in yanında en düşük ve en yüksek FPS ile kare süresini gösterir.",
             "cl_hud_telemetry_net_misdelivery_show 2: Yukarı/aşağı yönlü paket kaybı ve ağ sapmalarını sürekli izlemenizi sağlar.",
             "fps_max 0: Oyun içi kare hızı sınırını kaldırır (örneğin fps_max 160 veya fps_max 240 ile monitörünüze uyumlu sabitleme yapabilirsiniz)."
           ]
@@ -179,7 +185,7 @@ export const bilgirotasiOyunAPosts: Post[] = [
     "faqs": [
       {
         "question": "CS2’de FPS gösterme kodu nedir?",
-        "answer": "Geliştirici konsoluna cl_showfps 1 yazarak FPS sayacını açabilir, cl_showfps 0 yazarak kapatabilirsiniz. Kalıcı ve daha okunaklı gösterim için Ayarlar > Oyun > Telemetri menüsünü veya cl_hud_telemetry_frametime_show 2 komutunu kullanabilirsiniz."
+        "answer": "Geliştirici konsoluna cl_showfps 1 yazarak FPS sayacını açabilir, cl_showfps 0 yazarak kapatabilirsiniz. Daha okunaklı gösterim için Ayarlar > Oyun > Telemetri menüsünü veya cl_hud_telemetry_frametime_show 2 komutunu kullanabilirsiniz."
       },
       {
         "question": "CS2’de net_graph 1 komutu neden çalışmıyor?",
@@ -207,7 +213,7 @@ export const bilgirotasiOyunAPosts: Post[] = [
     "categorySlug": "teknoloji-mobil",
     "authorId": "author-3",
     "publishedAt": "2026-10-31",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2027-01-01",
     "readTime": "7 dk",
     "coverImage": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=1200&auto=format&fit=crop&q=80",
     "tags": [
@@ -216,6 +222,20 @@ export const bilgirotasiOyunAPosts: Post[] = [
       "Donanım Rehberi",
       "Mobil Teknoloji",
       "Satın Alma Rehberi"
+    ],
+    "sources": [
+      {
+        "title": "Avrupa Komisyonu: Akıllı telefon ekotasarım ve enerji etiketi kuralları (İngilizce)",
+        "url": "https://energy-efficient-products.ec.europa.eu/product-list/smartphones-and-tablets_en"
+      },
+      {
+        "title": "e-Devlet Kapısı: BTK IMEI Sorgulama",
+        "url": "https://www.turkiye.gov.tr/imei-sorgulama"
+      },
+      {
+        "title": "BTK Mobil Cihaz Kayıt Sistemi (MCKS)",
+        "url": "https://www.mcks.gov.tr"
+      }
     ],
     "content": {
       "lead": "Yeni bir akıllı telefon satın alırken yalnızca kamera megapiksel sayısına veya reklamlarda öne çıkarılan tek bir özelliğe odaklanmak, birkaç ay sonra depolama doluluğu, pil çabuk bitmesi veya ekran parlaklığı yetersizliği gibi sorunlarla karşılaşmanıza yol açabilir. Uzun yıllar sorunsuz kullanacağınız bir modeli seçmek için ekran, işlemci, bellek standardı, kamera optiği, garanti türü ve yazılım güncelleme ömrünü bir bütün olarak değerlendirmelisiniz.",
@@ -279,7 +299,7 @@ export const bilgirotasiOyunAPosts: Post[] = [
           "callout": {
             "type": "warning",
             "title": "128 GB Depolama Yeterli mi?",
-            "message": "Çoğu yeni telefonda hafıza kartı (microSD) yuvası bulunmamaktadır. İşletim sistemi ve temel uygulamalar tek başına 35–45 GB yer kaplar; yüksek çözünürlüklü fotoğraf/video çekiyorsanız ve telefonu 3 yıldan uzun kullanmayı planlıyorsanız en az 256 GB depolama seçmeniz önerilir."
+            "message": "Çoğu yeni telefonda hafıza kartı (microSD) yuvası bulunmamaktadır. İşletim sistemi ve hazır gelen uygulamalar bu alanın bir bölümünü baştan doldurur; yüksek çözünürlüklü fotoğraf/video çekiyorsanız ve telefonu 3 yıldan uzun kullanmayı planlıyorsanız en az 256 GB depolama seçmeniz önerilir."
           }
         },
         {
@@ -309,7 +329,7 @@ export const bilgirotasiOyunAPosts: Post[] = [
           "heading": "4. Batarya, Şarj Protokolü, Yazılım Desteği ve Türkiye Garanti Kontrolü",
           "paragraphs": [
             "5000 mAh batarya kapasitesi günümüz Android telefonlarında tam gün kullanım için standart kabul edilirken, yeni nesil silikon-karbon (Si/C) bataryalı modellerde 5500–6000 mAh kapasitelere ince gövdede ulaşılabilmektedir. Kutu içeriğinden şarj adaptörünün çıkıp çıkmadığını ve cihazın evrensel USB-PD / PPS hızlı şarj standartlarını destekleyip desteklemediğini kontrol etmek ek adaptör masrafını önler.",
-            "Üreticinin verdiği işletim sistemi ve güvenlik güncellemesi sözü (örneğin 4 ila 7 yıl güncelleme desteği), telefonun hem mobil bankacılık uygulamalarıyla uyumluluğunu hem de ikinci el değerini korur. Satın alma aşamasında cihazın IP67/IP68 toz-su dayanıklılığına, eSIM/NFC desteğine ve Türkiye’de resmi distribütör garantili ile e-Devlet IMEI kayıtlı olup olmadığına mutlaka bakın."
+            "Üreticinin verdiği güncelleme sözü, telefonun güvenliğini ve uygulama uyumluluğunu doğrudan etkiler. Karşılaştırma için AB kuralları iyi bir ölçüttür: 20 Haziran 2025’ten sonra AB’de piyasaya çıkan telefonlarda, modelin satışı bittikten sonra en az 5 yıl işletim sistemi güncellemesi ve 800 şarj döngüsünden sonra kapasitesinin en az %80’ini koruyan batarya şartı aranıyor. Bu kurallar Türkiye’deki satışlar için bir garanti değildir, ancak aynı modelin AB enerji etiketinden dayanıklılık ve onarılabilirlik notunu görebilirsiniz. Ayrıca IP67/IP68 dayanıklılığına, eSIM/NFC desteğine ve cihazın IMEI kaydına bakın. IMEI numarasını *#06# tuşlayarak öğrenip e-Devlet’teki BTK IMEI Sorgulama hizmetinden cihazın yasal yolla ithal edilip edilmediğini ve kayıp/çalıntı kaydını kontrol edebilirsiniz."
           ]
         }
       ]
@@ -333,7 +353,7 @@ export const bilgirotasiOyunAPosts: Post[] = [
       },
       {
         "question": "Distribütör garantili telefon ile ithalatçı garantili cihaz arasındaki fark nedir?",
-        "answer": "Distribütör garantili cihazlar markanın Türkiye’deki yetkili servis ağında orijinal parçalarla işlem görürken, ithalatçı garantili cihazlarda servis hizmeti yalnızca ithalatçı firmanın anlaşmalı servisleriyle sınırlıdır. Ayrıca satın alma sonrası faturadaki IMEI numarasını e-Devlet üzerinden doğrulamanız önerilir."
+        "answer": "Distribütör garantisinde garanti belgesini markanın Türkiye’deki yetkili distribütörü, ithalatçı garantisinde ise cihazı getiren firma verir. Bu yüzden ithalatçı garantili bir telefonda hangi servisin hizmet vereceğini satın almadan önce sorun ve garanti belgesindeki unvanı kontrol edin. Her iki durumda da IMEI numarasını e-Devlet üzerinden doğrulayın."
       }
     ]
   },
@@ -345,7 +365,7 @@ export const bilgirotasiOyunAPosts: Post[] = [
     "categorySlug": "oyun-donanim",
     "authorId": "author-1",
     "publishedAt": "2026-10-31",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2027-01-01",
     "readTime": "7 dk",
     "coverImage": "https://images.unsplash.com/photo-1625805866449-3589fe3f71a3?w=1200&auto=format&fit=crop&q=80",
     "tags": [
@@ -355,6 +375,20 @@ export const bilgirotasiOyunAPosts: Post[] = [
       "FPS Oyunları",
       "Source 2"
     ],
+    "sources": [
+      {
+        "title": "Steam: Counter-Strike 2 mağaza sayfası",
+        "url": "https://store.steampowered.com/app/730/CounterStrike_2/"
+      },
+      {
+        "title": "NeuralBoost: Oyun dosyalarından CS2 ekonomi değerleri (İngilizce, 28 Aralık 2026)",
+        "url": "https://neuralboost.gg/blog/cs2-economy-what-valve-publishes-about-round-money"
+      },
+      {
+        "title": "CS2Central: Premier açma şartları, sezonlar ve harita seçimi (İngilizce, 27 Aralık 2026)",
+        "url": "https://cs2central.gg/blog/cs2-premier-rank-up-guide/"
+      }
+    ],
     "content": {
       "lead": "Counter-Strike 2 (CS2), Valve tarafından Source 2 oyun motoruyla geliştirilen ve CS:GO’nun yerini alan ücretsiz, taktiksel birinci şahıs nişancı (FPS) oyunudur. Beşer kişilik iki takımın (Terörist ve Anti-Terörist) tur bazlı hedefler için mücadele ettiği oyunda yalnızca hızlı nişan almak değil; takım ekonomisini yönetmek, harita kontrolü kurmak, alt-tick (sub-tick) zamanlamasına uyum sağlamak ve duman fiziğini doğru kullanmak da galibiyeti belirler.",
       "sections": [
@@ -363,7 +397,7 @@ export const bilgirotasiOyunAPosts: Post[] = [
           "heading": "1. CS2’nin Temel Mantığı: MR12 Tur Sistemi ve Görevler",
           "paragraphs": [
             "CS2’de standart rekabetçi maçlar MR12 (devre başına 12 tur) formatında oynanır. Her yarıya 800 dolar bütçeyle tabanca turunda (pistol round) başlanır; 12 tur tamamlandığında takımlar taraf değiştirir ve toplamda 13 tura ilk ulaşan takım maçı kazanır. Premier modunda maç 12–12 berabere biterse uzatma turlarına geçilir.",
-            "Bomba imha haritalarında hücum tarafının (T) amacı A veya B bomba alanlarından birine C4 kurup patlamasını sağlamak, savunma tarafının (CT) amacı ise süreyi eritmek, rakibi etkisiz hâle getirmek veya kurulan bombayı imha etmektir (defuse). Tur kaybedilse dahi bomba kurulduğunda T takımındaki her oyuncu 800 dolar ek kurma bonusu alır."
+            "Bomba imha haritalarında hücum tarafının (T) amacı A veya B bomba alanlarından birine C4 kurup patlamasını sağlamak, savunma tarafının (CT) amacı ise süreyi eritmek, rakibi etkisiz hâle getirmek veya kurulan bombayı imha etmektir (defuse). Bombayı kuran oyuncu 300 dolar alır. Bomba kurulduğu halde tur kaybedilirse T takımındaki her oyuncuya kayıp bonusuna ek 600 dolar verilir; bu tutar Mayıs 2024’e kadar 800 dolardı."
           ],
           "bullets": [
             "İmha Kiti (Defuse Kit): Bomba imha süresini 10 saniyeden 5 saniyeye düşürür; savunma tarafında en az 2–3 oyuncuda bulunması kritik önem taşır.",
@@ -376,7 +410,7 @@ export const bilgirotasiOyunAPosts: Post[] = [
           "heading": "2. Source 2 Yenilikleri: Sub-Tick Mimarisi, Hacimsel Duman ve Teçhizat",
           "paragraphs": [
             "CS2’nin altyapısındaki en büyük teknik değişim alt-tick (sub-tick) sunucu mimarisidir. Eski CS:GO’da sunucu oyuncu hamlelerini yalnızca belirli tick aralıklarında işlerken, CS2’de ateş etme, zıplama ve bomba fırlatma eylemleri gerçekleştiği tam zaman damgasıyla hesaplanır; bu sayede duman atış çizgileri (lineup) tüm sunucularda tutarlı çalışır.",
-            "Oynanışı en çok dönüştüren yenilik ise dinamik hacimsel duman bombalarıdır (volumetric smokes). Artık dumanlar kapalı koridorların ve kapı boşluklarının şeklini doğal biçimde doldurur. Mermiler dumanın içinde kısa süreli görüş delikleri açar; el bombası (HE grenade) patladığında ise duman bulutunu birkaç saniyeliğine tamamen dağıtarak karşı tarafa sürpriz görüş hattı oluşturur.",
+            "Oynanışı en çok dönüştüren yenilik ise dinamik hacimsel duman bombalarıdır (volumetric smokes). Artık dumanlar kapalı koridorların ve kapı boşluklarının şeklini doğal biçimde doldurur. Mermiler dumanın içinde kısa süreli görüş delikleri açar; el bombası (HE grenade) patladığında ise duman bulutunu kısa süreliğine dağıtarak karşı tarafa sürpriz görüş hattı oluşturur.",
             "Ayrıca satın alma menüsü \"Teçhizat\" (Loadout) sistemine geçmiştir: Maça girmeden önce 5 tabanca, 5 orta seviye silah (SMG/pompalı) ve 5 tüfek seçerek kendi menünüzü kurarsınız; böylece M4A4 ve M4A1-S’i aynı maçta seçebilirsiniz."
           ],
           "callout": {
@@ -402,8 +436,8 @@ export const bilgirotasiOyunAPosts: Post[] = [
             "rows": [
               [
                 "Premier Modu (5v5)",
-                "MR12 + Harita Seçme/Yasaklama",
-                "Global CS Derecesi puanı ve seçkin (Prime) hesap gerektirir",
+                "MR12 + takımların harita seçimi (yasaklama yok)",
+                "CS Derecesi verir; Prime hesap ve 10. profil seviyesi gerektirir",
                 "Haritaları ve takım iletişimini bilen rekabetçi oyuncular"
               ],
               [
@@ -426,7 +460,7 @@ export const bilgirotasiOyunAPosts: Post[] = [
               ],
               [
                 "Tam Alım (Full Buy)",
-                "T: ~3.700–4.700 $ / CT: ~4.500–5.500 $",
+                "T: ~4.300–4.700 $ / CT: ~5.000 $",
                 "Ana tüfek (AK-47 / M4), zırh+kask, tam bomba seti ve imha kiti",
                 "Takımın tüm üyeleri aynı anda tam donanım alabildiğinde"
               ],
@@ -454,7 +488,7 @@ export const bilgirotasiOyunAPosts: Post[] = [
           "steps": [
             {
               "title": "1. Adım: Takımla Senkronize Alım Yapın",
-              "description": "Satın alma ekranının sol üstündeki takım arkadaşlarının parasını ve \"Sonraki Tur En Az Gelir\" satırını okuyun; takım eko yapıyorsa tek başınıza tüfek almayın."
+              "description": "Satın alma ekranında takım arkadaşlarınızın parasını ve sonraki turda elinize geçecek en düşük tutarı okuyun; takım eko yapıyorsa tek başınıza tüfek almayın."
             },
             {
               "title": "2. Adım: Counter-Strafing ve Nişangâh Yerleştirme Çalışın",
@@ -471,7 +505,7 @@ export const bilgirotasiOyunAPosts: Post[] = [
     "faqs": [
       {
         "question": "Counter-Strike 2 ücretsiz mi, Seçkin (Prime) hesap nedir?",
-        "answer": "CS2 Steam üzerinden ücretsiz indirilebilir ve oynanabilir. Ancak Premier dereceli moduna girmek, CS Derecesi puanı kazanmak ve haftalık eşya düşürme paketlerinden yararlanmak için Seçkin (Prime) durum yükseltmesi gerekir."
+        "answer": "CS2 Steam üzerinden ücretsiz indirilebilir ve oynanabilir. Ancak Premier dereceli moduna girmek, CS Derecesi puanı kazanmak ve haftalık eşya düşürme paketlerinden yararlanmak için Prime durum yükseltmesi gerekir. Premier için ayrıca 10. profil seviyesine ulaşmalısınız; Prime olmayan hesaplar profil seviyesi için XP kazanmaz."
       },
       {
         "question": "CS2’de bir rekabetçi maç kaç tur sürer?",
@@ -487,7 +521,7 @@ export const bilgirotasiOyunAPosts: Post[] = [
       },
       {
         "question": "CS2’de duman bombası (smoke) el bombasıyla nasıl dağıtılır?",
-        "answer": "Aktif bir duman bulutunun içine veya kenarına el bombası (HE grenade) atıldığında patlama dumanı yaklaşık 3–4 saniyeliğine dağıtır. Mermiler de kısa süreli küçük görüş delikleri açabilir."
+        "answer": "Aktif bir duman bulutunun içine veya kenarına el bombası (HE grenade) atıldığında patlama dumanı kısa süreliğine dağıtır. Mermiler de kısa süreli küçük görüş delikleri açabilir."
       }
     ]
   },

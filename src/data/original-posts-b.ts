@@ -516,7 +516,7 @@ export const originalPostsB: Post[] = [
     "categorySlug": "pratik-bilgiler",
     "authorId": "author-3",
     "publishedAt": "2026-10-05",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2027-01-01",
     "readTime": "6 dk",
     "featured": true,
     "trending": false,
@@ -527,6 +527,24 @@ export const originalPostsB: Post[] = [
       "Leke Çıkarma",
       "Ev Yaşam",
       "Kumaş Bakımı"
+    ],
+    "sources": [
+      {
+        "title": "New Mexico State University: Removing Clothing Stains (İngilizce)",
+        "url": "https://pubs.nmsu.edu/_c/C502/"
+      },
+      {
+        "title": "Texas A&M AgriLife Extension: Quick Stain Removal Guide (İngilizce, PDF)",
+        "url": "https://agrilifeextension.tamu.edu/wp-content/uploads/2025/04/Quick-Stain-Removal-Guide.pdf"
+      },
+      {
+        "title": "New Jersey Sağlık Bakanlığı: Temizlik ürünlerini karıştırma uyarısı (İngilizce, PDF)",
+        "url": "https://www.nj.gov/health/workplacehealthandsafety/occupational-health-surveillance/Hazard_Alert-Mixing-Cleaners.pdf"
+      },
+      {
+        "title": "Alabama Halk Sağlığı Dairesi: Don’t Mix Household Chemicals (İngilizce)",
+        "url": "https://www.alabamapublichealth.gov/blog/2025/10/chemicals.html"
+      }
     ],
     "content": {
       "lead": "Kıyafetlere, koltuk döşemelerine veya halıya dökülen yağ, kahve, çay, kan ya da tükenmez kalem mürekkebi; yanlış ilk müdahale yapıldığında kumaş liflerine kalıcı olarak sabitlenir. Lekenin kimyasal yapısına uygun su sıcaklığını ve doğru çözücüyü seçmek, hem kumaş rengini korur hem de pahalı temizlik ürünlerine gerek kalmadan sonuç almanızı sağlar.",
@@ -574,19 +592,19 @@ export const originalPostsB: Post[] = [
                 "Çimen ve Klorofil",
                 "Soğuk veya ılık su",
                 "Alkol/kolonya ile pigmenti çözün veya enzimli sıvı deterjanla 20 dakika ön bekletme yapın",
-                "Amonyaklı ürünler yeşil pigmenti bazı pamuklularda sabitleyebilir"
+                "İlk denemede sıcak su ve kurutma makinesi kullanmayın; ısı lekeyi sabitler"
               ],
               [
                 "Sarı Ter ve Deodorant",
                 "Ilık su",
                 "Karbonat + ılık su + birkaç damla oksijenli su (veya beyaz sirke) macununu 30 dk bekletin",
-                "Klorlu çamaşır suyu deodorant alüminyumuyla tepkimeye girip sarılığı koyulaştırır"
+                "Klorlu çamaşır suyu kullanmayın; oksijenli su ile sirkeyi aynı karışımda birleştirmeyin"
               ],
               [
                 "Nar, Vişne, Kırmızı Meyve",
                 "Soğuk su",
                 "Hemen soğuk suyla tersinden akıtın; limon suyu veya seyreltilmiş beyaz sirkeyle tamponlayın",
-                "Kalıp alkali sabun bazı meyve pigmentlerini mavi-mora çevirip sabitleyebilir"
+                "Leke çıkmadan kurutma makinesine veya ütüye vermeyin"
               ]
             ]
           }
@@ -629,13 +647,13 @@ export const originalPostsB: Post[] = [
           "id": "kimyasal-guvenlik",
           "heading": "4. Evde Temizlik Yaparken Hayati Kimyasal Güvenlik Kuralları",
           "paragraphs": [
-            "Leke veya banyo/mutfak temizliğinde daha güçlü sonuç almak düşüncesiyle farklı temizlik ürünlerini aynı kovada veya yüzeyde karıştırmak, evde en sık yaşanan kimyasal zehirlenme nedenidir. Özellikle sodyum hipoklorit içeren çamaşır suyu ile asidik veya amonyaklı maddelerin teması saniyeler içinde ağır solunum tahrişine yol açan gazlar üretir.",
+            "Leke veya banyo/mutfak temizliğinde daha güçlü sonuç almak düşüncesiyle farklı temizlik ürünlerini aynı kovada veya yüzeyde karıştırmak, evde ciddi zehirlenmelere yol açabilir. Özellikle sodyum hipoklorit içeren çamaşır suyu ile asidik veya amonyaklı maddelerin teması saniyeler içinde ağır solunum tahrişine yol açan gazlar üretir.",
             "Çamaşır suyu kullanılan bir yüzeye hemen ardından kireç çözücü, tuz ruhu veya sirke dökmek de aynı tehlikeli tepkimeyi başlatır; farklı bir ürüne geçmeden önce yüzeyi bol suyla durulayıp alanı havalandırmak zorunludur."
           ],
           "callout": {
             "type": "warning",
             "title": "Çamaşır Suyunu Asla Tuz Ruhu, Sirke veya Amonyakla Karıştırmayın",
-            "message": "Çamaşır suyu (sodyum hipoklorit) + tuz ruhu, kireç çözücü veya sirke birleştiğinde zehirli klor gazı; çamaşır suyu + amonyak birleştiğinde ise zehirli kloramin gazı açığa çıkar. Kapalı banyolarda bu karışımlar ciddi solunum yetmezliğine yol açabilir. Temizlik sırasında mutlaka pencereyi açın, eldiven takın ve ürünleri her zaman tek başına kullanın."
+            "message": "Çamaşır suyu (sodyum hipoklorit) + tuz ruhu, kireç çözücü veya sirke birleştiğinde zehirli klor gazı; çamaşır suyu + amonyak birleştiğinde ise zehirli kloramin gazı açığa çıkar. Çamaşır suyunu kolonya veya izopropil alkolle de karıştırmayın; bu karışım kloroform oluşturabilir. Oksijenli su ile sirkenin karışımı da gözü, cildi ve akciğeri tahriş eden perasetik asit oluşturur. Kapalı banyolarda bu karışımlar ciddi solunum yetmezliğine yol açabilir. Temizlik sırasında mutlaka pencereyi açın, eldiven takın ve ürünleri her zaman tek başına kullanın."
           }
         }
       ]
@@ -643,7 +661,7 @@ export const originalPostsB: Post[] = [
     "faqs": [
       {
         "question": "Sarı ter ve deodorant lekeleri beyaz tişörtlerden nasıl çıkar?",
-        "answer": "Sarı koltuk altı lekelerinde klorlu çamaşır suyu kullanmak deodorant içindeki alüminyum bileşikleriyle tepkimeye girerek sararmayı kalıcı hale getirir. Bunun yerine 2 yemek kaşığı karbonat, 1 yemek kaşığı ılık su ve birkaç damla oksijenli suyla hazırlanan macunu lekeye sürüp 30 dakika beklettikten sonra makinede yıkayın."
+        "answer": "2 yemek kaşığı karbonat, 1 yemek kaşığı ılık su ve birkaç damla oksijenli suyla macun hazırlayın. Önce görünmeyen bir yerde deneyin, lekeye sürüp 30 dakika bekletin ve makinede yıkayın. Leke çıkmadan kurutma makinesine vermeyin; ısı lekeyi sabitler."
       },
       {
         "question": "Kan lekesi sıcak suyla mı soğuk suyla mı yıkanmalı?",
@@ -667,11 +685,11 @@ export const originalPostsB: Post[] = [
     "id": "post-14",
     "slug": "elektrik-faturasini-dusurmenin-etkili-10-yolu",
     "title": "Elektrik Faturasını Düşürmenin ve Evde Enerji Tasarrufunun Etkili Yolları",
-    "description": "Evde en çok elektrik harcayan cihazlar hangileri? Buzdolabı, çamaşır/bulaşık makinesi, klima ve aydınlatmada faturayı %25’e kadar düşüren pratik yöntemler.",
+    "description": "Evde en çok elektrik harcayan cihazlar, 2027’deki 3.000 kWh yıllık tüketim sınırı, üç zamanlı tarife ve faturayı düşüren pratik yöntemler.",
     "categorySlug": "pratik-bilgiler",
     "authorId": "author-3",
     "publishedAt": "2026-10-05",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2027-01-01",
     "readTime": "7 dk",
     "featured": false,
     "trending": true,
@@ -683,6 +701,28 @@ export const originalPostsB: Post[] = [
       "Pratik Bilgiler",
       "kWh Hesaplama"
     ],
+    "sources": [
+      {
+        "title": "CNBC-e: 1 Ocak 2027’de elektrikte yeni tüketim sınırı (29 Aralık 2026)",
+        "url": "https://www.cnbce.com/haberler/elektrik-faturalarinda-1-ocakta-yeni-donem-65-milyon-abone-icin-ne-degisecek-g45024"
+      },
+      {
+        "title": "Gazelektrik: Tek zamanlı ve üç zamanlı tarife saatleri",
+        "url": "https://gazelektrik.com/faydali-bilgiler/hangi-tarife"
+      },
+      {
+        "title": "ENERGY STAR: Çamaşır makinesi kullanım önerileri (İngilizce)",
+        "url": "https://www.energystar.gov/products/clothes_washers"
+      },
+      {
+        "title": "ENERGY STAR: Buzdolabı kullanım önerileri (İngilizce)",
+        "url": "https://www.energystar.gov/products/refrigerators"
+      },
+      {
+        "title": "Avrupa Komisyonu: Bulaşık makinesi enerji etiketi ve ipuçları (İngilizce)",
+        "url": "https://energy-efficient-products.ec.europa.eu/product-list/household-dishwashers_en"
+      }
+    ],
     "content": {
       "lead": "Ev bütçesindeki sabit kalemlerden biri olan elektrik faturasını düşürmek için yaşam konforundan ödün vermeye gerek yoktur. Hanelerdeki toplam tüketimin büyük bölümünü oluşturan soğutma, su ısıtma, rezistanslı mutfak aletleri ve bekleme (standby) güç kayıplarını ölçerek yönettiğinizde aylık kWh kullanımını belirgin biçimde aşağı çekebilirsiniz.",
       "sections": [
@@ -690,7 +730,7 @@ export const originalPostsB: Post[] = [
           "id": "cihaz-kwh-tablosu",
           "heading": "1. Ev Aletlerinin Yaklaşık kWh Tüketim Karşılaştırması",
           "paragraphs": [
-            "Tasarrufa doğru yerden başlamak için hangi cihazın faturada ne kadar pay tuttuğunu bilmek gerekir. Kısa süre çalışan ama 2000 Watt üstü güç çeken rezistanslı aletlerle, düşük güçte fakat 7/24 çalışan buzdolabı gibi cihazlar toplam tüketimde farklı ağırlıklara sahiptir. Aşağıdaki tablo standart bir 3–4 kişilik hane için ortalama referans değerleri gösterir."
+            "Tasarrufa doğru yerden başlamak için hangi cihazın faturada ne kadar pay tuttuğunu bilmek gerekir. Kısa süre çalışan ama 2000 Watt üstü güç çeken rezistanslı aletlerle, düşük güçte fakat 7/24 çalışan buzdolabı gibi cihazlar toplam tüketimde farklı ağırlıklara sahiptir. Aşağıdaki tablo örnek kullanım sürelerine göre hesaplanmış yaklaşık değerleri gösterir; kendi cihazınızın gerçek değeri için enerji etiketine bakın."
           ],
           "table": {
             "caption": "Yaygın Ev Aletlerinin Ortalama Güç ve Aylık Elektrik (kWh) Tüketimleri",
@@ -727,7 +767,7 @@ export const originalPostsB: Post[] = [
                 "Inverter Klima (12.000 BTU)",
                 "700–1300 W (yüke göre)",
                 "Günde 5 saat (yaz/kış)",
-                "90–160 kWh",
+                "105–195 kWh",
                 "Yazın 25–26°C, kışın 20–22°C sabit ayar ve aylık filtre temizliği"
               ],
               [
@@ -772,14 +812,14 @@ export const originalPostsB: Post[] = [
           "id": "beyaz-esya-ve-isitma",
           "heading": "2. Beyaz Eşya, Klima ve Mutfak Kullanımında 10 Etkili Tasarruf Yöntemi",
           "paragraphs": [
-            "Çamaşır ve bulaşık makinelerinde harcanan elektriğin yaklaşık yüzde 80–85’i motoru döndürmeye değil suyu ısıtmaya gider. Benzer biçimde elektrikli su ısıtıcılarında rezistans üzerinde biriken kireç tabakası ısı transferini düşürerek kaynama süresini ve tüketimi uzatır. Günlük rutinde uygulayabileceğiniz en yüksek getirili 10 alışkanlık şunlardır:"
+            "Çamaşır ve bulaşık makinelerinde harcanan elektriğin büyük bölümü motoru döndürmeye değil suyu ısıtmaya gider; ENERGY STAR bu payı çamaşır makinesi için yaklaşık yüzde 90 olarak veriyor. Benzer biçimde elektrikli su ısıtıcılarında rezistans üzerinde biriken kireç tabakası ısı transferini düşürerek kaynama süresini ve tüketimi uzatır. Günlük rutinde uygulayabileceğiniz en yüksek getirili 10 alışkanlık şunlardır:"
           ],
           "bullets": [
-            "1. Buzdolabını ideal derecede tutun: Soğutucuyu +4°C veya +5°C, dondurucuyu -18°C ayarında kullanın; gereksiz her 1 derecelik daha soğuk ayar tüketimi yaklaşık yüzde 5 artırır.",
+            "1. Buzdolabını ideal derecede tutun: Soğutucuyu +4°C veya +5°C, dondurucuyu -18°C ayarında kullanın; gereğinden soğuk ayar tüketimi artırır.",
             "2. Buzdolabı konumunu ve kapı lastiğini kontrol edin: Fırın, kalorifer veya doğrudan güneş ışığı yanına koymayın; arka duvarla arasında 5–10 cm hava boşluğu bırakın ve kağıt testiyle kapı fitilinin sızdırmadığını doğrulayın.",
-            "3. Çamaşırda 30–40°C programları tercih edin: Çok kirli olmayan günlük çamaşırları 60°C yerine 30–40°C’de yıkamak elektrik tüketimini neredeyse yarıya indirir.",
-            "4. Bulaşık makinesinde Eco modunu kullanın: Eco programı daha uzun sürse de suyu daha düşük sıcaklıkta ısıtıp ıslatma süresini uzattığı için hızlı/yoğun programlara göre yüzde 20–30 daha az enerji ve su tüketir.",
-            "5. Makineleri tam kapasiteyle çalıştırın: Yarım dolu makine, tam dolu makinenin neredeyse yüzde 80’i kadar enerji tüketir.",
+            "3. Çamaşırda 30–40°C programları tercih edin: Çok kirli olmayan günlük çamaşırları 60°C yerine 30–40°C’de yıkamak, suyu ısıtmak için harcanan elektriği belirgin biçimde azaltır.",
+            "4. Bulaşık makinesinde Eco modunu kullanın: Eco programı daha uzun sürse de suyu daha düşük sıcaklıkta ısıtıp ıslatma süresini uzattığı için hızlı/yoğun programlara göre genellikle daha az enerji tüketir.",
+            "5. Makineleri tam kapasiteyle çalıştırın: Çamaşır makinesi yarım doluyken de tam dolu haline yakın enerji harcar.",
             "6. Kettle ve çaycıda yalnızca ihtiyaç kadar su kaynatın: İki bardak çay için 1,5 litre su kaynatmak harcanan enerjiyi üç-dört katına çıkarır; rezistans kirecini ayda bir sirke/limon tuzuyla temizleyin.",
             "7. Klima sıcaklığını kademeli ve makul tutun: Yazın 25–26°C, kışın 20–22°C ayarı hem konforlu hem ekonomiktir; iç ünite toz filtrelerini ayda bir yıkamak hava akışını açarak kompresör yükünü düşürür.",
             "8. Fırında ön ısıtmayı kısa tutun ve kapağı gereksiz açmayın: Kapak her açıldığında içerideki sıcaklığın önemli bölümü kaçar ve rezistans yeniden tam güçte devreye girer.",
@@ -791,8 +831,8 @@ export const originalPostsB: Post[] = [
           "id": "uc-zamanli-tarife-ve-kademe",
           "heading": "3. Üç Zamanlı Tarife Saat Dilimleri ve Kademeli Mesken Sınırı",
           "paragraphs": [
-            "Türkiye’de mesken elektrik aboneleri varsayılan olarak tek zamanlı kademeli tarifededir. Bu tarifede günlük ortalama 8 kWh (aylık yaklaşık 240 kWh) tüketim sınırının altındaki kısım düşük kademeden, bu eşiğin üzerindeki kullanım ise yüksek kademeden ücretlendirilir. Dolayısıyla tüketimi 240 kWh eşiğinin altında veya yakında tutmak faturada oransal olarak en büyük farkı yaratır.",
-            "Akıllı (elektronik çok zamanlı) sayaca sahip haneler isterlerse üç zamanlı tarifeye geçebilir. Üç zamanlı tarifede gün üç fiyat dilimine ayrılır: Gündüz (06:00–17:00) standart birim fiyat, Puant (17:00–22:00) en yüksek birim fiyat ve Gece (22:00–06:00) en ekonomik birim fiyattır. Çamaşır, bulaşık, kurutma makinesi, elektrikli termosifon veya evde araç şarjı gibi ağır yükleri 22:00 sonrasına kaydırabiliyorsanız üç zamanlı tarife belirgin avantaj sunar; buna karşılık akşam 17:00–22:00 arasında fırın, klima ve elektrikli ısıtıcıyı yoğun kullanan hanelerde faturayı yükseltebilir."
+            "Türkiye’de mesken aboneleri varsayılan olarak tek zamanlı kademeli tarifededir. Günlük ortalama 8 kWh’e (30 günde 240 kWh) kadar olan tüketim düşük kademeden, üzeri yüksek kademeden ücretlendirilir. 2027’de ikinci bir eşik daha önemli hale geldi: 1 Ocak 2027’den itibaren yıllık 3.000 kWh’i (ayda ortalama 250 kWh) aşan mesken aboneleri devlet destekli tarifeden çıkıyor ve maliyete göre değişen tarifeye geçiyor. Bu sınır 2026’da 4.000 kWh’ti.",
+            "Geçiş, sınırın aşıldığı ayı izleyen üçüncü ayın ilk günü başlıyor. 2026 tüketimi de hesaba katılıyor: Sınırı Ekim 2026’da aşan abone 1 Ocak 2027’de, Aralık 2026’da aşan 1 Mart 2027’de yeni tarifeye geçiyor. Yaşam destek cihazına bağımlı aboneler ile şehit aileleri ve gaziler kapsam dışında. Faturanızdaki yıllık tüketim bilgisini kontrol edin. Öte yandan elektronik sayaca sahip haneler isterlerse üç zamanlı tarifeye geçebilir. Üç zamanlı tarifede gün üç fiyat dilimine ayrılır: Gündüz (06:00–17:00) standart birim fiyat, Puant (17:00–22:00) en yüksek birim fiyat ve Gece (22:00–06:00) en ekonomik birim fiyattır. Çamaşır, bulaşık, kurutma makinesi, elektrikli termosifon veya evde araç şarjı gibi ağır yükleri 22:00 sonrasına kaydırabiliyorsanız üç zamanlı tarife belirgin avantaj sunar; buna karşılık akşam 17:00–22:00 arasında fırın, klima ve elektrikli ısıtıcıyı yoğun kullanan hanelerde faturayı yükseltebilir."
           ],
           "callout": {
             "type": "info",
@@ -804,7 +844,7 @@ export const originalPostsB: Post[] = [
           "id": "bekleme-standby-gucu",
           "heading": "4. Bekleme Modu (Standby) Hayalet Tüketimini Sıfırlamak",
           "paragraphs": [
-            "Kumandadan kapatılan televizyonlar, uydu alıcıları, oyun konsolları, ses sistemleri, masaüstü bilgisayarlar ve prizde bırakılan adaptörler kapalı görünürken bile sürekli akım çekmeye devam eder. Tek başına küçük görünen 3–10 Watt’lık bekleme yükleri, bir evde 8–10 cihaz toplandığında yılda 120–250 kWh düzeyinde gereksiz tüketim oluşturur."
+            "Kumandadan kapatılan televizyonlar, uydu alıcıları, oyun konsolları, ses sistemleri, masaüstü bilgisayarlar ve prizde bırakılan adaptörler kapalı görünürken bile sürekli akım çekmeye devam eder. Tek başına küçük görünen 3–10 Watt’lık bekleme yükleri, bir evde toplam 20–40 Watt’a ulaştığında yılda yaklaşık 175–350 kWh tüketim demektir."
           ],
           "steps": [
             {

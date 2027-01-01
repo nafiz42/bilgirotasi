@@ -217,7 +217,7 @@ export const bilgirotasiOyunBPosts: Post[] = [
     "categorySlug": "oyun-donanim",
     "authorId": "author-1",
     "publishedAt": "2026-10-31",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2027-01-01",
     "readTime": "6 dk",
     "coverImage": "https://images.unsplash.com/photo-1519669556878-63bdad8a1a49?w=1200&auto=format&fit=crop&q=80",
     "tags": [
@@ -226,14 +226,24 @@ export const bilgirotasiOyunBPosts: Post[] = [
       "Biçimlendirme",
       "Oyun Rehberi"
     ],
+    "sources": [
+      {
+        "title": "Minecraft Wiki: Formatting codes (İngilizce)",
+        "url": "https://minecraft.wiki/w/Formatting_codes"
+      },
+      {
+        "title": "Minecraft Wiki: Sign (İngilizce)",
+        "url": "https://minecraft.wiki/w/Sign"
+      }
+    ],
     "content": {
-      "lead": "Minecraft’ta tabelaları, kitap sayfalarını, dünya isimlerini, eşya etiketlerini veya sunucu açıklamalarını (MOTD) özelleştirmek için bölüm işareti (§) ve ardından gelen tek karakterli renk/biçimlendirme kodları kullanılır. Ancak bu kodların kullanım biçimi Minecraft Java Edition ile Bedrock Edition arasında önemli teknik farklar içerir.",
+      "lead": "Minecraft’ta tabelaları, kitap sayfalarını, eşya etiketlerini veya sunucu açıklamalarını (MOTD) özelleştirmek için bölüm işareti (§) ve ardından gelen tek karakterli renk/biçimlendirme kodları kullanılır. Ancak bu kodların kullanım biçimi Minecraft Java Edition ile Bedrock Edition arasında önemli teknik farklar içerir.",
       "sections": [
         {
           "id": "minecraft-renk-kodlari-tam-tablosu",
           "heading": "1. Minecraft Renk Kodları Tam Tablosu (§0 – §f ve MOTD Karşılıkları)",
           "paragraphs": [
-            "Bölüm işareti (§) ile renk kodu arasına boşluk bırakmadan metninizi yazmalısınız. Örneğin §aHoş Geldiniz yazdığınızda metin parlak açık yeşil görünür. Aşağıdaki tabloda tüm 16 standart renk kodunu, sunucu yapılandırma dosyası (server.properties) için gereken Unicode MOTD karşılığını, Spigot/Paper eklenti (&) kısayolunu ve tam Hex renk değerini bulabilirsiniz."
+            "Bölüm işareti (§) ile renk kodu arasına boşluk bırakmadan metninizi yazmalısınız. Örneğin §aHoş Geldiniz yazdığınızda metin parlak açık yeşil görünür. Aşağıdaki tabloda tüm 16 standart renk kodunu, sunucu yapılandırma dosyası (server.properties) için gereken Unicode MOTD karşılığını, Spigot/Paper eklenti (&) kısayolunu ve Hex renk değerini bulabilirsiniz. Hex değerleri Java Edition içindir; Bedrock’ta bazı renklerin tonu biraz farklıdır (örneğin §9 orada #447FFF)."
           ],
           "table": {
             "caption": "Minecraft §0–§f Standart Renk Kodları, MOTD ve Hex Karşılıkları",
@@ -416,7 +426,7 @@ export const bilgirotasiOyunBPosts: Post[] = [
           "callout": {
             "type": "warning",
             "title": "Önce Renk, Sonra Biçimlendirme Yazın!",
-            "message": "Minecraft’ta bir renk kodu kullanıldığında ondan önceki tüm kalın/italik biçimlendirmeler otomatik olarak sıfırlanır. Bu yüzden kalın kırmızı metin için §l§cDikkat yerine mutlaka §c§lDikkat yazmalısınız. Cümle ortasında normal yazıya dönmek için §r kodunu ekleyin."
+            "message": "Java Edition’da bir renk kodu, kendinden önceki kalın/italik biçimlendirmeyi sıfırlar. Bu yüzden kalın kırmızı metin için §l§cDikkat yerine §c§lDikkat yazın ve renk değiştirdiğinizde biçim kodunu tekrarlayın. Bedrock Edition’da ise biçimlendirme renk kodundan sonra da sürer; normal yazıya dönmek için §r kullanın."
           }
         },
         {
@@ -426,9 +436,9 @@ export const bilgirotasiOyunBPosts: Post[] = [
             "Oyuncuların en sık karşılaştığı sorun, rehberdeki § kodunu Java sürümünde sohbete veya tabelaya yapıştırmaya çalışıp karakterin hiç çıkmadığını görmektir. İki sürümün metin işleme motoru birbirinden farklı çalışır:"
           ],
           "bullets": [
-            "Bedrock Edition (Mobil, Konsol, Windows 10/11): Bölüm işareti (§) doğrudan oyun içinde desteklenir. Sohbette, tabelalarda, kitaplarda, dünya isimlerinde ve Örs (Anvil) ile silah/zırh adlandırırken §a§lKılıç şeklinde doğrudan yazabilirsiniz. Ayrıca Bedrock’a özel §g (Minecoin Altını) gibi ek malzeme renkleri de vardır.",
+            "Bedrock Edition (Mobil, Konsol, Windows): Bölüm işareti (§) doğrudan oyun içinde desteklenir. Sohbette, tabelalarda, kitaplarda ve Örs (Anvil) ile eşya adlandırırken §a§lKılıç şeklinde yazabilirsiniz. Realm ve oyuncu adlarında kullanılamaz; dünya adlarında ise çoğu ekranda renk görünmez. Bedrock’a özel §g (Minecoin altını) ve §h–§w arasında malzeme renkleri de vardır.",
             "Java Edition — Tabelalar (Hayatta Kalma): Normal tabelaya § işareti yapıştırılamaz. Bunun yerine tabelayı yazıp yerleştirdikten sonra elinize 16 renkten herhangi bir Boya (Dye) alıp tabelaya sağ tıklayarak tüm satırları renklendirebilir, ardından Parlayan Mürekkep Kesesi (Glow Ink Sac) uygulayarak yazıyı karanlıkta okunur hâle getirebilirsiniz.",
-            "Java Edition — Sohbet ve Komut Blokları: Standart sohbet kutusu § karakterini engeller. Tek oyunculuda hileler açıksa veya sunucu yöneticisiyseniz JSON tabanlı /tellraw @a {\"text\":\"Uyarı\",\"color\":\"red\",\"bold\":true} komutunu kullanmanız gerekir; ayrıca JSON formatında 1.16+ sürümlerde #FF6B00 gibi sınırsız Hex rengi tanımlayabilirsiniz.",
+            "Java Edition — Sohbet ve Komut Blokları: Sohbete § yazmak sunucudan atılmanıza yol açabilir. Tek oyunculuda hileler açıksa veya sunucu yöneticisiyseniz JSON tabanlı /tellraw @a {\"text\":\"Uyarı\",\"color\":\"red\",\"bold\":true} komutunu kullanmanız gerekir; ayrıca JSON formatında 1.16+ sürümlerde #FF6B00 gibi sınırsız Hex rengi tanımlayabilirsiniz.",
             "Java Edition — Çok Oyunculu Sunucular (Spigot / Paper / EssentialsX): Sunucularda yönetici veya VIP yetkiniz varsa § yerine & işareti (&c&lDuyuru) kullanılır. Sunucu listesinde görünen MOTD satırı ise server.properties dosyasında \\u00A76\\u00A7lSunucum şeklinde yazılır."
           ]
         },
@@ -437,7 +447,7 @@ export const bilgirotasiOyunBPosts: Post[] = [
           "heading": "4. Bölüm İşareti (§) Windows, macOS ve Mobil Klavyede Nasıl Yazılır?",
           "paragraphs": [
             "Türkçe Q klavyede § tuşu ayrı bir tuş olarak yer almadığı için cihazınıza göre kısa yol kullanmanız veya bu rehberden kopyala-yapıştır yapmanız gerekir. Windows bilgisayarlarda NumLock açıkken sol Alt tuşuna basılı tutup sağdaki sayısal tuş takımından 0167 (veya Alt + 21) yazıp Alt tuşunu bıraktığınızda § işareti belirir.",
-            "Sayısal tuş takımı olmayan dizüstü bilgisayarlarda Windows + . (nokta) tuş kombinasyonuyla Emoji/Sembol panelini açıp Semboller sekmesinden § karakterini seçebilirsiniz. Mobil cihazlarda (Android ve iOS Bedrock Edition) klavyede & veya S harfine uzun basılı tuttuğunuzda açılan alt menüde § işareti doğrudan görünür."
+            "Sayısal tuş takımı olmayan dizüstü bilgisayarlarda Windows + . (nokta) tuş kombinasyonuyla Emoji/Sembol panelini açıp Semboller sekmesinden § karakterini seçebilirsiniz. iPhone’da sayı/sembol klavyesindeki & tuşuna, Samsung klavyede S harfine uzun basınca § çıkar. Gboard’da ise ?123 ve ardından =\\< tuşuyla açılan sembol sayfasındadır."
           ]
         }
       ]
@@ -449,7 +459,7 @@ export const bilgirotasiOyunBPosts: Post[] = [
       },
       {
         "question": "Minecraft Java sürümünde tabelaya neden § işareti yazamıyorum?",
-        "answer": "Java Edition’da doğrudan § karakteri girişi güvenlik ve sohbet düzeni nedeniyle engellidir. Hayatta kalma modunda tabelayı renklendirmek için Boya (Dye) ile sağ tıklamanız, parlaklık için de Parlayan Mürekkep Kesesi uygulamanız gerekir."
+        "answer": "Java Edition’da § karakteri sohbet ve tabela gibi metin alanlarına doğrudan yazılamaz. Hayatta kalma modunda tabelayı renklendirmek için Boya (Dye) ile sağ tıklayın, parlaklık için Parlayan Mürekkep Kesesi uygulayın."
       },
       {
         "question": "Tabeladaki yazıyı karanlıkta parlayan neon görünümüne nasıl getiririm?",
@@ -457,11 +467,11 @@ export const bilgirotasiOyunBPosts: Post[] = [
       },
       {
         "question": "Sunucu açıklamasında (MOTD) § yerine neden \\u00A7 kullanılır?",
-        "answer": "Minecraft’ın server.properties dosyası ASCII/ISO-8859-1 kodlamasıyla okunduğu için doğrudan yazılan § karakteri bozulup soru işareti olarak görünebilir. Unicode kaçış kodu olan \\u00A7 kullanmak tüm sunucularda hatasız renk gösterir."
+        "answer": "Dosya farklı bir karakter kodlamasıyla kaydedilir veya okunursa doğrudan yazılan § bozuk görünebilir. \\u00A7 yazımı yalnızca standart harf ve rakamlardan oluştuğu için bu sorunu önler."
       },
       {
         "question": "Bedrock Edition’da §m ve §n kodları neden çalışmıyor?",
-        "answer": "Üstü çizili (§m) ve altı çizili (§n) biçimlendirmeleri yalnızca Minecraft Java Edition tarafından desteklenir; Bedrock Edition’da yalnızca §k, §l, §o ve §r biçimlendirme kodları çalışır."
+        "answer": "Bu iki biçim yalnızca Java Edition’da vardır. Bedrock Edition’da aynı kodlar renk olarak kullanılır: §m kızıltaş kırmızısı, §n bakır rengi verir. Bedrock’taki biçimlendirme kodları §k, §l, §o ve §r’dir."
       }
     ]
   },
@@ -730,7 +740,7 @@ export const bilgirotasiOyunBPosts: Post[] = [
     "categorySlug": "oyun-donanim",
     "authorId": "author-1",
     "publishedAt": "2026-10-31",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2027-01-01",
     "readTime": "7 dk",
     "coverImage": "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?w=1200&auto=format&fit=crop&q=80",
     "tags": [
@@ -739,15 +749,33 @@ export const bilgirotasiOyunBPosts: Post[] = [
       "Kontrol Uzmanı",
       "Oyun Rehberi"
     ],
+    "sources": [
+      {
+        "title": "VALORANT Wiki: Brimstone (İngilizce)",
+        "url": "https://wiki.playvalorant.com/en-us/Brimstone"
+      },
+      {
+        "title": "valorant.gs: Oyun dosyalarından Brimstone değerleri, sürüm 13.11 (İngilizce)",
+        "url": "https://valorant.gs/agents/brimstone/"
+      },
+      {
+        "title": "NeuralBoost: Brimstone rehberi, sürüm 13.11 (İngilizce)",
+        "url": "https://neuralboost.gg/blog/valorant-brimstone-guide-abilities-sky-smoke-and-the-55-metre-range-problem"
+      },
+      {
+        "title": "VALORANT Wiki: Spike (İngilizce)",
+        "url": "https://wiki.playvalorant.com/en-us/Spike"
+      }
+    ],
     "content": {
-      "lead": "Brimstone, VALORANT’ta aynı anda 3 adet uzun ömürlü ve içi tamamen opak dumanı (Dumanlı Hava Sahası) taktiksel bilek haritası üzerinden anında indirebilen en güvenilir Kontrol Uzmanı ajanlarından biridir. Doğru hizalanmış dumanlar, Kuvvet İşareti’nin tempo artışı ve Spike sonrası Yakıcı + Uydu Saldırısı kilidi birleştiğinde Brimstone özellikle dar girişli haritalarda turları tek başına kapatabilir.",
+      "lead": "Brimstone, VALORANT’ta aynı anda 3 adet uzun ömürlü dumanı (Dumanlı Hava Sahası) taktiksel bilek haritası üzerinden anında indirebilen en güvenilir Kontrol Uzmanı ajanlarından biridir. Doğru hizalanmış dumanlar, Kuvvet İşareti’nin tempo artışı ve Spike sonrası Yakıcı + Uydu Saldırısı kilidi birleştiğinde Brimstone özellikle dar girişli haritalarda turları tek başına kapatabilir.",
       "sections": [
         {
           "id": "gokyuzu-dumani-sure-ve-menzil-avantajlari",
           "heading": "1. Gökyüzü Dumanı (E) Süre, Opaklık ve Menzil Mekaniği",
           "paragraphs": [
-            "Brimstone’un dumanlarını Omen veya Clove’dan ayıran iki belirleyici üstünlük vardır: Birincisi her bir duman 19,25 saniye boyunca aktif kalır (oyundaki en uzun standart küre dumanı); ikincisi ise dumanın içi tamamen doludur ve görüşü sıfıra indirir. Omen’in dumanının içi boşken Brimstone’un dumanı içinde pusu kuran bir rakip etrafı göremez, bu da dumanın içinden çıkarken savunma riskini ciddi biçimde artırır.",
-            "Buna karşın Brimstone’un dikkat edilmesi gereken iki kısıtı bulunur: Toplam 3 duman hakkı (1 ücretsiz, 2’si 100’er kredi) tur içinde kesinlikle yenilenmez ve taktiksel haritanın menzili tüm haritayı kapsamaz. Bu nedenle Brimstone oynarken haritanın uzak ucunda tek başınıza pusmak (lurk) yerine takımınızla birlikte orta/ana hatta hareket etmeli ve sahte (fake) hamlelerde tüm dumanları harcamadan en az 1 dumanı Spike sonrası (post-plant) veya dönüş (rotate) aşaması için saklamalısınız."
+            "Brimstone’un en belirgin üstünlüğü süredir: Her duman 19,25 saniye kalır. Bu, oyundaki en uzun duman sürelerinden biridir ve savunmayı bir bölgeden uzun süre uzak tutar. Dumanlar harita üzerinden seçilir, onaydan yaklaşık 1 saniye sonra iner ve bitmeden 1,5 saniye önce sesli ve görsel uyarı verir.",
+            "Buna karşın Brimstone’un dikkat edilmesi gereken iki kısıtı bulunur: Toplam 3 duman hakkı (1 ücretsiz, 2’si 100’er kredi) tur içinde kesinlikle yenilenmez ve dumanlar en fazla 55 metre uzağa atılabilir. Bu nedenle Brimstone oynarken haritanın uzak ucunda tek başınıza pusmak (lurk) yerine takımınızla birlikte orta/ana hatta hareket etmeli ve sahte (fake) hamlelerde tüm dumanları harcamadan en az 1 dumanı Spike sonrası (post-plant) veya dönüş (rotate) aşaması için saklamalısınız."
           ]
         },
         {
@@ -802,13 +830,13 @@ export const bilgirotasiOyunBPosts: Post[] = [
           "id": "yakici-post-plant-ve-uydu-saldirisi-taktikleri",
           "heading": "3. Yakıcı (Q) Post-Plant Taktikleri, Kuvvet İşareti (C) ve Uydu Saldırısı (X)",
           "paragraphs": [
-            "Brimstone’un Yakıcı (Molly - 250 kredi) bombası duvarlardan ve sert yüzeylerden sekerek zemine değdiği anda patlar ve tam 7 saniye boyunca saniyede yüksek alan hasarı verir. VALORANT’ta Spike’ın tam imha süresi 7 saniye, yarım imha süresi ise 3,5 saniyedir. Yani tek bir Yakıcı bombasını doğru saniyede Spike üzerine düşürdüğünüzde rakibin imha işlemini tamamen kesebilirsiniz.",
+            "Brimstone’un Yakıcı (Molly - 250 kredi) bombası duvarlardan ve sert yüzeylerden sekerek zemine değdiği anda patlar ve yaklaşık 7 saniye boyunca saniyede 60 hasar verir; takımınızı da yakar. VALORANT’ta Spike’ın tam imha süresi 7 saniye, yarım imha süresi ise 3,5 saniyedir. Yani tek bir Yakıcı bombasını doğru saniyede Spike üzerine düşürdüğünüzde rakibin imha işlemini tamamen kesebilirsiniz.",
             "Ancak post-plant lineup (uzaktan atış) oynarken düşülen en büyük tuzak, Spike kurulur kurulmaz bölgeyi terk edip geride saklanmak ve takımınızı 4v5 çatışmada yalnız bırakmaktır. Önce bomba bölgesinde takım arkadaşlarınızla birlikte çatışmaya destek verin; sayısal avantaj veya zaman darlığı oluştuğunda güvenli noktaya çekilip imha sesini (veya Spike’ın son 11–12 saniyesini) takip ederek Yakıcı ve Uydu Saldırısı zincirini devreye alın."
           ],
           "bullets": [
-            "Kuvvet İşareti (C - 200 Kredi): Bomba alanına girerken takımın koşu hattının hemen önüne atın. Verdiği %15 hareket ve atış hızı artışı, özellikle Phantom/Spectre ile dar alanlara hızlı patlama (rush) yaparken savunmanın nişan hızını bozar.",
-            "Yakıcı + Uydu Saldırısı 11 Saniyelik Kilit: Spike imhasına yaklaşık 11–12 saniye kala önce Yakıcı’yı Spike’a bırakıp 7 saniye kazanın; ateş sönerken rakip tekrar imhaya dokunduğu anda Uydu Saldırısı’nı (X) indirerek turun kazanılmasını matematiksel olarak garantileyin.",
-            "Uydu Saldırısı’nı Sadece Spike İçin Saklamayın: Savunmada dar koridora sıkışmış 3–4 rakibi dağıtmak veya Killjoy’un Tecrit (Lockdown) ultisini anında yok etmek de 8 ulti puanlık mükemmel bir değer üretir."
+            "Kuvvet İşareti (C - 200 Kredi): Bomba alanına girerken takımın koşu hattının hemen önüne atın. Alan 12 saniye kalır ve takıma %10 hareket, atış, şarjör değiştirme ve silah çekme hızı verir. Eski rehberlerde geçen %15 değeri Ekim 2025’teki 11.08 yamasıyla %10’a düşürüldü.",
+            "Yakıcı + Uydu Saldırısı 11 Saniyelik Kilit: Spike imhasına yaklaşık 11–12 saniye kala önce Yakıcı’yı Spike’a bırakıp 7 saniye kazanın; ateş sönerken rakip tekrar imhaya dokunduğu anda Uydu Saldırısı’nı (X) indirin. Ultinin 2 saniyelik uyarı süresini hesaba katın.",
+            "Uydu Saldırısı’nı Sadece Spike İçin Saklamayın: Savunmada dar koridora sıkışmış 3–4 rakibi dağıtmak veya Killjoy’un Tecrit (Lockdown) ultisini kırmak da 8 ulti puanlık mükemmel bir değer üretir."
           ],
           "callout": {
             "type": "tip",
@@ -825,11 +853,11 @@ export const bilgirotasiOyunBPosts: Post[] = [
       },
       {
         "question": "Brimstone hangi haritalarda en güçlü Kontrol Uzmanıdır?",
-        "answer": "Bind, Fracture ve Sunset gibi koridorları dar, menzil sınırının sorun yaratmadığı ve hızlı saha girişlerinin (execute) belirleyici olduğu haritalarda Brimstone en yüksek verimi verir."
+        "answer": "En çok Bind’da öne çıkar: Bölgeler birbirine yakın, girişler dardır. Aralık 2026 verilerinde Brimstone ile oynanan dereceli maçların yarısından fazlası bu haritadaydı. Breeze gibi uzun koridorlu haritalarda 55 metrelik duman menzili yetersiz kalabilir."
       },
       {
         "question": "Brimstone’un Yakıcı (Q) yeteneği kaç saniye sürer ve imhayı tek başına durdurur mu?",
-        "answer": "Yakıcı zeminde tam 7 saniye boyunca yanar. Spike’ın tam imha süresi de 7 saniye olduğu için, yarım imha alınmamışsa ve doğru saniyede atılırsa tek başına imhayı engeller."
+        "answer": "Yakıcı zeminde yaklaşık 7 saniye yanar. Spike’ın tam imha süresi de 7 saniye olduğu için, yarım imha alınmamışsa ve doğru saniyede atılırsa imhayı engelleyebilir."
       },
       {
         "question": "Brimstone’un Kuvvet İşareti (C) rakipleri de hızlandırır mı?",
@@ -837,7 +865,7 @@ export const bilgirotasiOyunBPosts: Post[] = [
       },
       {
         "question": "Killjoy ultisini Brimstone ultisi ile kırmak mümkün mü?",
-        "answer": "Evet. Killjoy’un Tecrit (Lockdown) cihazının tam üzerine Uydu Saldırısı (X) attığınızda cihaz birkaç saniye içinde imha olur ve takımınızın bomba bölgesini terk etmesine gerek kalmaz."
+        "answer": "Evet. Killjoy’un Tecrit (Lockdown) cihazının tam üzerine Uydu Saldırısı (X) attığınızda ışın cihaza hasar verir ve süre dolmadan kırabilir. Ultinin 2 saniyelik gecikmesi olduğu için geç kalmayın."
       }
     ]
   },
@@ -1272,7 +1300,7 @@ export const bilgirotasiOyunBPosts: Post[] = [
     "categorySlug": "oyun-donanim",
     "authorId": "author-1",
     "publishedAt": "2026-10-31",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2027-01-01",
     "readTime": "7 dk",
     "coverImage": "https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?w=1200&auto=format&fit=crop&q=80",
     "tags": [
@@ -1282,67 +1310,33 @@ export const bilgirotasiOyunBPosts: Post[] = [
       "Premier Modu",
       "FPS Oyunları"
     ],
+    "sources": [
+      {
+        "title": "CS2Central: Premier açma şartları, sezonlar ve harita seçimi (İngilizce, 27 Aralık 2026)",
+        "url": "https://cs2central.gg/blog/cs2-premier-rank-up-guide/"
+      },
+      {
+        "title": "GamePro: CS Rating renkleri ve Premier kuralları (İngilizce, 25 Aralık 2026)",
+        "url": "https://gamepro.gg/en/guides/premier-cs-rating/"
+      },
+      {
+        "title": "DOR: Valve belgelerine göre Premier şartları (İngilizce, 8 Eylül 2026)",
+        "url": "https://clip.dor.gg/en/blog/cs2-premier-requirements"
+      }
+    ],
     "content": {
-      "lead": "Counter-Strike 2 (CS2) ile birlikte oyunun dereceli yapısı iki bağımsız sisteme ayrılmıştır: Birincisi aktif turnuva harita havuzunda yasaklama/seçme (pick-ban) usulü oynanan ve doğrudan sayısal ELO puanı gösteren Seçkin (Premier) CS Derecesi; ikincisi ise Mirage, Dust II veya Inferno gibi her harita için ayrı ayrı hesaplanan 18 kademeli klasik Rekabetçi rütbe sistemidir.",
+      "lead": "Counter-Strike 2 (CS2) ile birlikte oyunun dereceli yapısı iki bağımsız sisteme ayrılmıştır: Birincisi aktif turnuva harita havuzunda oynanan ve doğrudan sayısal ELO puanı gösteren Seçkin (Premier) CS Derecesi; ikincisi ise Mirage, Dust II veya Inferno gibi her harita için ayrı ayrı hesaplanan 18 kademeli klasik Rekabetçi rütbe sistemidir.",
       "sections": [
         {
           "id": "cs2-premier-cs-derecesi-renk-kademeleri",
           "heading": "1. CS2 Seçkin (Premier) CS Derecesi Renk Kademeleri Tablosu (0 – 30.000+)",
           "paragraphs": [
-            "Seçkin (Premier) modu, Counter-Strike 2’nin ana rekabetçi merdivenidir ve hem bölgesel hem de küresel liderlik tablolarına bağlıdır. İlk 10 galibiyetin ardından hesabınıza 1.000 ile 30.000+ arasında bir CS Derecesi (CS Rating) atanır. Her maç başlangıcında kazanacağınız veya kaybedeceğiniz puan (örneğin +340 / -115) ekranda şeffaf biçimde gösterilir; ayrıca her 5.000 puan sınırında (4.999, 9.999, 14.999 gibi) bir üst renge geçmek veya alt renge düşmemek için tek maçlık Terfi/Düşme baraj maçı oynanır."
+            "Seçkin (Premier) modu, Counter-Strike 2’nin ana rekabetçi merdivenidir ve hem bölgesel hem de küresel liderlik tablolarına bağlıdır. İlk 10 galibiyetin ardından hesabınıza 1.000 ile 30.000+ arasında bir CS Derecesi (CS Rating) atanır. Her maçın başında kazanacağınız veya kaybedeceğiniz puan gösterilir. 22 Eylül 2026 güncellemesinden beri Premier’de harita yasaklama yok: takımlar toplam dört harita seçiyor, oyun bunlardan birini rastgele belirliyor. Ayrıca her 5.000 puan sınırında (4.999, 9.999, 14.999 gibi) bir üst renge geçmek veya alt renge düşmemek için tek maçlık Terfi/Düşme baraj maçı oynanır."
           ],
           "table": {
-            "caption": "CS2 Seçkin (Premier) CS Derecesi Renk Kademeleri ve Rekabetçi Seviye Karşılığı",
-            "headers": [
-              "CS Derecesi (Puan)",
-              "Kademe Rengi",
-              "Oyuncu Seviyesi Tanımı",
-              "Yaklaşık Klasik CS:GO Karşılığı"
-            ],
-            "rows": [
-              [
-                "0 – 4.999",
-                "Gri (Common)",
-                "Başlangıç ve temel mekanik öğrenme kademesi",
-                "Gümüş I – Usta Seçkin Gümüş"
-              ],
-              [
-                "5.000 – 9.999",
-                "Açık Mavi (Uncommon)",
-                "Orta-alt rekabetçi; temel ekonomi ve bomba bilgisi",
-                "Altın Nova I – Usta Altın Nova"
-              ],
-              [
-                "10.000 – 14.999",
-                "Koyu Mavi (Rare)",
-                "Orta seviye; takım oyunu ve harita kontrolü oturmuş",
-                "Usta Muhafız I – Seçkin Usta Muhafız"
-              ],
-              [
-                "15.000 – 19.999",
-                "Mor (Mythical)",
-                "İleri seviye; tutarlı nişan, takas (trade) ve utility kullanımı",
-                "Güzide Usta Muhafız – Usta Efsanevi Kartal"
-              ],
-              [
-                "20.000 – 24.999",
-                "Pembe (Legendary)",
-                "Üst düzey oyuncular; FACEIT seviye 8–10 bandına yakın",
-                "Birinci Sınıf Üstün Usta – Dünyaca Seçkin"
-              ],
-              [
-                "25.000 – 29.999",
-                "Kırmızı (Ancient)",
-                "Seçkin üst %1 dilim; yüksek takım koordinasyonu",
-                "Dünyaca Seçkin (Üst Elit)"
-              ],
-              [
-                "30.000+",
-                "Altın Sarısı (Unusual)",
-                "Küresel liderlik tablosu zirvesi ve profesyonel seviye",
-                "Küresel Liderlik / Pro Bandı"
-              ]
-            ]
+            "caption": "CS2 Premier CS Derecesi renk kademeleri",
+            "headers": ["CS Derecesi (Puan)", "Kademe Rengi"],
+            "rows": [["0 – 4.999", "Gri"], ["5.000 – 9.999", "Açık Mavi"], ["10.000 – 14.999", "Mavi"], ["15.000 – 19.999", "Mor"], ["20.000 – 24.999", "Pembe"], ["25.000 – 29.999", "Kırmızı"], ["30.000 ve üzeri", "Altın"]]
           }
         },
         {
@@ -1407,22 +1401,17 @@ export const bilgirotasiOyunBPosts: Post[] = [
         },
         {
           "id": "dereceli-acma-ve-rank-dusme-mantigi",
-          "heading": "3. Dereceli Açma Şartları, Seri (Streak) Etkisi ve Rank Düşme Mantığı",
+          "heading": "3. Dereceli Açma Şartları, Puan Değişimi ve Derecenin Gizlenmesi",
           "paragraphs": [
             "Hem Seçkin (Premier) hem de klasik Rekabetçi rütbelerini açabilmenin ilk zorunlu koşulu Prime (Seçkin) hesap statüsüne sahip olmaktır. Prime olmayan ücretsiz hesaplar rekabetçi maç oynayabilse de rütbe, CS Derecesi ve haftalık kasa/skin düşürme hakkı kazanamaz.",
-            "Premier modunun kilidini açmak için ayrıca Profil Seviyesi 10’a ulaşmanız ve ardından 10 yerleştirme galibiyeti almanız gerekir. Klasik Rekabetçi modda ise harita başına rütbe açma eşiği CS2 güncellemeleriyle 2 galibiyete indirilmiştir; böylece her haritada kısa sürede yerleştirme tamamlanır. İki kişilik Yoldaş (Wingman) modu ise 18 klasik rütbe kademesini kullanır ancak tüm Yoldaş haritaları için tek bir ortak rütbe hesaplar."
+            "Premier modunun kilidini açmak için ayrıca Profil Seviyesi 10’a ulaşmanız ve ardından 10 yerleştirme galibiyeti almanız gerekir. Klasik Rekabetçi modda ise harita başına rütbe açma eşiği CS2 güncellemeleriyle 2 galibiyete indirilmiştir; böylece her haritada kısa sürede yerleştirme tamamlanır."
           ],
           "bullets": [
-            "Galibiyet ve Mağlubiyet Serisi (Momentum): Premier modunda üst üste 3–4 maç kazanmak sonraki maçlarda verilen puanı +350/+500 bandına çıkarırken, art arda yenilgiler kaybetme cezasını -300/-500 seviyelerine çekebilir.",
-            "Maç Terk Etme (Abandon) Cezası: Bir Premier maçını erken terk etmek veya takımdan atılmak sabit olarak -1.000 CS Derecesi kaybına ve geçici rekabetçi bekleme süresine yol açar.",
-            "İnaktiflik (Rank Decay) Mekanizması: Yaklaşık 2–4 hafta boyunca Premier veya Rekabetçi maç oynamadığınızda dereceniz gizlenir. Dereceyi yeniden açmak için 1 galibiyet almanız gerekir; ancak ara verdiğiniz süre uzunsa puanınız önceki seviyenizin birkaç bin puan altından açılabilir.",
-            "Sezon Sonu Madalyası: Premier sezonları bittiğinde ulaştığınız en yüksek renk kademesini ve galibiyet sayınızı gösteren kalıcı Sezon Madalyası kazanılır, yeni sezonda dereceler yeniden kalibre edilir."
-          ],
-          "callout": {
-            "type": "info",
-            "title": "Yeni Hesaplarda Günlük 2 Galibiyet Kalibrasyon Beklemesi",
-            "message": "Henüz Premier derecesi açılmamış yeni hesaplarda sistem gerçek yetenek düzeyini ölçmek için her 2 galibiyetin ardından yaklaşık 21 saatlik geçici kalibrasyon bekleme süresi uygular. 10. galibiyetle CS Derecesi açıldığında bu günlük sınır tamamen kalkar."
-          }
+            "Puan Değişimi: Kazanılacak ve kaybedilecek puan maçtan maça değişir. Valve hesaplama formülünü açıklamadığı için internetteki sabit “seri bonusu” rakamlarına güvenmeyin.",
+            "Maç Terk Etme: Maçı bırakmak, AFK kalmak veya çok sayıda oyuncuyu atmak geçici bekleme cezasına yol açar. Ceza 30 dakikadan başlar ve tekrarlandıkça 2 saat, 24 saat ve 1 haftaya çıkar.",
+            "İnaktiflik: Bir süre Premier oynamazsanız dereceniz gizlenir. Oyuncu kaynaklarına göre bu süre yüksek puanlarda yaklaşık 8 gün, daha düşük puanlarda 2 hafta civarındadır. Bir maç kazandığınızda dereceniz yeniden görünür; eskisinden farklı bir puanla dönebilir.",
+            "Sezon Madalyası: Beşinci Premier sezonu 11 Ocak 2027’de bitiyor. Madalya için sezon içinde en az 25 galibiyet, iyi durumda bir hesap ve görünür bir derece gerekiyor. Madalyanın rengini sezonda ulaştığınız en yüksek derece belirler. Yeni sezonda dereceniz yeniden 10 galibiyetle açılır."
+          ]
         }
       ]
     },
@@ -1441,11 +1430,11 @@ export const bilgirotasiOyunBPosts: Post[] = [
       },
       {
         "question": "Uzun süre CS2 oynamazsam rütbem tamamen sıfırlanır mı?",
-        "answer": "Rütbeniz tamamen silinmez, yalnızca gizlenir. Tekrar görünür hâle getirmek için 1 maç kazanmanız yeterlidir; ancak bekleme süresine göre CS Derecenizde bir miktar düşüş (rank decay) yaşanmış olabilir."
+        "answer": "Rütbeniz tamamen silinmez, yalnızca gizlenir. Tekrar görünür hâle getirmek için 1 maç kazanmanız yeterlidir; ancak puanınız eskisinden farklı görünebilir."
       },
       {
         "question": "Premier maçında bireysel skor (KDA) puan artışını etkiler mi?",
-        "answer": "Hayır. Maç başında ekranda görünen kazanma/kaybetme puanı (+350 / -120 gibi) sabit olarak maç sonucuna göre işlenir; 30 skor da alsanız 10 skor da alsanız maçı kazandığınızda önceden gösterilen puanı alırsınız."
+        "answer": "Hayır. Maç başında ekranda görünen kazanma/kaybetme puanı maç sonucuna göre işlenir; 30 skor da alsanız 10 skor da alsanız maçı kazandığınızda önceden gösterilen puanı alırsınız."
       }
     ]
   },
@@ -1584,7 +1573,7 @@ export const bilgirotasiOyunBPosts: Post[] = [
     "categorySlug": "oyun-donanim",
     "authorId": "author-1",
     "publishedAt": "2026-10-31",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2027-01-01",
     "readTime": "7 dk",
     "coverImage": "https://images.unsplash.com/photo-1563191911-e65f8655ebf9?w=1200&auto=format&fit=crop&q=80",
     "tags": [
@@ -1595,6 +1584,28 @@ export const bilgirotasiOyunBPosts: Post[] = [
       "Rekabetçi Oyunlar",
       "MMR"
     ],
+    "sources": [
+      {
+        "title": "Riot Games: Topluluk Sözleşmesi, alternatif hesaplar (İngilizce)",
+        "url": "https://www.riotgames.com/en/community-pact"
+      },
+      {
+        "title": "VALORANT: Hesap kastırma ve smurf önlemleri (İngilizce, 14 Temmuz 2026)",
+        "url": "https://playvalorant.com/en-us/news/announcements/playing-fair-anti-boosting-and-other-smurfing-countermeasures"
+      },
+      {
+        "title": "VALORANT: Smurf tespit sistemi (İngilizce)",
+        "url": "https://playvalorant.com/en-us/news/dev/valorant-systems-health-series-smurf-detection/"
+      },
+      {
+        "title": "PC Gamer: Valve 90.000 Dota 2 smurf hesabını kapattı (İngilizce)",
+        "url": "https://www.pcgamer.com/valve-banned-90000-smurf-accounts-from-dota-2then-got-the-main-accounts-too"
+      },
+      {
+        "title": "Game Rant: Smurf teriminin Warcraft II kökeni (İngilizce)",
+        "url": "https://gamerant.com/multiplayer-video-game-smurfing-account-competitive-warcraft-2-history/"
+      }
+    ],
     "content": {
       "lead": "Çevrim içi rekabetçi oyunlarda (VALORANT, League of Legends, CS2 ve Dota 2) sıkça karşımıza çıkan smurf hesap; üst liglerde (örneğin Elmas, Yücelik, Ölümsüzlük veya 20.000+ CS Derecesi) oynayan deneyimli bir oyuncunun, kendi gerçek seviyesinin çok altındaki düşük rütbeli veya yeni başlayan oyuncularla eşleşmek için açtığı yeni veya düşük dereceli ikincil hesaptır.",
       "sections": [
@@ -1602,7 +1613,7 @@ export const bilgirotasiOyunBPosts: Post[] = [
           "id": "smurf-kelimesinin-kokeni-ve-neden-acilir",
           "heading": "1. Smurf Hesap Ne Demek? Terimin Kökeni ve Oyuncular Neden Smurf Açar?",
           "paragraphs": [
-            "Smurf kelimesinin oyun tarihindeki kökeni 1996 yılına ve Warcraft II dönemine dayanır. Dönemin en ünlü iki oyuncusu olan Geoff Frazier (Shlonglor) ve Greg Boyarko (Warp), gerçek kullanıcı adlarıyla lobiye girdiklerinde rakipler maçı hemen terk ettiği için kimliklerini gizleyip PapaSmurf (Şirin Baba) ve Smurfette (Şirine) adlarıyla iki yeni hesap açtılar. Kısa sürede bu yöntem tüm çevrim içi oyunlarda gizli üst düzey oyuncu anlamında yerleşti.",
+            "Smurf kelimesinin oyun tarihindeki kökeni 1996 yılına ve Warcraft II dönemine dayanır. Dönemin en ünlü iki oyuncusu olan Geoff Frazier (Shlonglor) ve Greg Boyko (Warp), gerçek kullanıcı adlarıyla lobiye girdiklerinde rakipler maçı hemen terk ettiği için kimliklerini gizleyip PapaSmurf (Şirin Baba) ve Smurfette (Şirine) adlarıyla iki yeni hesap açtılar. Kısa sürede bu yöntem tüm çevrim içi oyunlarda gizli üst düzey oyuncu anlamında yerleşti.",
             "Günümüzde oyuncuların düşük ligde hesap açmasının birkaç farklı nedeni vardır: Ana hesaplarındaki rütbe farkı yüzünden daha düşük ligdeki arkadaşlarıyla dereceli girememek, yeni bir rol veya şampiyonu ana ligde puan kaybetmeden denemek, uzun eşleştirme (queue) sürelerinden kaçmak ya da ne yazık ki daha zayıf rakiplere karşı tek taraflı yüksek skor alıp ego/içerik üretmek. Bu motivasyonların bazıları zararsız görünse de rekabetçi eşleştirme dengesini bozduğu için geliştiriciler tarafından yakından izlenir."
           ]
         },
@@ -1625,8 +1636,8 @@ export const bilgirotasiOyunBPosts: Post[] = [
               [
                 "Smurf Hesap",
                 "Üst lig oyuncusunun alt liglerde rakipleri domine etmek için düşük dereceli hesapta oynaması",
-                "Dota 2’de kesin yasak; Riot oyunlarında gri alan (suistimalde yaptırım)",
-                "Orta – Yüksek (Dota 2’de kalıcı ban; LoL/VALORANT’ta MMR sıçraması)",
+                "Dota 2’de yasak; Riot da smurf yapmayı rütbe manipülasyonu sayıyor",
+                "Orta – Yüksek (hesap kapatma, askıya alma veya rütbenin geri alınması)",
                 "Alt lig maçlarını tek taraflı bozar, yeni oyuncuları soğutur"
               ],
               [
@@ -1640,7 +1651,7 @@ export const bilgirotasiOyunBPosts: Post[] = [
                 "Boosting (Elo Boost)",
                 "Hesabın yüksek ligdeki başka birine verilmesi veya smurf eşliğinde yapay rütbe kastırılması",
                 "Tüm oyunların Hizmet Koşullarına kesinlikle aykırı",
-                "Çok Yüksek (Kalıcı hesap kapatma ve sezon ödülü silinmesi)",
+                "Yüksek (askıya alma, rütbe ve ödüllerin geri alınması; ağır ve tekrarlanan ihlalde kalıcı ban)",
                 "Hem çıkarken alt ligleri hem sonrasında üst ligleri bozar"
               ],
               [
@@ -1654,7 +1665,7 @@ export const bilgirotasiOyunBPosts: Post[] = [
                 "Satın Alınmış / Bot Hesap",
                 "Üçüncü taraftan hazır 30. seviye LoL veya 20. seviye VALORANT hesabı satın almak",
                 "Riot ve Steam sözleşmelerine doğrudan aykırı",
-                "Kesin Ban (Vanguard ve otomatik dalgalarla kalıcı kapatma)",
+                "Yüksek (hesabın kapatılması)",
                 "Smurf ekosistemini ve hesap hırsızlığını besler"
               ]
             ]
@@ -1664,17 +1675,17 @@ export const bilgirotasiOyunBPosts: Post[] = [
           "id": "mmr-tespit-mekanizmasi-ve-riot-valve-politikalari",
           "heading": "3. MMR Tespit Mekanizması ve Riot Games / Valve Smurf Politikaları",
           "paragraphs": [
-            "Modern rekabetçi oyunlar oyuncuları yalnızca profillerinde görünen rütbeye (Gümüş, Altın, Platin) göre eşleştirmez; arka planda çalışan gizli bir MMR (Matchmaking Rating — Eşleştirme Derecesi) algoritması vardır. Yeni açılmış bir hesap ilk maçlarından itibaren olağanüstü yüksek hasar ortalaması (ADR), kafa vuruşu oranı, dakika başına minyon (CS/dk), harita hareketliliği ve üst üste galibiyet serisi ürettiğinde sistem bu hesabın yeni bir oyuncu olmadığını hızla tespit eder."
+            "Modern rekabetçi oyunlar oyuncuları yalnızca profillerinde görünen rütbeye (Gümüş, Altın, Platin) göre eşleştirmez; arka planda çalışan gizli bir MMR (Matchmaking Rating — Eşleştirme Derecesi) algoritması vardır. Yeni bir hesap rakiplerine göre çok üstün performans gösterdiğinde bu gizli derece hızla yükselir ve hesap daha güçlü rakiplerle eşleşmeye başlar. Oyun şirketleri hangi verileri kullandıklarını ayrıntılı açıklamıyor."
           ],
           "bullets": [
-            "VALORANT (Çift Kademe Atlama ve Performans Bonusu): Sistem smurf tespit ettiğinde tek maçta +35/40 RR performans bonusu verir ve hesabın Gümüş 1’den doğrudan Gümüş 3’e veya Altın 1’e atlamasını (Double Rank Up) tetikler. Ayrıca 5 kişilik lobi kısıtlamalarıyla düşük-yüksek rank suistimali daraltılır; hesap paylaşımı veya satın alınmış hesaplar kalıcı banlanır.",
-            "League of Legends (Yüksek LP İvmesi ve Vanguard): Yeni hesap olağanüstü istatistik gösterdiğinde gizli MMR hızla Elmas/Zümrüt bandına çekilir ve yüksek LP kazanımıyla alt ligden hızla çıkarılır. Bot yazılımla 30. seviyeye kasılmış hazır hesaplar (botted accounts) Vanguard tespit dalgalarında toplu olarak kalıcı kapatılır.",
-            "Valve — Dota 2 ve CS2 Politikası: Valve, Dota 2’de smurf hesapları resmen yasaklamış ve yüz binlerce smurf hesabı kalıcı kapatarak bağlantılı ana hesaplara da ağır yaptırımlar uygulamıştır. CS2’de ise yeni ve olağandışı skorlu hesapların Güven Faktörü (Trust Factor) düşerek benzer şüpheli lobilere itilir; Steam hesabı alım-satımı kesin yasaktır."
+            "VALORANT: Riot, 2022’de duyurduğu otomatik tespit sistemiyle smurf hesapların gizli derecesini (MMR) hızla gerçek seviyeye çektiğini ve yeni smurf hesapların doğru seviyeye 2–3 kat hızlı ulaştığını açıkladı. Temmuz 2026’daki 13.01 yamasıyla hesap kastırma ve maç ayarlama tespitleri de güçlendirildi. Farklı rütbelerden arkadaşlarla beş kişilik grup kurmak ise serbest.",
+            "League of Legends: Aynı Topluluk Sözleşmesi geçerlidir. Birden fazla hesaba sahip olmak tek başına ihlal değildir; rekabet avantajı sağlamak, cezadan kaçmak veya başkalarının oyununu bozmak için kullanmak ihlaldir. Hesap alıp satmak ve devretmek Hizmet Koşulları’na aykırıdır.",
+            "Valve (Dota 2 ve CS2): Valve, Eylül 2023’te 90.000 Dota 2 smurf hesabını kapattığını ve bunları ana hesaplarla eşleştirdiğini duyurdu. Ana hesaplara da davranış puanı düşürmeden kalıcı kısıtlamaya kadar yaptırım uygulanabileceğini belirtti. Bu duyuru Dota 2 içindir; CS2 için benzer bir smurf yasağı duyurusuna rastlamadık."
           ],
           "callout": {
             "type": "warning",
-            "title": "Hesap Satın Alma, Hesap Paylaşımı ve Deranking Kalıcı Ban Sebebidir",
-            "message": "Kendi elinizle sıfırdan bir yan hesap açmak Riot oyunlarında doğrudan ban sebebi olmasa da; hazır dereceli hesap satın almak, hesabınızı başkasının kasması (boosting) veya düşük ligde kalmak için bilerek maç satmak (deranking) kalıcı hesap kapatma ile sonuçlanır."
+            "title": "Hesap Satın Alma, Paylaşma ve Deranking Yasak",
+            "message": "Riot, kendi açtığınız ve kendiniz geliştirdiğiniz yan hesapta normal biçimde oynamaya izin veriyor. Hesap satın almak, paylaşmak, başkasına kastırmak veya bilerek rütbe düşürmek ise yasak. Yaptırım, ihlalin ağırlığına göre askıya almadan kalıcı bana kadar değişiyor."
           }
         },
         {
@@ -1707,7 +1718,7 @@ export const bilgirotasiOyunBPosts: Post[] = [
     "faqs": [
       {
         "question": "Smurf hesap açmak ban sebebi mi?",
-        "answer": "Oyundan oyuna değişir: Dota 2’de smurf hesap açmak resmen yasaktır ve kalıcı ban sebebidir. VALORANT ve League of Legends’ta kendi elinizle sıfırdan ikinci bir hesap açıp dürüstçe oynamak tek başına ban sebebi değildir; ancak hesap satın almak, hesap paylaşımı (boosting) veya bilerek maç kaybetmek (deranking) kesin kalıcı ban sebebidir."
+        "answer": "Oyundan oyuna değişir: Dota 2’de smurf hesap açmak yasaktır ve hesabın kapatılmasına yol açar. VALORANT ve League of Legends’ta kendi elinizle sıfırdan ikinci bir hesap açıp dürüstçe oynamak tek başına ban sebebi değildir; ancak hesap satın almak, hesap paylaşımı (boosting) veya bilerek maç kaybetmek (deranking) yasaktır ve hesabın askıya alınmasına ya da kapatılmasına yol açabilir."
       },
       {
         "question": "Smurf hesap ile yan hesap (alt account) arasındaki fark nedir?",
@@ -1715,11 +1726,11 @@ export const bilgirotasiOyunBPosts: Post[] = [
       },
       {
         "question": "VALORANT veya LoL bir hesabın smurf olduğunu nasıl tespit eder?",
-        "answer": "Eşleştirme sistemleri yalnızca galibiyet oranına değil; dakika başına hasar, kafa vuruşu isabeti, pozisyon alma, minyon skoru (CS/dk) ve tur başına etki gibi gizli MMR metriklerine bakar. Olağanüstü yüksek performans gösteren yeni hesaplar birkaç maç içinde kendi gerçek MMR seviyesine ve çift kademe atlamaya (double rank up) yönlendirilir."
+        "answer": "Riot, oyuncular sistemi aşmasın diye ayrıntıları açıklamıyor. Bilinen, sistemin smurf olduğunu düşündüğü hesabın gizli eşleştirme derecesini (MMR) hızla oyuncunun gerçek seviyesine yaklaştırdığıdır."
       },
       {
         "question": "İnternetten satın alınan 30. seviye LoL veya 20. seviye VALORANT hesapları neden banlanır?",
-        "answer": "Bu hesapların neredeyse tamamı otomatik bot yazılımlarla kasıldığı veya başka oyunculardan el değiştirdiği için Riot Games Hizmet Koşullarını ihlal eder. Hesap satın alındıktan haftalar sonra bile tespit dalgalarında kalıcı olarak kapatılır."
+        "answer": "Hesap satın almak, satmak ve devretmek Riot Games Hizmet Koşulları’na aykırıdır. Tespit edilen hesap kapatılabilir; ödediğiniz parayı da geri alamayabilirsiniz."
       },
       {
         "question": "Karşı takıma smurf geldiğinde maçı çevirmek gerçekten mümkün mü?",
@@ -1735,7 +1746,7 @@ export const bilgirotasiOyunBPosts: Post[] = [
     "categorySlug": "oyun-donanim",
     "authorId": "author-1",
     "publishedAt": "2026-10-31",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2027-01-01",
     "readTime": "7 dk",
     "coverImage": "https://images.unsplash.com/photo-1535223289827-42f1e9919769?w=1200&auto=format&fit=crop&q=80",
     "tags": [
@@ -1744,6 +1755,28 @@ export const bilgirotasiOyunBPosts: Post[] = [
       "LoL Rehberi",
       "Üst Koridor"
     ],
+    "sources": [
+      {
+        "title": "League of Legends Wiki: Teemo (İngilizce)",
+        "url": "https://wiki.leagueoflegends.com/en-us/Teemo"
+      },
+      {
+        "title": "League of Legends Wiki: Kör etme ve kitle kontrol kuralları (İngilizce)",
+        "url": "https://wiki.leagueoflegends.com/en-us/Blind"
+      },
+      {
+        "title": "League of Legends Wiki: Spectre’s Cowl (İngilizce)",
+        "url": "https://wiki.leagueoflegends.com/en-us/Spectre%27s_Cowl"
+      },
+      {
+        "title": "League of Legends Wiki: Oracle Lens (İngilizce)",
+        "url": "https://wiki.leagueoflegends.com/en-us/Oracle_Lens"
+      },
+      {
+        "title": "League of Legends Wiki: Control Ward (İngilizce)",
+        "url": "https://wiki.leagueoflegends.com/en-us/Control_Ward"
+      }
+    ],
     "content": {
       "lead": "League of Legends’ta Üst Koridor (Top Lane) oyuncularını en çok zorlayan menzilli eşleşmelerin başında Teemo gelir. Kör Eden Dart (Q) ile normal saldırıları boşa çıkarması, Zehirli Atış (E) ile sürekli dürtmesi ve 6. seviyeden sonra haritayı Tehlikeli Tuzak (R - Mantar) ile mayınlaması pek çok yakın dövüşçüyü bunaltır. Ancak Teemo’nun kaçış atılması (dash) olmayan kırılgan yapısını bilen, doğru karşı şampiyon, rün, büyü direnci eşyası ve mercek disiplini kuran oyuncular bu koridoru tek taraflı olarak domine edebilir.",
       "sections": [
@@ -1751,7 +1784,7 @@ export const bilgirotasiOyunBPosts: Post[] = [
           "id": "teemo-karsi-en-guclu-sampiyonlar-tablosu",
           "heading": "1. Teemo’ya Karşı En Güçlü Şampiyonlar ve Koridor Eşleşmesi Tablosu",
           "paragraphs": [
-            "Teemo’yu ezmenin temel prensibi, ana hasarı normal saldırıya (auto-attack) bağımlı olmayan, doğrudan yetenek hasarı (spell damage) vuran, üzerine yapışıp kaçışını kesebilen veya kör etme etkisini yok sayan şampiyonları seçmektir. Aşağıdaki tabloda Teemo’ya karşı istatistiksel olarak en yüksek üstünlüğü kuran şampiyonlar ve eşleşme planları yer almaktadır."
+            "Teemo’yu ezmenin temel prensibi, ana hasarı normal saldırıya (auto-attack) bağımlı olmayan, doğrudan yetenek hasarı (spell damage) vuran, üzerine yapışıp kaçışını kesebilen veya kör etme etkisini yok sayan şampiyonları seçmektir. Aşağıdaki tabloda yetenekleri Teemo’nun körlüğünden az etkilenen şampiyonlar ve eşleşme planları yer almaktadır."
           ],
           "table": {
             "caption": "League of Legends Teemo Counter Şampiyonları ve Eşleşme Rehberi",
@@ -1819,13 +1852,13 @@ export const bilgirotasiOyunBPosts: Post[] = [
           "id": "run-baslangic-esyasi-ve-buyu-direnci-plani",
           "heading": "2. Maç Başlamadan Kazanmak: Rünler, Büyü Direnci ve Tarayıcı Mercek",
           "paragraphs": [
-            "Yakın dövüşçü bir şampiyonla (Garen, Darius, Sett, Mordekaiser, Nasus vb.) Teemo karşısında kaldıysanız koridoru kaybetmemenin sırrı Azim (Resolve) rün ağacındaki İkinci Şans (Second Wind) rünü ile Doran’ın Kalkanı başlangıcıdır. Teemo’nun E zehri 4 saniye boyunca her saniye hasar vurduğu için hem İkinci Şans’ın hem de Doran’ın Kalkanı’nın eksik cana göre can yenileme pasifi sürekli yeniden tetiklenir ve Teemo’nun erken dürtmesini büyük ölçüde nötrler."
+            "Yakın dövüşçü bir şampiyonla (Garen, Darius, Sett, Mordekaiser, Nasus vb.) Teemo karşısında kaldıysanız koridoru kaybetmemenin sırrı Azim (Resolve) rün ağacındaki İkinci Şans (Second Wind) rünü ile Doran’ın Kalkanı başlangıcıdır. Teemo’nun E zehri 4 saniye boyunca her saniye hasar vurduğu için hem İkinci Şans’ın hem de Doran’ın Kalkanı’nın eksik cana göre can yenileme pasifi sürekli yeniden tetiklenir ve Teemo’nun erken dürtmesini hafifletir. Doran’ın Kalkanı zamana yayılan hasarda daha düşük değerle çalışır."
           ],
           "bullets": [
             "Merkür’ün Adımları (Mercury’s Treads): Hem erken büyü direnci sağlar hem de verdiği %30 Sıvışma (Tenacity) özelliği Teemo’nun Q kör etme süresini ve mantar yavaşlatmasını doğrudan kısaltır.",
-            "Hayalet Pelerini (Spectre’s Cowl) ve Kaenic Rookern: İlk üsse dönüşte 1.250 altına alınan Hayalet Pelerini, hasar aldığınızda ek can yenileme vererek Teemo’nun sizi koridordan çıkarmasını neredeyse imkânsız kılar; devamında Kaenic Rookern veya Doğanın Kudreti tank/dövüşçüler için mükemmeldir.",
+            "Hayalet Pelerini (Spectre’s Cowl) ve Kaenic Rookern: İlk üsse dönüşte 1.250 altına alınan Hayalet Pelerini, 35 büyü direnci, 200 can ve %100 temel can yenilenmesi vererek koridorda kalmanızı kolaylaştırır; devamında Kaenic Rookern veya Doğanın Kudreti tank/dövüşçüler için mükemmeldir.",
             "Kâhin Merceği (Tarayıcı Mercek / Oracle Lens): 6. seviyeye ulaştığınız ilk üs dönüşünde sarı toteminizi mutlaka ücretsiz olarak kırmızı Kâhin Merceği ile değiştirin.",
-            "Kontrol Totemi (75 Altın): Nehir çalısına veya çatışacağınız koridor çalısına bırakılan Kontrol Totemi yalnızca ormanı değil, etrafındaki Teemo mantarlarını da kalıcı olarak görünür kılar ve devre dışı bırakır."
+            "Kontrol Totemi (75 Altın): Nehir çalısına veya çatışacağınız koridor çalısına bırakılan Kontrol Totemi yalnızca ormanı değil, menzilindeki Teemo mantarlarını da görünür kılar. Görünen mantarı normal saldırıyla yok edebilirsiniz."
           ]
         },
         {
@@ -1850,7 +1883,7 @@ export const bilgirotasiOyunBPosts: Post[] = [
       },
       {
         "question": "Teemo’nun Q (Kör Etme) yeteneği hangi saldırıları engeller, hangilerini engellemez?",
-        "answer": "Kör Eden Dart yalnızca normal saldırıları ve normal saldırı sayılan yetenekleri (Ezreal Q, Yasuo Q, Darius W, Renekton W gibi) boşa çıkarır. Aatrox Q, Malphite Q/E, Mordekaiser Q, Yorick hortlakları ve Rumble Q gibi saf yetenek hasarlarını kesinlikle engelleyemez."
+        "answer": "Kör Eden Dart normal saldırıları boşa çıkarır. Darius W gibi normal saldırıyı güçlendiren yeteneklerde de risklidir. Ezreal Q (Gizemli Atış) gibi isabet etkisi tetikleyen yetenekler ile Aatrox Q, Malphite Q/E, Mordekaiser Q ve Rumble Q gibi yetenek hasarları ise körlükten etkilenmez."
       },
       {
         "question": "Sıvışma (Tenacity) Teemo’nun kör etme süresini kısaltır mı?",
@@ -1874,7 +1907,7 @@ export const bilgirotasiOyunBPosts: Post[] = [
     "categorySlug": "oyun-donanim",
     "authorId": "author-1",
     "publishedAt": "2026-10-31",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2027-01-01",
     "readTime": "7 dk",
     "coverImage": "https://images.unsplash.com/photo-1605901309584-818e25960a8f?w=1200&auto=format&fit=crop&q=80",
     "tags": [
@@ -1883,8 +1916,30 @@ export const bilgirotasiOyunBPosts: Post[] = [
       "Mobil Oyun",
       "Strateji"
     ],
+    "sources": [
+      {
+        "title": "Clash of Clans Wiki: Belediye Binası seviyesine göre bina sayıları (İngilizce)",
+        "url": "https://clashofclans.fandom.com/wiki/Town_Hall"
+      },
+      {
+        "title": "Clash of Clans Wiki: Klan Kalesi kapasitesi (İngilizce)",
+        "url": "https://clashofclans.fandom.com/wiki/Clan_Castle"
+      },
+      {
+        "title": "Clash of Clans Wiki: Elektro Ejderha zincir mesafesi (İngilizce)",
+        "url": "https://clashofclans.fandom.com/wiki/Electro_Dragon"
+      },
+      {
+        "title": "Clash of Clans Wiki: X-Yayı (İngilizce)",
+        "url": "https://clashofclans.fandom.com/wiki/X-Bow/Home_Village"
+      },
+      {
+        "title": "Clash of Clans Wiki: Hava Patlatıcı (İngilizce)",
+        "url": "https://clashofclans.fandom.com/wiki/Air_Sweeper"
+      }
+    ],
     "content": {
-      "lead": "Clash of Clans’ta özellikle 10. Belediye Binası (TH10) seviyesine geçildiğinde Cehennem Kuleleri, 3. X-Yayı ve Kuşatma Makineleri oyuna dahil olduğu için ezbere ve simetrik köyler kolayca 3 yıldız yer. Hem Belediye 10 savaş düzeni kurarken hem de 8. Belediye Binası’nda (TH8) Ejderha ve Domuz Binicisi saldırılarını durdururken, amacınıza (Savaş, Kupa veya Ganimet) uygun geometriyi ve savunma mesafelerini doğru hesaplamanız gerekir.",
+      "lead": "Clash of Clans’ta özellikle 10. Belediye Binası (TH10) seviyesine geçildiğinde Cehennem Kuleleri, 3. X-Yayı ve klan arkadaşlarından istenebilen Kuşatma Makineleri oyuna dahil olduğu için ezbere ve simetrik köyler kolayca 3 yıldız yer. Hem Belediye 10 savaş düzeni kurarken hem de 8. Belediye Binası’nda (TH8) Ejderha ve Domuz Binicisi saldırılarını durdururken, amacınıza (Savaş, Kupa veya Ganimet) uygun geometriyi ve savunma mesafelerini doğru hesaplamanız gerekir.",
       "sections": [
         {
           "id": "th10-ve-th8-koy-duzeni-karsilastirma-tablosu",
@@ -1948,7 +2003,7 @@ export const bilgirotasiOyunBPosts: Post[] = [
           ],
           "bullets": [
             "Cehennem Kulesi Tekli (Single) vs Çoklu (Multi) Hedef Tercihi: En dengeli TH10 savaş kurulumu 1 Tekli + 1 Çoklu hibrit düzendir. Tekli Cehennem Kulesi Kraliçe Yürüyüşü, Pekka, Golem ve Ejderhaları saniyeler içinde eritirken; Çoklu Cehennem Kulesi Cadı (Zap Witch), Madenci (Hybrid), Balon ve Yarasa büyüsü sürülerini durdurur. Klan Savaşı’nda rakip klan ağırlıklı Ejderha kullanıyorsa ikisini de Tekli, Cadı/Madenci ağırlıklıysa ikisini Çoklu (veya 1+1) ayarlamak kazanma oranını yükseltir.",
-            "3 Adet X-Yayı Yerleşimi: En az 2 X-Yayını mutlaka Kara ve Hava (Ground & Air) modunda tutun; aksi hâlde Ejderha ve Lav Tazısı–Balon saldırılarına karşı köyün hava hasarı yetersiz kalır. X-Yaylarını dış duvardan en az 4 kare içeri yerleştirin ki Okçu Kraliçe duvarı kırmadan dışarıdan X-Yayını temizleyemesin.",
+            "3 Adet X-Yayı Yerleşimi: En az 2 X-Yayını mutlaka Kara ve Hava (Ground & Air) modunda tutun; aksi hâlde Ejderha ve Lav Tazısı–Balon saldırılarına karşı köyün hava hasarı yetersiz kalır. X-Yaylarını dış sıraya değil ara bölmelere yerleştirin; böylece menzilli birlikler duvar dışından kolayca vuramaz.",
             "Klan Kalesi Merkezileştirme (Çekilemez / Unlurable): Klan Kalesi köyün en yüksek değer üreten savunmasıdır. Tetikleme çemberi duvarların içinde kalacak şekilde tam merkeze yerleştirin; böylece rakip tek bir Domuz Binicisi veya Balonla savunma birliklerinizi dışarı çekip köşede kolayca öldüremez. TH10 savaş kalesinde Süper Minyon + Kelle Avcısı + Okçu veya Ejderha + Balon dizilimi en zorlayıcı kombinasyonlardır.",
             "Tomruk Fırlatıcı (Log Launcher) Hattını Bozma: TH10 saldırılarının çoğu klan kalesinden gelen Tomruk Fırlatıcı ile yapılır. Belediye Binası, Cehennem Kuleleri ve Klan Kalesini kesinlikle aynı düz çizgi (lineer eksen) üzerine dizmeyin; aksi takdirde Tomruk Fırlatıcı tek hatta köyün tamamını yarar."
           ]
@@ -1957,7 +2012,7 @@ export const bilgirotasiOyunBPosts: Post[] = [
           "id": "ejderha-elektro-ejderha-ve-hava-savunmasi-dizilimi",
           "heading": "3. Ejderha (Zap Dragon) ve Elektro Ejderha Saldırılarına Karşı Savunma Dizilimi",
           "paragraphs": [
-            "Hem normal Klan Savaşlarında hem de Klan Savaşı Ligi’nde (CWL) TH10 köylerin en sık maruz kaldığı iki saldırı; TH10 rakiplerin Yıldırım + Ejderha (Zap Dragon) ordusu ile TH11 rakiplerin üstten gelen Elektro Ejderha saldırılarıdır. Her iki orduya karşı köy geometrisinde küçük ama belirleyici iki kural hayat kurtarır:"
+            "Hem normal Klan Savaşlarında hem de Klan Savaşı Ligi’nde (CWL) TH10 köylerin karşılaştığı başlıca iki hava saldırısı; TH10 rakiplerin Yıldırım + Ejderha (Zap Dragon) ordusu ile TH11 rakiplerin üstten gelen Elektro Ejderha saldırılarıdır. Her iki orduya karşı köy geometrisinde küçük ama belirleyici iki kural hayat kurtarır:"
           ],
           "steps": [
             {
@@ -1966,7 +2021,7 @@ export const bilgirotasiOyunBPosts: Post[] = [
             },
             {
               "title": "Elektro Ejderha İçin 2 Kare Boşluk Kuralı",
-              "description": "Elektro Ejderha’nın zincirleme şimşeği binalar arasında 1 karelik boşluktan sıçrayabilir ancak 2 karelik boşluktan kesinlikle atlayamaz. Özellikle CWL’de TH11 rakiplere karşı oynuyorsanız ana savunma adalarının arasında 2 boş kare bırakmak zincir hasarını %60’a kadar azaltır."
+              "description": "Elektro Ejderha’nın zincirleme şimşeği binalar arasında 1 karelik boşluktan sıçrayabilir ancak 2 karelik boşluk zinciri keser. Özellikle CWL’de TH11 rakiplere karşı oynuyorsanız ana savunma adalarının arasında 2 boş kare bırakmak zincirin etkisini belirgin biçimde azaltır."
             },
             {
               "title": "Hava Patlatıcı ve Siyah Hava Mayını Geometrisi",
@@ -1996,11 +2051,11 @@ export const bilgirotasiOyunBPosts: Post[] = [
       },
       {
         "question": "TH10 Klan Kalesine savunma için hangi birlikler konulmalıdır?",
-        "answer": "35 birim kapasiteli TH10 Klan Kalesi için en etkili savaş kombinasyonları; 2 Süper Minyon + 1 Kelle Avcısı + 5 Okçu, 1 Lav Tazısı + 1 Balon (hava/Kraliçe oyalamak için) veya 1 Ejderha + 1 Bebek Ejderha + 5 Okçu dizilimleridir."
+        "answer": "35 birim kapasiteli TH10 Klan Kalesi dolduran örnek kombinasyonlar: 2 Süper Minyon + 1 Kelle Avcısı + 5 Okçu, 1 Lav Tazısı + 1 Balon (hava/Kraliçe oyalamak için) veya 1 Ejderha + 1 Bebek Ejderha + 5 Okçu dizilimleridir."
       },
       {
         "question": "Ganimet düzeninde tüm depoları tek bir merkez bölmede toplamak neden yanlıştır?",
-        "answer": "Tüm Altın, İksir ve Kara İksir depolarını tek odada topladığınızda rakip bir Kuşatma Makinesi veya Zıplatma Büyüsü ile merkeze ulaştığı anda ganimetin %100’ünü tek seferde çalar. Sadece Kara İksir’i merkeze alıp Altın ve İksir depolarını 4 ayrı bölmeye dağıtmak ganimet kaybını en az yarı yarıya sınırlar."
+        "answer": "Tüm Altın, İksir ve Kara İksir depolarını tek odada topladığınızda rakip bir Kuşatma Makinesi veya Zıplatma Büyüsü ile merkeze ulaştığında çalınabilir ganimetin tamamına tek hamlede erişir. Sadece Kara İksir’i merkeze alıp Altın ve İksir depolarını 4 ayrı bölmeye dağıtmak saldırganı ganimetin tamamı için daha çok bölme aşmaya zorlar."
       }
     ]
   },
@@ -2012,7 +2067,7 @@ export const bilgirotasiOyunBPosts: Post[] = [
     "categorySlug": "oyun-donanim",
     "authorId": "author-1",
     "publishedAt": "2026-10-31",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2027-01-01",
     "readTime": "7 dk",
     "coverImage": "https://images.unsplash.com/photo-1627856013091-fed6e4e30025?w=1200&auto=format&fit=crop&q=80",
     "tags": [
@@ -2021,6 +2076,16 @@ export const bilgirotasiOyunBPosts: Post[] = [
       "Sistem Gereksinimleri",
       "Hayatta Kalma Oyunları"
     ],
+    "sources": [
+      {
+        "title": "Steam: Sons of the Forest sistem gereksinimleri",
+        "url": "https://store.steampowered.com/app/1326470/Sons_Of_The_Forest/"
+      },
+      {
+        "title": "Steam: Subnautica: Below Zero sistem gereksinimleri",
+        "url": "https://store.steampowered.com/app/848450/Subnautica_Below_Zero/"
+      }
+    ],
     "content": {
       "lead": "Sons of the Forest ve Subnautica: Below Zero, her ikisi de Unity oyun motoruyla geliştirilmiş ve geniş haritalarda üs inşa etme (base building) odaklı hayatta kalma oyunlarıdır. Ancak sahne yoğunluğu, dinamik mevsim/ışıklandırma ve çok oyunculu yapay zekâ yükü nedeniyle iki oyunun talep ettiği işlemci, RAM ve ekran kartı seviyesi birbirinden ciddi biçimde ayrılır.",
       "sections": [
@@ -2028,7 +2093,7 @@ export const bilgirotasiOyunBPosts: Post[] = [
           "id": "sons-of-the-forest-vs-subnautica-sistem-tablosu",
           "heading": "1. Sons of the Forest vs Subnautica: Below Zero PC Sistem Gereksinimleri Tablosu",
           "paragraphs": [
-            "Aşağıdaki karşılaştırma tablosunda her iki oyunun resmi minimum ve önerilen PC donanım gereksinimleri ile 1080p akıcı deneyim için gerçek kullanımda dikkat edilmesi gereken bellek ve depolama kriterleri yan yana verilmiştir."
+            "Aşağıdaki karşılaştırma tablosunda her iki oyunun Steam mağaza sayfalarındaki resmi minimum ve önerilen gereksinimleri yan yana verilmiştir. Geliştiriciler bu donanımların kaç FPS vereceğini belirtmiyor."
           ],
           "table": {
             "caption": "Sons of the Forest ve Subnautica: Below Zero Minimum / Önerilen PC Donanım Karşılaştırması",
@@ -2044,43 +2109,36 @@ export const bilgirotasiOyunBPosts: Post[] = [
                 "İşlemci (CPU)",
                 "Intel Core i5-8400 / AMD Ryzen 3 3300X",
                 "Intel Core i7-8700K / AMD Ryzen 5 3600X",
-                "Intel Core i3 / AMD Ryzen 3 (2,6 GHz, 4 çekirdek)",
-                "Intel Core i5 / AMD Ryzen 5 (3,0 GHz+)"
+                "Intel Core i3 4XXX serisi / AMD Ryzen 3 (2,6 GHz+)",
+                "Intel Core i5 4XXX serisi / AMD Ryzen 5 (3 GHz+)"
               ],
               [
                 "Bellek (RAM)",
                 "12 GB RAM",
-                "16 GB RAM (Co-op Host için 32 GB önerilir)",
+                "16 GB RAM",
                 "8 GB RAM",
-                "8 – 16 GB RAM"
+                "8 GB RAM"
               ],
               [
                 "Ekran Kartı (GPU)",
                 "NVIDIA GTX 1060 (3 GB) / AMD RX 570 (4 GB)",
-                "NVIDIA GTX 1080 Ti / AMD RX 5700 XT (RTX 3060 / RX 6600 XT)",
-                "Intel HD 530 veya 1–2 GB DX11 GPU",
+                "NVIDIA GTX 1080 Ti / AMD RX 5700 XT",
+                "Intel HD 530 veya üstü",
                 "NVIDIA GTX 1050 Ti / AMD RX 570 (4 GB VRAM)"
               ],
               [
                 "Depolama ve SSD",
-                "20 GB boş alan (SSD şiddetle önerilir)",
-                "20 GB NVMe / SATA SSD",
+                "20 GB boş alan (SSD tercih edilir)",
+                "20 GB boş alan (SSD tercih edilir)",
                 "15 GB boş alan",
-                "15 GB SSD (biyom takılmalarını önler)"
+                "15 GB boş alan"
               ],
               [
                 "İşletim Sistemi / API",
                 "Windows 10 64-bit / DirectX 11",
-                "Windows 10 veya 11 64-bit / DirectX 11",
-                "Windows 7/10 64-bit / macOS / DirectX 11",
-                "Windows 10/11 64-bit / DirectX 11"
-              ],
-              [
-                "Hedef Performans",
-                "1080p Düşük + FSR/DLSS (30–45 FPS)",
-                "1080p Yüksek + DLSS/FSR Kalite (60–90 FPS)",
-                "720p–1080p Düşük (30–50 FPS)",
-                "1080p Yüksek (60+ FPS stabil)"
+                "Windows 10 64-bit / DirectX 11",
+                "Windows 7 64-bit / DirectX 11 (Steam için Windows 10 ve üzeri gerekir)",
+                "Windows 10 64-bit / DirectX 11"
               ]
             ]
           }
@@ -2092,7 +2150,7 @@ export const bilgirotasiOyunBPosts: Post[] = [
             "Her iki yapım da Unity motorunu kullandığı için belirli bir noktadan sonra ekran kartı kadar işlemcinin tek çekirdek performansına (draw call işleme hızına) duyarlıdır. Sons of the Forest’ta yoğun ağaç yaprakları, mevsim geçişleriyle yağan kar, su yansımaları ve mağaralardaki dinamik fener gölgeleri orta sınıf GPU’larda ani FPS düşüşlerine yol açabilir. Subnautica: Below Zero ise daha hafif olsa da buzullardan derin su altı biyomlarına hızlı geçişlerde disk okuma ve gölgelendirici takılması yaşatabilir."
           ],
           "bullets": [
-            "DLSS ve AMD FSR Ölçekleme (Sons of the Forest): NVIDIA RTX ekran kartlarında DLSS Kalite (Quality), GTX veya AMD ekran kartlarında AMD FSR 3 / FSR 2 Kalite modunu açmak görsel netliği koruyarak FPS’i %25 ila %40 arasında artırır.",
+            "DLSS ve AMD FSR Ölçekleme (Sons of the Forest): NVIDIA RTX ekran kartlarında DLSS Kalite (Quality), GTX veya AMD ekran kartlarında AMD FSR Kalite modunu açmak görüntü netliğinden az ödün vererek FPS’i artırır. Kazanç ekran kartına ve çözünürlüğe göre değişir.",
             "Gölge Kalitesi, Sis ve Mikro Gölgelendirme: Sons of the Forest’ta Gölge Kalitesi (Shadow Quality) ile Sis Kalitesi (Fog Quality) ayarlarını Orta veya Düşük’e çekmek ve Mikro Gölgelendirme (Micro Shadowing) seçeneğini kapatmak ekran kartı yükünü dramatik biçimde hafifletir.",
             "Çizim Mesafesi (Draw Distance) ve Bitki Örtüsü: Orman içinde 60 FPS altında kalıyorsanız Çizim Mesafesi’ni Orta ve Çim/Bitki Yoğunluğunu Düşük seviyesine indirin; bu iki ayar doğrudan işlemci darboğazını rahatlatır.",
             "Subnautica: Below Zero Akıcılık Ayarları: Su Kalitesi’ni Orta, Ekran Alanı Yansımaları’nı (Screen Space Reflections) Düşük veya Kapalı tutmak ve oyunu mutlaka SSD’ye kurmak Seatruck ile hızlı seyir hâlindeyken oluşan harita yükleme donmalarını ortadan kaldırır."
@@ -2102,8 +2160,8 @@ export const bilgirotasiOyunBPosts: Post[] = [
           "id": "coop-ve-buyuk-us-performans-ipuclari",
           "heading": "3. Çok Oyunculu (Co-op) ve Büyük Üs İnşasında Performans İpuçları",
           "paragraphs": [
-            "Sons of the Forest’ı arkadaşlarınızla co-op oynarken ev sahibi (Host) olan bilgisayar yalnızca kendi oyun görüntüsünü işlemekle kalmaz; aynı zamanda tüm haritadaki yamyam kamplarının, mutantların, Kelvin ve Virginia yapay zekâsının, mevsim fiziğinin ve inşa edilen tüm kütük yapıların sunucu hesaplamasını da üstlenir. Bu nedenle grupta en güçlü işlemciye ve en az 16–32 GB RAM’e sahip kişinin sunucuyu kurması gerekir.",
-            "Oyun ilerleyip yüzlerce kütükten oluşan dev üsler ve onlarca meşale/ışık kaynağı yerleştirildiğinde, Unity’nin dinamik gölge hesaplaması sebebiyle ev sahibi bilgisayarın FPS’i yarı yarıya düşebilir. 4 veya daha fazla kişiyle uzun süreli kayıt oynayacaksanız ücretsiz SteamCMD üzerinden ayrı bir Adanmış Sunucu (Dedicated Server) kurmak, ev sahibi oyuncunun bilgisayarındaki CPU ve RAM yükünü tamamen ayırır."
+            "Sons of the Forest’ı arkadaşlarınızla co-op oynarken ev sahibi (Host) olan bilgisayar yalnızca kendi oyun görüntüsünü işlemekle kalmaz; aynı zamanda tüm haritadaki yamyam kamplarının, mutantların, Kelvin ve Virginia yapay zekâsının, mevsim fiziğinin ve inşa edilen tüm kütük yapıların sunucu hesaplamasını da üstlenir. Bu nedenle grupta en güçlü işlemciye ve en az 16 GB RAM’e sahip kişinin sunucuyu kurması gerekir.",
+            "Oyun ilerleyip yüzlerce kütükten oluşan dev üsler ve onlarca meşale/ışık kaynağı yerleştirildiğinde, Unity’nin dinamik gölge hesaplaması sebebiyle ev sahibi bilgisayarın FPS’i belirgin biçimde düşebilir. 4 veya daha fazla kişiyle uzun süreli kayıt oynayacaksanız ücretsiz SteamCMD üzerinden ayrı bir Adanmış Sunucu (Dedicated Server) kurmak, ev sahibi oyuncunun bilgisayarındaki CPU ve RAM yükünü tamamen ayırır."
           ],
           "callout": {
             "type": "warning",
@@ -2116,11 +2174,11 @@ export const bilgirotasiOyunBPosts: Post[] = [
     "faqs": [
       {
         "question": "Sons of the Forest 8 GB RAM ile oynanır mı?",
-        "answer": "Resmi minimum gereksinim 12 GB RAM’dir. 8 GB RAM’li bilgisayarlarda oyun açılsa bile harita yüklenirken, mağaraya girerken veya co-op oturumlarında sık sık donma ve masaüstüne atma yaşanır; akıcı deneyim için 16 GB RAM önerilir."
+        "answer": "Resmi minimum gereksinim 12 GB RAM’dir. 8 GB RAM’li bilgisayarlarda oyun açılsa bile donma ve çökme riski vardır. Geliştiricinin önerdiği miktar 16 GB’tır."
       },
       {
         "question": "Subnautica: Below Zero dahili (onboard) ekran kartıyla çalışır mı?",
-        "answer": "Evet, Intel HD 530 veya modern AMD Radeon / Intel Iris Xe dahili grafik yongalarında 720p–1080p Düşük ayarlarda oynanabilir. Ancak 60 FPS akıcılık için en az GTX 1050 Ti / RX 570 sınıfı harici bir ekran kartı ve 8–16 GB çift kanal RAM önerilir."
+        "answer": "Evet. Steam’deki minimum gereksinim Intel HD 530 veya üstü dahili grafik birimidir; düşük ayarlarda oynamayı bekleyin. Önerilen ekran kartı GTX 1050 Ti veya RX 570 (4 GB), önerilen bellek 8 GB’tır."
       },
       {
         "question": "Sons of the Forest’ta büyük bir üs kurduktan sonra FPS neden çok düşüyor?",
@@ -2132,7 +2190,7 @@ export const bilgirotasiOyunBPosts: Post[] = [
       },
       {
         "question": "Her iki oyun için de SSD kurulumu gerçekten gerekli mi?",
-        "answer": "Sons of the Forest’ta SSD neredeyse zorunludur; HDD’de harita dokuları geç yüklenir ve mağara girişlerinde uzun donmalar oluşur. Subnautica: Below Zero HDD’de çalışsa da su altı biyom geçişlerindeki takılmaları önlemek için SSD’ye kurulması tavsiye edilir."
+        "answer": "Zorunlu değil. Sons of the Forest’ın Steam sayfasında SSD “tercih edilen” depolama olarak geçiyor. Subnautica: Below Zero için ise SSD şartı belirtilmemiş. Her iki oyunda da SSD yükleme sürelerini kısaltır."
       }
     ]
   }
