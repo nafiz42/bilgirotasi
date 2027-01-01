@@ -1,7 +1,6 @@
 import React from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { authors } from '@/data/authors';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import {
   ShieldCheck,
@@ -18,7 +17,7 @@ import {
 export const metadata: Metadata = {
   title: 'Hakkımızda, Yayın İlkeleri ve Künye',
   description:
-    'Bilgi Rotası’nın kuruluş amacı, 4 aşamalı içerik doğrulama metodolojisi, yayın ilkeleri, hesaplama araçları ve kurumsal künye bilgileri.',
+    'Bilgi Rotası’nın kuruluş amacı, içerik hazırlama yöntemi, yayın ilkeleri, hesaplama araçları ve kurumsal künye bilgileri.',
   alternates: {
     canonical: '/hakkimizda'
   }
@@ -85,7 +84,7 @@ export default function AboutPage() {
             Editöryel Bağımsızlık ve Şeffaflık
           </h2>
           <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-            Rehberlerimizde yer alan tüm adımlar; ilgili bakanlıkların, ÖSYM’nin, e-Devlet Kapısı’nın ve donanım/yazılım üreticilerinin resmi belgeleri referans alınarak hazırlanır ve makale sonunda kaynak bağlantılarıyla açıkça paylaşılır.
+            Resmî işlem rehberlerinde bakanlıkların, ÖSYM’nin ve e-Devlet Kapısı’nın belgelerini esas alır, kaynak bağlantılarını yazının sonunda paylaşırız.
           </p>
         </div>
       </div>
@@ -95,11 +94,11 @@ export default function AboutPage() {
         <div className="flex items-center gap-2.5">
           <BookOpen className="w-5 h-5 text-blue-600 dark:text-blue-400" />
           <h2 className="text-lg sm:text-xl font-black text-slate-900 dark:text-white">
-            4 Aşamalı İçerik Hazırlama ve Doğrulama Sürecimiz
+            İçerik Hazırlama İlkelerimiz
           </h2>
         </div>
         <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-          Bilgi Rotası’nda yayımlanan her rehber ve dijital hesaplama aracı, yayına alınmadan önce aşağıdaki dört kalite kontrol aşamasından geçer:
+          Rehberleri hazırlarken ve güncellerken şu dört ilkeyi esas alıyoruz:
         </p>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -109,17 +108,17 @@ export default function AboutPage() {
               1. Birincil Kaynak ve Mevzuat Taraması
             </div>
             <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
-              Konuyla ilgili Resmi Gazete kararları, ÖSYM başvuru kılavuzları, e-Devlet hizmet ekranları veya üretici teknik dokümanları doğrudan birincil kaynağından incelenir.
+              Konuyla ilgili Resmi Gazete kararları, ÖSYM başvuru kılavuzları, e-Devlet hizmet ekranları veya üretici teknik dokümanları esas alınır. Birincil kaynağa ulaşılamadığında kullanılan kaynak yazıda gösterilir.
             </p>
           </div>
 
           <div className="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/60 dark:border-slate-800 space-y-1.5">
             <div className="flex items-center gap-2 text-xs font-extrabold text-blue-600 dark:text-blue-400">
               <CheckCircle2 className="w-4 h-4" />
-              2. Uygulamalı Test ve Adımlandırma
+              2. Adım Adım Anlatım
             </div>
             <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
-              Windows, Android, iOS ve oyun (CS2, Valorant vb.) rehberlerindeki menü adımları ile konsol komutları bizzat test edilerek güncel arayüz isimleriyle numaralandırılır.
+              Menü adımları ve komutlar sırayla numaralandırılır. Arayüzler sürüme göre değişebildiği için farklılıklar yazıda belirtilir.
             </p>
           </div>
 
@@ -139,7 +138,7 @@ export default function AboutPage() {
               4. Periyodik Güncelleme ve Düzeltme
             </div>
             <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
-              Yönetmelik, sınav katsayısı veya uygulama menüsü değişikliklerinde içeriklerimiz yeniden gözden geçirilir; okurlarımızdan gelen düzeltme talepleri 48 saat içinde değerlendirilir.
+              Yönetmelik, sınav katsayısı veya uygulama menüsü değişikliklerinde içeriklerimiz yeniden gözden geçirilir; okurlardan gelen düzeltme talepleri değerlendirilir.
             </p>
           </div>
         </div>
@@ -166,51 +165,14 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Editöryal Kadro ve Uzman Yazarlar (E-E-A-T) */}
-      <section className="p-6 sm:p-8 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 space-y-6">
-        <div className="flex items-center gap-2.5">
-          <Users className="w-5 h-5 text-blue-600 dark:text-blue-400" />
-          <div>
-            <h2 className="text-lg sm:text-xl font-black text-slate-900 dark:text-white">
-              Editöryal Kadromuz ve Alan Uzmanlarımız
-            </h2>
-            <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
-              İçeriklerimiz her biri kendi alanında uzman, doğrulanmış editörlerimiz tarafından araştırılır ve hazırlanır.
-            </p>
-          </div>
-        </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
-          {authors.map((author) => (
-            <div
-              key={author.id}
-              className="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/70 dark:border-slate-800 space-y-3 flex flex-col justify-between"
-            >
-              <div className="space-y-3">
-                <div className="flex items-center gap-3">
-                  {author.avatar && (
-                    <img
-                      src={author.avatar}
-                      alt={author.name}
-                      className="w-12 h-12 rounded-xl object-cover ring-2 ring-blue-500/20"
-                    />
-                  )}
-                  <div>
-                    <h3 className="font-bold text-sm sm:text-base text-slate-900 dark:text-white">
-                      {author.name}
-                    </h3>
-                    <p className="text-[11px] font-semibold text-blue-600 dark:text-blue-400">
-                      {author.role}
-                    </p>
-                  </div>
-                </div>
-                <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
-                  {author.bio}
-                </p>
-              </div>
-            </div>
-          ))}
-        </div>
+      {/* İçerikler nasıl hazırlanıyor */}
+      <section className="p-6 sm:p-8 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 space-y-3">
+        <h2 className="text-lg sm:text-xl font-black text-slate-900 dark:text-white">
+          Yazıları kim, nasıl hazırlıyor?
+        </h2>
+        <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+          Yazılar kişi adıyla değil, Bilgi Rotası adıyla yayımlanır ve sorumluluğu yayıncıya aittir. Araştırma ve metin hazırlığında yapay zekâ araçlarından da yararlanıyoruz. Bir yazıda kullanılan kaynaklar yazının sonunda listelenir; resmî işlem yapmadan önce bu kaynaklardaki güncel bilgiyi kontrol etmenizi öneririz.
+        </p>
       </section>
 
       {/* Künye / Publisher Info */}
@@ -231,7 +193,7 @@ export default function AboutPage() {
           <div className="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/60 dark:border-slate-800">
             <span className="text-slate-400 font-semibold block mb-1">Yayın Sorumlusu &amp; Geliştirici</span>
             <p className="font-bold text-slate-900 dark:text-white">
-              Konhan Software &amp; Bilgi Rotası Yayın Ekibi
+              Konhan Software
             </p>
           </div>
           <div className="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/60 dark:border-slate-800">

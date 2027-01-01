@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { Compass, ArrowRight, Clock } from 'lucide-react';
 import { Post } from '@/types';
 import { categories } from '@/data/categories';
-import { getAuthorForPost } from '@/data/authors';
+import { publisher as author } from '@/data/authors';
 
 interface ArticleCardProps {
   post: Post;
@@ -20,7 +20,6 @@ const defaultCovers: Record<string, string> = {
 
 export default function ArticleCard({ post, variant = 'standard' }: ArticleCardProps) {
   const category = categories.find((c) => c.slug === post.categorySlug);
-  const author = getAuthorForPost(post.categorySlug, post.authorId);
   const coverImage = post.coverImage || defaultCovers[post.categorySlug] || defaultCovers['pratik-bilgiler'];
 
   if (variant === 'featured') {

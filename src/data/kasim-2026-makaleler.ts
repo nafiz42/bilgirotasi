@@ -8,7 +8,7 @@ export const kasim2026Makaleler: Post[] = [
     "description": "İşe giriş, vize, ehliyet ve kamu başvuruları için e-Devlet Adli Sicil Kaydı alma, kurum türü seçim tablosu, yabancı dilde belge ve e-Apostil rehberi.",
     "categorySlug": "e-devlet-basvurular",
     "authorId": "author-2",
-    "publishedAt": "2026-11-20",
+    "publishedAt": "2026-11-27",
     "updatedAt": "2026-12-06",
     "readTime": "6 dk",
     "featured": true,
@@ -184,7 +184,7 @@ export const kasim2026Makaleler: Post[] = [
     "description": "iPhone’da \"Depolama Alanı Neredeyse Dolu\" uyarısı alanlar için Sistem Verileri temizliği, WhatsApp medya yönetimi, iCloud Fotoğraflar optimizasyonu ve depolama tablosu.",
     "categorySlug": "teknoloji-mobil",
     "authorId": "author-3",
-    "publishedAt": "2026-11-20",
+    "publishedAt": "2026-11-27",
     "updatedAt": "2026-12-06",
     "readTime": "6 dk",
     "featured": true,
@@ -353,7 +353,7 @@ export const kasim2026Makaleler: Post[] = [
     "description": "Pomodoro 25/5 vs 50/10 vs 90/20 karşılaştırma tablosu, Aktif Hatırlama, Feynman Tekniği, 1-3-7-30 gün Aralıklı Tekrar planı ve YKS/KPSS/ALES sınav uygulama rehberi.",
     "categorySlug": "egitim-sinavlar",
     "authorId": "author-2",
-    "publishedAt": "2026-11-20",
+    "publishedAt": "2026-11-27",
     "updatedAt": "2026-12-06",
     "readTime": "7 dk",
     "coverImage": "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=1200&auto=format&fit=crop&q=80",
@@ -540,7 +540,7 @@ export const kasim2026Makaleler: Post[] = [
     "description": "Yoğuşmalı kombi gidiş suyu sıcaklığı (45–55 °C), kombi basıncı (1.2–1.5 bar), On/Off vs Modülasyonlu oda termostatı, termostatik vana 1–5 karşılıkları ve petek havası alma rehberi.",
     "categorySlug": "pratik-bilgiler",
     "authorId": "author-3",
-    "publishedAt": "2026-11-20",
+    "publishedAt": "2026-11-27",
     "updatedAt": "2026-12-06",
     "readTime": "7 dk",
     "featured": true,
@@ -755,8 +755,8 @@ export const kasim2026Makaleler: Post[] = [
     "description": "Sürücü belgesi yenileme, kayıp veya yıpranma başvurusu için NVİ randevu, e-Devlet sağlık bilgi formu, sınıf geçerlilik tablosu ve harç ödeme rehberi.",
     "categorySlug": "pratik-bilgiler",
     "authorId": "author-3",
-    "publishedAt": "2026-11-20",
-    "updatedAt": "2026-12-06",
+    "publishedAt": "2026-11-27",
+    "updatedAt": "2027-01-01",
     "readTime": "6 dk",
     "coverImage": "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=1200&auto=format&fit=crop&q=80",
     "tags": [
@@ -833,7 +833,7 @@ export const kasim2026Makaleler: Post[] = [
           "callout": {
             "type": "info",
             "title": "Güncel Harç, Değerli Kağıt ve Vakıf Payı Tutarları",
-            "message": "Sürücü belgesi değerli kağıt bedeli, Türk Polis Teşkilatını Güçlendirme Vakfı payı ve sınıf harçları her yıl yeniden değerleme oranına göre güncellenir. Başvuru öncesi kesin tutarları Gelir İdaresi Başkanlığı Dijital Vergi Dairesi (dijital.gib.gov.tr) veya nvi.gov.tr duyurularından kontrol ederek randevudan önce T.C. kimlik numaranızla ödeyin."
+            "message": "2027’de sürücü belgesi değerli kağıt bedeli 2.160 TL’dir. Yeni sınıf alanlar ayrıca harç öder: A sınıfı 2.863,20 TL, B sınıfı 8.634,40 TL (Resmî Gazete, 31 Aralık 2026). Vakıf payı bu tutarlara dahil değildir; randevudan önce ödeme ekranından kontrol edin."
           }
         },
         {

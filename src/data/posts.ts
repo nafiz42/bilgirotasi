@@ -2,11 +2,37 @@ import { Post } from '@/types';
 import { bilgirotasiPosts } from './bilgirotasi-posts';
 import { gamingNewsPosts } from './gaming-news-posts';
 import { kasim2026Makaleler } from './kasim-2026-makaleler';
+import { ocak2027Makaleler } from './ocak-2027-makaleler';
 import { aralik2026Makaleler } from './aralik-2026-makaleler';
 import { originalPostsA } from './original-posts-a';
 import { originalPostsB } from './original-posts-b';
 
-export const posts: Post[] = [
+/**
+ * Arşiv: kaynak gösterilmemiş ve Google aramasında karşılığı olmayan yazılar.
+ * Adresleri açılmaya devam eder ama noindex'tir; listelerde ve site haritasında yer almaz.
+ * Kaynaklandırılıp güncellenen yazıyı geri almak için slug'ını buradan silmek yeterlidir.
+ */
+const archivedSlugs = new Set<string>([
+  'gta-6-pc-gereksinimleri-hakkinda-dogrulama-rehberi',
+  'csgo-sistem',
+  'valorant-sistem-gereksinimleri-kontrol-rehberi',
+  'valorant-iade',
+  'valorant-skin-fiyat',
+  'valorant-ajans-acma',
+  'valorant-karakterler',
+  'valorant-sage',
+  'minecraft-ors',
+  'minecraft-huni',
+  'minecraft-iksir',
+  'lol-gwen-karakteri-hikayesi-ve-oyun-rolu',
+  'brawl-stars-oyun-ici-ilerleme-ve-taktik-onerileri',
+  'fortnite-bilgisayar-uyumlulugu-nasil-kontrol-edilir',
+  'autocad-bilgisayar-gereksinimleri-nasil-kontrol-edilir',
+  'javascript-iki-sayiyi-carpma-ornekleri'
+]);
+
+export const allPosts: Post[] = [
+  ...ocak2027Makaleler,
   ...aralik2026Makaleler,
   ...kasim2026Makaleler,
   ...gamingNewsPosts,
@@ -14,6 +40,12 @@ export const posts: Post[] = [
   ...originalPostsA,
   ...originalPostsB
 ];
+
+export const posts: Post[] = allPosts.filter((p) => !archivedSlugs.has(p.slug));
+
+export function isArchivedPost(slug: string): boolean {
+  return archivedSlugs.has(slug);
+}
 
 export function getAllPosts(): Post[] {
   return [...posts].sort(
@@ -24,7 +56,7 @@ export function getAllPosts(): Post[] {
 }
 
 export function getPostBySlug(slug: string): Post | undefined {
-  return posts.find((p) => p.slug === slug);
+  return allPosts.find((p) => p.slug === slug);
 }
 
 export function getPostsByCategory(categorySlug: string): Post[] {

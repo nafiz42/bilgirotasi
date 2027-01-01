@@ -2,10 +2,10 @@ import React from 'react';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
-import { getPostBySlug, getRelatedPosts, posts } from '@/data/posts';
+import { getPostBySlug, getRelatedPosts, allPosts, isArchivedPost } from '@/data/posts';
 import { Post } from '@/types';
 import { getCategoryBySlug } from '@/data/categories';
-import { getAuthorById, getAuthorForPost, authors } from '@/data/authors';
+import { publisher as author } from '@/data/authors';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import TableOfContents from '@/components/TableOfContents';
 import SocialShare from '@/components/SocialShare';
@@ -33,7 +33,7 @@ interface ArticlePageProps {
 }
 
 export async function generateStaticParams() {
-  return posts.map((p) => ({
+  return allPosts.map((p) => ({
     category: p.categorySlug,
     slug: p.slug
   }));
@@ -152,7 +152,6 @@ export async function generateMetadata({
   }
 
   const category = getCategoryBySlug(post.categorySlug);
-  const author = getAuthorForPost(post.categorySlug, post.authorId);
   const coverImage = post.coverImage || defaultCovers[post.categorySlug] || defaultCovers['pratik-bilgiler'];
   const pubDate = post.publishedAt || post.date || '2026-10-07';
   const updDate = post.updatedAt || post.date || pubDate;
@@ -162,7 +161,8 @@ export async function generateMetadata({
     title: post.title,
     description: post.description,
     keywords: tags,
-    authors: author ? [{ name: author.name }] : undefined,
+    authors: [{ name: author.name }],
+    ...(isArchivedPost(post.slug) ? { robots: { index: false, follow: true } } : {}),
     alternates: {
       canonical: `/kategori/${post.categorySlug}/${post.slug}`
     },
@@ -201,7 +201,6 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
   }
 
   const category = getCategoryBySlug(post.categorySlug);
-  const author = getAuthorForPost(post.categorySlug, post.authorId);
   const relatedPosts = getRelatedPosts(post.id, post.categorySlug, 3);
   const coverImage = post.coverImage || defaultCovers[post.categorySlug] || defaultCovers['pratik-bilgiler'];
   const pubDate = post.publishedAt || post.date || '2026-10-07';
@@ -318,6 +317,10 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
                   </div>
 
                   <div className="flex flex-wrap items-center gap-3 text-xs">
+                    <span className="inline-flex items-center gap-1">
+                      <Calendar className="w-3.5 h-3.5 text-blue-500" />
+                      Yayın: {formattedPublishedDate}
+                    </span>
                     <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-400 border border-emerald-200/60 dark:border-emerald-800/50 font-medium">
                       <RefreshCw className="w-3 h-3 text-emerald-500" />
                       Son Güncelleme: {formattedUpdatedDate}

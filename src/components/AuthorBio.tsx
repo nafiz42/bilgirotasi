@@ -23,7 +23,7 @@ export default function AuthorBio({ author }: { author: Author }) {
             <div>
               <div className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-blue-600 dark:text-blue-400">
                 <ShieldCheck className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400" />
-                <span>Doğrulanmış İçerik Uzmanı</span>
+                <span>Yayıncı</span>
               </div>
               <h4 className="text-base sm:text-lg font-bold text-slate-900 dark:text-slate-100">
                 {author.name}
@@ -37,10 +37,6 @@ export default function AuthorBio({ author }: { author: Author }) {
               Yayın İlkelerimiz &rarr;
             </Link>
           </div>
-
-          <p className="text-xs text-blue-600/90 dark:text-blue-400/90 font-medium">
-            {author.role}
-          </p>
 
           <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
             {author.bio}

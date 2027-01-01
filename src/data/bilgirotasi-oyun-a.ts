@@ -344,7 +344,7 @@ export const bilgirotasiOyunAPosts: Post[] = [
     "description": "Source 2 motoruyla yenilenen Counter-Strike 2’nin oyun kuralları, tur ekonomisi, duman fiziği, Premier modu ve yeni başlayanlar için temel ipuçları.",
     "categorySlug": "oyun-donanim",
     "authorId": "author-1",
-    "publishedAt": "2026-10-28",
+    "publishedAt": "2026-10-31",
     "updatedAt": "2026-12-06",
     "readTime": "7 dk",
     "coverImage": "https://images.unsplash.com/photo-1625805866449-3589fe3f71a3?w=1200&auto=format&fit=crop&q=80",
@@ -498,7 +498,7 @@ export const bilgirotasiOyunAPosts: Post[] = [
     "description": "JavaScript’te * çarpma operatörü kullanımı, HTML input değerlerini sayıya dönüştürme (Number, parseFloat), NaN kontrolü ve ondalık yuvarlama örnekleri.",
     "categorySlug": "teknoloji-mobil",
     "authorId": "author-1",
-    "publishedAt": "2026-10-27",
+    "publishedAt": "2026-10-31",
     "updatedAt": "2026-12-06",
     "readTime": "7 dk",
     "coverImage": "https://images.unsplash.com/photo-1584438784894-089d6a62b8fa?w=1200&auto=format&fit=crop&q=80",
@@ -647,7 +647,7 @@ export const bilgirotasiOyunAPosts: Post[] = [
     "description": "Brawl Stars’ta altın, güç puanı ve mücevherleri verimli kullanma, karakter geliştirme sırası, oyun modlarına göre seçim ve Supercell ID güvenliği.",
     "categorySlug": "oyun-donanim",
     "authorId": "author-1",
-    "publishedAt": "2026-10-25",
+    "publishedAt": "2026-10-31",
     "updatedAt": "2026-12-06",
     "readTime": "7 dk",
     "coverImage": "https://images.unsplash.com/photo-1592155931584-901ac15763e3?w=1200&auto=format&fit=crop&q=80",
@@ -790,7 +790,7 @@ export const bilgirotasiOyunAPosts: Post[] = [
     "description": "Fortnite için minimum, önerilen ve rekabetçi PC sistem gereksinimleri, DirectX 12 vs Performans Modu seçimi ve depolama alanı kontrolü.",
     "categorySlug": "oyun-donanim",
     "authorId": "author-1",
-    "publishedAt": "2026-10-21",
+    "publishedAt": "2026-10-31",
     "updatedAt": "2026-12-06",
     "readTime": "7 dk",
     "coverImage": "https://images.unsplash.com/photo-1586182987320-4f376d39d787?w=1200&auto=format&fit=crop&q=80",
@@ -923,7 +923,7 @@ export const bilgirotasiOyunAPosts: Post[] = [
     "description": "VALORANT için minimum ve rekabetçi PC sistem gereksinimleri, işlemci önbelleğinin FPS’e etkisi ve Windows 11 Vanguard TPM 2.0 / Secure Boot uyumluluğu.",
     "categorySlug": "oyun-donanim",
     "authorId": "author-1",
-    "publishedAt": "2026-10-18",
+    "publishedAt": "2026-10-31",
     "updatedAt": "2026-12-06",
     "readTime": "7 dk",
     "coverImage": "https://images.unsplash.com/photo-1566577739112-5180d4bf9390?w=1200&auto=format&fit=crop&q=80",
@@ -1055,7 +1055,7 @@ export const bilgirotasiOyunAPosts: Post[] = [
     "description": "Grand Theft Auto VI (GTA 6) için resmi çıkış planı, tahmini PC donanım beklentileri, söylenti listelerden kaçınma ve bilgisayar toplama tavsiyeleri.",
     "categorySlug": "oyun-donanim",
     "authorId": "author-1",
-    "publishedAt": "2026-10-15",
+    "publishedAt": "2026-10-31",
     "updatedAt": "2026-12-06",
     "readTime": "7 dk",
     "coverImage": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=1200&auto=format&fit=crop&q=80",
@@ -1191,7 +1191,7 @@ export const bilgirotasiOyunAPosts: Post[] = [
     "description": "AutoCAD kurulumu ve akıcı mühendislik/mimarlık çizimleri için gereken işlemci tek çekirdek hızı, RAM kapasitesi, ekran kartı (VRAM) ve SSD gereksinimleri.",
     "categorySlug": "oyun-donanim",
     "authorId": "author-1",
-    "publishedAt": "2026-10-12",
+    "publishedAt": "2026-10-31",
     "updatedAt": "2026-12-06",
     "readTime": "7 dk",
     "coverImage": "https://images.unsplash.com/photo-1581092921461-eab62e97a780?w=1200&auto=format&fit=crop&q=80",
@@ -1324,7 +1324,7 @@ export const bilgirotasiOyunAPosts: Post[] = [
     "description": "LoL şampiyonu Kutsal Terzi Gwen’in Runeterra evrenindeki kökeni, pasif ve yetenek komboları, Kutsal Sis (W) kullanımı ve koridor eşleşmeleri.",
     "categorySlug": "oyun-donanim",
     "authorId": "author-1",
-    "publishedAt": "2026-10-10",
+    "publishedAt": "2026-10-31",
     "updatedAt": "2026-12-06",
     "readTime": "7 dk",
     "coverImage": "https://images.unsplash.com/photo-1555680202-c86f0e12f086?w=1200&auto=format&fit=crop&q=80",
@@ -1461,7 +1461,7 @@ export const bilgirotasiOyunAPosts: Post[] = [
     "description": "Minecraft’ta 31 demir külçesi ile örs yapımı tarifi, eşya onarma, büyülü kitap birleştirme, isim etiketi yazma ve \"Çok Pahalı!\" (Too Expensive) sınırını aşma.",
     "categorySlug": "oyun-donanim",
     "authorId": "author-1",
-    "publishedAt": "2026-10-07",
+    "publishedAt": "2026-10-31",
     "updatedAt": "2026-12-06",
     "readTime": "7 dk",
     "coverImage": "https://images.unsplash.com/photo-1587573089734-09cb69c0f2b4?w=1200&auto=format&fit=crop&q=80",
@@ -1607,7 +1607,7 @@ export const bilgirotasiOyunAPosts: Post[] = [
     "description": "Minecraft’ta 5 demir külçesi ve 1 sandık ile huni (hopper) yapımı, sandığa bağlama (Shift + sağ tık), otomatik fırın sistemi ve redstone kilitleme.",
     "categorySlug": "oyun-donanim",
     "authorId": "author-1",
-    "publishedAt": "2026-10-05",
+    "publishedAt": "2026-10-31",
     "updatedAt": "2026-12-06",
     "readTime": "7 dk",
     "coverImage": "https://images.unsplash.com/photo-1607853202273-797f1c22a38e?w=1200&auto=format&fit=crop&q=80",
@@ -1751,11 +1751,11 @@ export const bilgirotasiOyunAPosts: Post[] = [
     "id": "bilgirotasi-ek-minecraft-keep-inventory",
     "slug": "minecraft-keep-inventory",
     "title": "Minecraft Eşya Gitmeme Kodu (keepInventory): Ölünce Envanteri Koruma Ayarı Nasıl Açılır?",
-    "description": "Minecraft Java ve Bedrock sürümlerinde ölünce eşyaların ve deneyim puanlarının düşmesini engelleyen /gamerule keepInventory true komutu rehberi.",
+    "description": "Minecraft Java ve Bedrock sürümlerinde ölünce eşyaların ve deneyim puanlarının düşmesini engelleyen komut: 1.21.11 ve sonrasında keep_inventory, eski Java sürümlerinde keepInventory.",
     "categorySlug": "oyun-donanim",
     "authorId": "author-1",
-    "publishedAt": "2026-10-02",
-    "updatedAt": "2026-12-06",
+    "publishedAt": "2026-10-31",
+    "updatedAt": "2027-01-01",
     "readTime": "7 dk",
     "coverImage": "https://images.unsplash.com/photo-1551103782-8ab07afd45c1?w=1200&auto=format&fit=crop&q=80",
     "tags": [
@@ -1765,6 +1765,12 @@ export const bilgirotasiOyunAPosts: Post[] = [
       "Oyun Komutları",
       "Minecraft Rehberi"
     ],
+    "sources": [
+      {
+        "title": "Nodecraft: Minecraft 1.21.11 oyun kuralı adı değişiklikleri (İngilizce)",
+        "url": "https://nodecraft.com/support/games/minecraft/general/minecraft-update-1-21-11-gamerule-changes"
+      }
+    ],
     "content": {
       "lead": "Minecraft’ta lavlara düştüğünüzde, Nether’da veya derin madenlerde öldüğünüzde üzerinizdeki tüm zırhların, elmas/Netherite eşyaların ve biriktirdiğiniz deneyim seviyelerinin (XP) yere saçılmasını istemiyorsanız, oyunun yerleşik dünya kuralı olan keepInventory (eşya gitmeme kodu) ayarını açabilirsiniz. Bu kural etkinleştirildiğinde karakteriniz yeniden doğduğunda tüm envanteri, zırhı, kalkanı ve tecrübe puanları eksiksiz biçimde üzerinde kalır.",
       "sections": [
@@ -1772,7 +1778,7 @@ export const bilgirotasiOyunAPosts: Post[] = [
           "id": "keepinventory-komutu-nasil-yazilir",
           "heading": "1. Minecraft Eşya Gitmeme Kodu: Komut Satırından keepInventory Açma",
           "paragraphs": [
-            "Oyun içinde eşya gitmeme kodunu tek satırda etkinleştirmek için sohbet penceresini açıp sürümünüze uygun gamerule komutunu yazmanız yeterlidir. Özellikle Java Edition’da büyük/küçük harf duyarlılığı bulunduğu için \"keepInventory\" kelimesindeki \"I\" harfinin mutlaka büyük yazılması gerekir. Komutu bir kez onayladığınızda ayar o dünyanın kayıt dosyasına kalıcı olarak işlenir."
+            "Oyun içinde eşya gitmeme kodunu tek satırda etkinleştirmek için sohbet penceresini açıp sürümünüze uygun gamerule komutunu yazmanız yeterlidir. Java Edition 1.21.11 ile kural adları değişti: yeni sürümlerde komut /gamerule keep_inventory true, 1.21.10 ve öncesinde /gamerule keepInventory true şeklindedir. Eski adı yeni sürümde yazarsanız komut hata verebilir. Aşağıdaki adımlarda keepInventory geçen yerlerde sürümünüze uygun adı kullanın. Komutu bir kez onayladığınızda ayar o dünyanın kayıt dosyasına kalıcı olarak işlenir."
           ],
           "steps": [
             {
@@ -1781,11 +1787,11 @@ export const bilgirotasiOyunAPosts: Post[] = [
             },
             {
               "title": "2. Adım: Sürümünüze Uygun Kodu Girin",
-              "description": "Java Edition için /gamerule keepInventory true, Bedrock Edition için /gamerule keepinventory true yazıp Enter/Gönder’e basın."
+              "description": "Java Edition 1.21.11 ve sonrası için /gamerule keep_inventory true, daha eski Java sürümleri için /gamerule keepInventory true, Bedrock Edition için /gamerule keepinventory true yazıp Enter/Gönder’e basın."
             },
             {
               "title": "3. Adım: Kuralı Kapatmak İstediğinizde",
-              "description": "Ölünce eşyaların tekrar yere düşmesini isterseniz sondaki değeri false yapmanız (/gamerule keepInventory false) yeterlidir."
+              "description": "Ölünce eşyaların tekrar yere düşmesini isterseniz sondaki değeri false yapmanız (örneğin /gamerule keep_inventory false) yeterlidir."
             }
           ]
         },
@@ -1805,7 +1811,7 @@ export const bilgirotasiOyunAPosts: Post[] = [
             "rows": [
               [
                 "Komut Yazımı",
-                "/gamerule keepInventory true (Büyük I zorunlu)",
+                "1.21.11+: /gamerule keep_inventory true; eski sürüm: /gamerule keepInventory true",
                 "/gamerule keepinventory true (Harf duyarlılığı esnek)"
               ],
               [
@@ -1878,7 +1884,7 @@ export const bilgirotasiOyunAPosts: Post[] = [
     "faqs": [
       {
         "question": "/gamerule keepInventory true kodu neden çalışmıyor?",
-        "answer": "Java Edition’da büyük/küçük harf duyarlılığı vardır; \"keepinventory\" yerine ortadaki I harfi büyük olacak şekilde \"keepInventory\" yazılmalıdır. Ayrıca tek oyunculuda komut izni (veya geçici LAN paylaşımı), sunucularda ise Operatör (OP) yetkisi bulunmalıdır."
+        "answer": "En sık neden sürüm farkıdır: Java 1.21.11 ve sonrasında kuralın adı keep_inventory oldu. Daha eski Java sürümlerinde ise I harfi büyük olacak şekilde keepInventory yazılmalıdır. Ayrıca tek oyunculuda komut izni (veya geçici LAN paylaşımı), sunucularda ise Operatör (OP) yetkisi bulunmalıdır."
       },
       {
         "question": "keepInventory açıldığında XP (deneyim seviyesi) ve zırhlar da korunur mu?",

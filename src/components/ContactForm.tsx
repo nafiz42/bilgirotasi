@@ -11,17 +11,18 @@ export default function ContactForm() {
   const [message, setMessage] = useState('');
   const [submitted, setSubmitted] = useState(false);
 
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!name.trim() || !email.trim() || !message.trim()) return;
-    setSubmitted(true);
-  };
-
   const mailtoHref = `mailto:konhansoftware@gmail.com?subject=${encodeURIComponent(
     `[Bilgi Rotası] ${topic} - ${name}`
   )}&body=${encodeURIComponent(
     `Gönderen: ${name} (${email})\nKonu: ${topic}\nİlgili Sayfa: ${pageUrl || 'Belirtilmedi'}\n\nMesaj:\n${message}`
   )}`;
+
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!name.trim() || !email.trim() || !message.trim()) return;
+    window.location.href = mailtoHref;
+    setSubmitted(true);
+  };
 
   if (submitted) {
     return (
@@ -30,10 +31,10 @@ export default function ContactForm() {
           <CheckCircle2 className="w-7 h-7 text-emerald-600 dark:text-emerald-400 shrink-0" />
           <div>
             <h3 className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white">
-              Mesajınız Kaydedildi ve İletime Hazır
+              Son adım: e-postayı gönderin
             </h3>
             <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300">
-              Geri bildiriminiz için teşekkür ederiz. Editör ekibimiz talebinizi en geç 24–48 saat içinde inceleyecektir.
+              Mesajınız e-posta uygulamanızda hazırlandı. Bize ulaşması için oradan göndermeniz gerekir. Uygulama açılmadıysa aşağıdaki düğmeyi kullanın veya konhansoftware@gmail.com adresine yazın.
             </p>
           </div>
         </div>
@@ -43,7 +44,7 @@ export default function ContactForm() {
             className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition-colors"
           >
             <Mail className="w-4 h-4" />
-            E-Posta Uygulamasıyla Doğrudan Gönder
+            E-posta Uygulamasını Aç
           </a>
           <button
             type="button"

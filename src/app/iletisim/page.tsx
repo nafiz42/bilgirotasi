@@ -7,7 +7,7 @@ import { Mail, Megaphone, MessageSquare, Clock, ShieldCheck } from 'lucide-react
 export const metadata: Metadata = {
   title: 'İletişim, Geri Bildirim ve Reklam',
   description:
-    'Bilgi Rotası editör ekibiyle iletişime geçin. İçerik düzeltme talepleri, yeni hesaplama aracı önerileri ve reklam/iş birliği başvuruları için iletişim formu.',
+    'Bilgi Rotası ile iletişime geçin. İçerik düzeltme talepleri, yeni hesaplama aracı önerileri ve reklam/iş birliği başvuruları için iletişim formu.',
   alternates: { canonical: '/iletisim' }
 };
 
@@ -84,10 +84,10 @@ export default function ContactPage() {
         <div className="rounded-2xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900 space-y-2">
           <Clock className="h-6 w-6 text-emerald-600 dark:text-emerald-400" />
           <h2 className="text-sm font-bold text-slate-900 dark:text-slate-100">
-            Yanıt Süresi Standardımız
+            Yanıt Süresi
           </h2>
           <p className="text-xs text-slate-500 dark:text-slate-400">
-            Okur geri bildirimleri ve düzeltme talepleri hafta içi en geç <strong>24 – 48 saat</strong> içinde incelenerek yanıtlanır.
+            Hedefimiz, geri bildirim ve düzeltme taleplerini hafta içi <strong>48 saat</strong> içinde yanıtlamak.
           </p>
         </div>
       </section>

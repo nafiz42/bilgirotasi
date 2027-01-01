@@ -4,6 +4,11 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        source: '/kategori/oyun-donanim/gta-6-pc-gereksinimleri-hakkinda-dogrulama-rehberi',
+        destination: '/kategori/oyun-donanim/gta-6-pc-ne-zaman-cikacak-ve-on-yukleme-nasil-yapilir',
+        permanent: true
+      },
+      {
         source: '/kategori/teknoloji-mobil/instagram-hesabi-gecici-ve-kalici-kapatma-adimlari',
         destination: '/kategori/teknoloji-mobil/instagram-hesap-dondurma-gecici-kapatma-linki',
         permanent: true
