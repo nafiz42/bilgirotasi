@@ -197,60 +197,62 @@ export const games: GameItem[] = [
     title: 'Kaşif: Ormanda Hayatta Kalma ve Ev Yapma Oyunu',
     shortTitle: 'Kaşif',
     description:
-      'Ağaç kesin, taş toplayın, evinizi yapın ve gece gelen canavarlara karşı koyun. Bilgisayarda ve telefonda, tarayıcıda üyeliksiz oynanan ücretsiz 3B oyun.',
-    lead: 'Ağaç kesip taş toplayın, üç aşamada evinizi yapın ve gece çoğalan canavarları kılıcınızla yenip altın kazanın.',
-    duration: '5–10 dakika',
+      'Karanlık bir ormanda birinci şahıs hayatta kalma oyunu: ağaç devirin, kulübe yapın, ateş yakın, Gözcülerden korunun. Tarayıcıda ücretsiz ve üyeliksiz.',
+    lead: 'Ormana kendi gözünüzden bakın: ağaçları devirip kütükleri omzunuzda taşıyın, kulübenizi yapın ve karanlıkta sizi izleyen Gözcülere karşı ateşinizi canlı tutun.',
+    duration: '10–20 dakika',
     updatedAt: '2027-01-01',
     howTo: [
       '“Oyna” düğmesine basın ve oyun yüklenince “Misafir olarak oyna”yı seçin.',
-      'Bilgisayarda WASD veya ok tuşlarıyla yürüyün, Shift’i basılı tutarak koşun, boşluk tuşu veya sol tıkla vurun.',
-      'Telefonda ekranı yatay tutun. Sol tarafa dokunup parmağınızı sürükleyerek yürüyün, “Koş” düğmesini basılı tutarak koşun, “Vur” düğmesiyle vurun.',
-      'Ağaca, kayaya veya canavara yaklaşınca Kaşif doğru aleti kendisi seçer.',
-      'Yeterli malzemeniz olunca ev alanına gidip E tuşuyla, telefonda “Yap” düğmesiyle inşa edin. Esc veya “II” düğmesi oyunu duraklatır.'
+      'Bilgisayarda WASD ile yürüyün, fareyle bakın, Shift’i basılı tutarak koşun, sol tıkla vurun. E tuşu eşya toplar ve inşaata malzeme koyar.',
+      'Telefonda ekranı yatay tutun. Sol taraftaki kolla yürüyün, ekranın boş yerinde parmağınızı kaydırarak çevreye bakın; “Vur”, “Koş” ve “Işık” düğmeleri sağdadır.',
+      'B tuşuyla veya “İnşa” düğmesiyle bir yapı seçin. Şablon yeşilken vurarak yerleştirin, sonra yanına malzeme taşıyın. R veya “Çevir” şablonu döndürür, Q veya “Vazgeç” kapatır.',
+      'Hava kararınca F tuşuyla veya “Işık” düğmesiyle ışığınızı yakın. Esc veya “II” düğmesi oyunu duraklatır.'
     ],
     sections: [
       {
-        heading: 'Ev için ne kadar malzeme gerekir?',
-        paragraphs: ['Ev üç aşamada biter ve toplam 24 odun ile 12 taş ister. Her ağaç 3 odun, her kaya 3 taş verir; yani 8 ağaç ve 4 kaya yeter.'],
+        heading: 'Ağaç nasıl kesilir, kütük nasıl taşınır?',
+        paragraphs: [
+          'Büyük bir ağaç 6 balta vuruşunda devrilir ve yere çarpınca 4 kütüğe ayrılır. Devrilen gövdenin altında kalmayın, canınızı azaltır.',
+          'Kütükler çantaya girmez; omzunuzda en fazla 2 tane taşırsınız ve bu sırada koşamazsınız. Sopa için fidan kesin, taş için kaya kırın ya da yerden toplayın.'
+        ]
+      },
+      {
+        heading: 'Neler inşa edilir?',
+        paragraphs: ['Her yapı önce saydam bir şablon olarak yerleşir ve siz malzeme koydukça parça parça tamamlanır.'],
         bullets: [
-          'Temel: 8 taş',
-          'Duvarlar: 14 odun',
-          'Çatı: 10 odun ve 4 taş'
+          'Kamp ateşi: 6 taş ve 4 sopa. Isıtır, et pişirir, Gözcüleri uzak tutar',
+          'Kulübe: 12 kütük ve 6 sopa. İçi sıcaktır, gece uyuyup sabaha geçebilirsiniz',
+          'Kazık duvar: 4 kütük. Gözcülerin yolunu keser',
+          'Direk meşale: 3 sopa ve 2 taş. Çevresini aydınlatır'
         ]
       },
       {
-        heading: 'Geceye nasıl hazırlanmalı?',
+        heading: 'Gözcüler nasıl davranır?',
         paragraphs: [
-          'Bir gündüz 80 saniye, bir gece 45 saniye sürer. Gündüz en fazla 3 canavar dolaşır. Gece sayıları artar ve her yeni gün biraz daha çoğalırlar.',
-          'Canınız azaldığında kamp ateşinin yanında bekleyin. Ev bitince onun yanında da canınız dolar. Beş kalbiniz de biterse Kaşif bayılır, altınının yarısını kaybeder ve kampta uyanır.'
+          'Gözcüler hemen saldırmaz. Önce ağaçların arkasından izler, cesaretleri artınca yaklaşıp gözdağı verir, sonra saldırırlar. Gece sayıları ve cesaretleri artar.',
+          'Ateşten ve meşaleden çekinirler. Ağaç kesmek gürültü çıkarır ve onları çekebilir. Oyun karanlık ve ürkütücüdür, küçük çocuklar için uygun olmayabilir.'
         ]
       },
       {
-        heading: 'Açlık, susuzluk ve güç nasıl işler?',
+        heading: 'Açlık, susuzluk ve soğuk nasıl işler?',
         paragraphs: [
-          'Sağ üstteki çubuklar gücünüzü, tokluğunuzu ve suyunuzu gösterir. Vurmak ve koşmak güç harcar; dolu güçle yaklaşık 7 saniye koşabilirsiniz. Güç biterse Kaşif yorulur ve biraz dinlenmeden koşamaz.',
-          'Göletten su için, mantar toplayıp kamp ateşinde pişirin. Tokluk ya da su biterse canınız azalır. İkisi de yüksekken canınız yavaşça dolar.'
+          'Sağ üstteki dört çubuk gücünüzü, tokluğunuzu, suyunuzu ve vücut ısınızı gösterir. Bir gündüz 4 dakika, bir gece 2,5 dakika sürer ve gece hızla üşürsünüz.',
+          'Göletten su için, tavşan avlayıp etini ateşte pişirin. Üşüyünce daha çabuk acıkırsınız; aç, susuz veya donmuş kalırsanız canınız azalır. Ateşi sopa ya da kütükle beslemezseniz söner.'
         ],
         bullets: [
-          'Çanta: I veya Tab tuşu, telefonda “Çanta” düğmesi',
-          'Mantar şiş: 2 mantar ve 1 odun, ateş başında pişer',
-          'Matara: 5 odun ve 3 taş, yanınızda su taşırsınız',
-          'Ay mantarı: yalnızca gece çıkar, gücünüzü hemen doldurur'
+          'Meşale: 3 sopa, çantadan yapılır ve yaklaşık 2,5 dakika yanar',
+          'Matara: 5 sopa ve 3 taş, yanınızda su taşırsınız'
         ]
       },
       {
-        heading: 'Altınla neler yükseltilir?',
-        paragraphs: ['Soldaki “Yükselt” düğmesine veya U tuşuna basın. Oyun durur ve dört yükseltme çıkar. Her seviye altının yanında biraz odun ya da taş ister, bedel seviye arttıkça büyür.'],
+        heading: 'Yükseltmeler nasıl alınır?',
+        paragraphs: ['Soldaki “Yükselt” düğmesine veya U tuşuna basın. Yükseltmeler kemik ile sopa ya da taş ister. Kemiği Gözcüleri yenerek toplarsınız.'],
         bullets: [
           'Yürüme hızı: seviye başına %12, en çok 5 seviye',
           'Vuruş hızı: seviye başına %15, en çok 5 seviye',
-          'Vuruş gücü: ağaç, kaya ve canavarlar daha az vuruşla biter, en çok 3 seviye',
+          'Vuruş gücü: en çok 3 seviye',
           'Ek kalp: seviye başına bir kalp, en çok 3 seviye'
         ]
-      },
-      {
-        heading: 'Kesilen ağaçlar geri gelir mi?',
-        paragraphs: ['Evet. Ağaçlar ve kayalar 90 saniye sonra yenilenir, bu yüzden malzeme tükenmez.']
       }
     ],
     faqs: [
@@ -261,11 +263,11 @@ export const games: GameItem[] = [
       {
         question: 'İlerlemem kaydediliyor mu?',
         answer:
-          'Evet, yaklaşık 15 saniyede bir ve menüye dönerken kaydedilir. Kayıt yalnızca kullandığınız tarayıcıda durur, bize gönderilmez. Tarayıcı verilerini silerseniz kaybolur.'
+          'Evet, yaklaşık 20 saniyede bir ve her yapı bittiğinde kaydedilir. Kayıt yalnızca kullandığınız tarayıcıda durur, bize gönderilmez. Tarayıcı verilerini silerseniz kaybolur.'
       },
       {
-        question: 'Altın ne işe yarıyor?',
-        answer: 'Yükseltmelere harcanır: daha hızlı yürüyebilir, daha hızlı ve güçlü vurabilir, ek kalp alabilirsiniz. Altını canavarları yenerek kazanırsınız.'
+        question: 'Eski Kaşif oyunundaki kaydım ne oldu?',
+        answer: 'Oyun yenilendi ve artık birinci şahıs oynanıyor. Eski oyundaki ilerleme yeni ormana aktarılmaz, yeni bir oyunla başlarsınız.'
       }
     ]
   }

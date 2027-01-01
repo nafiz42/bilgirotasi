@@ -58,6 +58,15 @@ if (REKLAM_ACIK || reklamTest) {
   };
 }
 </script>
+<script>
+// Tarayıcı fareyi bağlamayı reddedebilir (ör. Esc'den hemen sonra tıklanınca).
+// Unity bunu çökme sanıp uyarı kutusu açmasın; sonraki tıklama yeniden dener.
+const fareyiBagla = Element.prototype.requestPointerLock;
+if (fareyiBagla) Element.prototype.requestPointerLock = function (...a) {
+  const istek = fareyiBagla.apply(this, a);
+  return istek && istek.catch ? istek.catch(() => {}) : istek;
+};
+</script>
 <script src="Build/WebCikti.loader.js"></script>
 <script>
 const tuval = document.getElementById("unity-canvas");
