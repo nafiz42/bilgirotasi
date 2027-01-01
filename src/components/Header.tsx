@@ -40,7 +40,7 @@ export default function Header() {
     <>
       <header className="sticky top-0 z-40 w-full backdrop-blur-md bg-white/90 dark:bg-slate-900/90 border-b border-slate-200/80 dark:border-slate-800 transition-colors">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex items-center justify-between h-16 gap-4">
+          <div className="flex items-center justify-between h-16 gap-2 sm:gap-4">
             
             {/* Logo */}
             <Link
@@ -54,14 +54,14 @@ export default function Header() {
                 <span className="text-lg font-black tracking-tight text-slate-900 dark:text-white leading-none flex items-center gap-1">
                   Bilgi<span className="text-blue-600 dark:text-blue-400">Rotası</span>
                 </span>
-                <span className="text-[10px] font-medium text-slate-500 dark:text-slate-400 tracking-wider uppercase">
+                <span className="max-[374px]:hidden text-[10px] font-medium text-slate-500 dark:text-slate-400 tracking-wider uppercase">
                   Bilgi &bull; Çözüm &bull; Rehber
                 </span>
               </div>
             </Link>
 
             {/* Desktop Navigation Links */}
-            <nav className="hidden lg:flex items-center gap-1">
+            <nav className="hidden lg:flex items-center gap-1 shrink-0 whitespace-nowrap">
               <Link
                 href="/"
                 className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors ${
@@ -113,21 +113,6 @@ export default function Header() {
                 </div>
               </div>
 
-              {/* Direct Category Badges on Desktop */}
-              {categories.slice(0, 2).map((c) => (
-                <Link
-                  key={c.id}
-                  href={`/kategori/${c.slug}`}
-                  className={`px-3 py-1.5 rounded-lg text-xs font-medium transition-colors ${
-                    pathname.startsWith(`/kategori/${c.slug}`)
-                      ? 'text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-950/40 font-semibold'
-                      : 'text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-300 hover:bg-slate-100/50 dark:hover:bg-slate-800/50'
-                  }`}
-                >
-                  {c.title}
-                </Link>
-              ))}
-
               <Link
                 href="/araclar"
                 className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold transition-colors ${
@@ -153,7 +138,7 @@ export default function Header() {
 
               <Link
                 href="/gizlilik-politikasi"
-                className={`px-3 py-1.5 rounded-lg text-xs font-medium transition-colors ${
+                className={`hidden xl:block px-3 py-1.5 rounded-lg text-xs font-medium transition-colors ${
                   pathname === '/gizlilik-politikasi'
                     ? 'text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-950/40 font-semibold'
                     : 'text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 hover:bg-slate-100/50 dark:hover:bg-slate-800/50'
@@ -175,17 +160,18 @@ export default function Header() {
             </nav>
 
             {/* Right side: Search, Theme Toggle, Mobile menu btn */}
-            <div className="flex items-center gap-2 sm:gap-3">
+            <div className="flex items-center gap-1 min-[375px]:gap-2 sm:gap-3 shrink-0">
               {/* Live Search Trigger Bar */}
               <button
                 type="button"
                 onClick={() => setSearchOpen(true)}
                 id="header-search-btn"
+                aria-label="Rehberlerde ara"
                 className="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800/80 hover:bg-slate-200/80 dark:hover:bg-slate-700/80 border border-slate-200 dark:border-slate-700/80 text-slate-500 dark:text-slate-400 text-xs transition-colors shadow-2xs group"
               >
                 <Search className="w-4 h-4 text-slate-400 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors" />
-                <span className="hidden sm:inline">Rehberlerde ara...</span>
-                <kbd className="hidden sm:inline-block px-1.5 py-0.5 rounded-sm bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-[10px] font-mono text-slate-400">
+                <span className="hidden sm:inline lg:hidden xl:inline whitespace-nowrap">Rehberlerde ara...</span>
+                <kbd className="hidden sm:inline-block lg:hidden xl:inline-block px-1.5 py-0.5 rounded-sm bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-[10px] font-mono text-slate-400">
                   Ctrl+K
                 </kbd>
               </button>
