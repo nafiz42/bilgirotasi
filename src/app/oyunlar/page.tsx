@@ -56,7 +56,7 @@ export default function GamesHubPage() {
       <section className="p-6 sm:p-8 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 space-y-3 text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
         <h2 className="text-lg sm:text-xl font-black text-slate-900 dark:text-white">Hangi oyunu seçmeli?</h2>
         <p>
-          Her gün birkaç dakikalık düzenli bir bulmaca istiyorsanız Kelime Tahmin uygundur; kelime herkese aynı sorulduğu için sonucunuzu arkadaşlarınızla karşılaştırabilirsiniz. Çocuklarla birlikte oynamak için Hafıza Kartları’nın Kolay seviyesi iyi bir başlangıçtır. Farenizin veya ekranınızın sonucu nasıl etkilediğini merak ediyorsanız Tepki Süresi Testi’ni iki farklı cihazda deneyin. Bilgisayar başındaysanız ve daha uzun bir oyun arıyorsanız Kaşif’te ağaç kesip ev yapabilirsiniz.
+          Her gün birkaç dakikalık düzenli bir bulmaca istiyorsanız Kelime Tahmin uygundur; kelime herkese aynı sorulduğu için sonucunuzu arkadaşlarınızla karşılaştırabilirsiniz. Çocuklarla birlikte oynamak için Hafıza Kartları’nın Kolay seviyesi iyi bir başlangıçtır. Farenizin veya ekranınızın sonucu nasıl etkilediğini merak ediyorsanız Tepki Süresi Testi’ni iki farklı cihazda deneyin. Daha uzun bir oyun arıyorsanız Kaşif’te ağaç kesip ev yapabilirsiniz.
         </p>
         <p>
           Rekorlarınız ve istatistikleriniz yalnızca kendi tarayıcınızda saklanır. Tarayıcı verilerini temizlediğinizde silinir.

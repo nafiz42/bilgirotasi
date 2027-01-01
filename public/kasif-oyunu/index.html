@@ -7,7 +7,11 @@
 <title>Kasif Oyunu</title>
 <style>
 html,body{margin:0;height:100%;background:#1f3333;overflow:hidden;font-family:system-ui,sans-serif;color:#fff7e0}
-canvas{display:block;width:100%;height:100%;outline:none}
+canvas{display:block;width:100%;height:100%;outline:none;touch-action:none}
+body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+#cevir{display:none;position:absolute;inset:0;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:#1f3333;text-align:center;padding:24px;font-size:18px;line-height:1.4}
+#cevir b{font-size:26px}
+@media (orientation:portrait) and (pointer:coarse){#cevir{display:flex}}
 #yukleme{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:#1f3333;text-align:center;padding:16px}
 #yukleme b{font-size:40px;letter-spacing:2px}
 #cubuk{width:min(320px,70%);height:12px;border-radius:6px;background:#ffffff26;overflow:hidden}
@@ -17,6 +21,43 @@ canvas{display:block;width:100%;height:100%;outline:none}
 <body>
 <canvas id="unity-canvas" tabindex="0" aria-label="Kaşif oyunu"></canvas>
 <div id="yukleme"><b>KAŞİF</b><div id="cubuk"><div id="dolu"></div></div><span id="yazi" role="status">Oyun yükleniyor…</span></div>
+<div id="cevir"><b>Telefonunu yan çevir</b>Kaşif yatay ekranda oynanır. Dönmüyorsa ekran döndürme kilidini kapat.</div>
+<script>
+// Ödüllü reklam (Google H5 Games Ads). Google başvuruyu onaylayınca REKLAM_ACIK = true yapın;
+// onaydan önce açmayın. Yerelde ?reklamtest ile Google'ın deneme reklamları gelir.
+const REKLAM_ACIK = false;
+const REKLAM_YAYINCI = "ca-pub-1843373602369228";
+const reklamTest = ["localhost", "127.0.0.1"].includes(location.hostname) && location.search.includes("reklamtest");
+if (REKLAM_ACIK || reklamTest) {
+  const s = document.createElement("script");
+  s.async = true;
+  s.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" + REKLAM_YAYINCI;
+  s.crossOrigin = "anonymous";
+  if (reklamTest) s.dataset.adbreakTest = "on";
+  document.head.appendChild(s);
+  window.adsbygoogle = window.adsbygoogle || [];
+  adsbygoogle.push({ preloadAdBreaks: "on" });   // düğmeler menü ilk açıldığında hazır olsun
+  let goster = null, basladi = false;
+  window.kasifReklam = {
+    hazirla(bildir) {
+      adsbygoogle.push({
+        type: "reward",
+        name: "malzeme",
+        beforeReward: f => { goster = f; bildir("ReklamHazir"); },
+        beforeAd: () => { basladi = true; bildir("ReklamBasladi"); },
+        adViewed: () => bildir("ReklamIzlendi"),
+        adDismissed: () => {},
+        adBreakDone: b => {
+          if (reklamTest) console.log("reklam", b.breakStatus);
+          // Gösterilmeden biten istek oyunun durumunu değiştirmez
+          if (basladi) { basladi = false; bildir("ReklamBitti"); }
+        },
+      });
+    },
+    goster() { if (goster) { const f = goster; goster = null; f(); } },
+  };
+}
+</script>
 <script src="Build/WebCikti.loader.js"></script>
 <script>
 const tuval = document.getElementById("unity-canvas");

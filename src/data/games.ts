@@ -197,15 +197,16 @@ export const games: GameItem[] = [
     title: 'Kaşif: Ormanda Hayatta Kalma ve Ev Yapma Oyunu',
     shortTitle: 'Kaşif',
     description:
-      'Ağaç kesin, taş toplayın, evinizi yapın ve gece gelen canavarlara karşı koyun. Bilgisayar tarayıcısında üyeliksiz oynanan ücretsiz 3B oyun.',
+      'Ağaç kesin, taş toplayın, evinizi yapın ve gece gelen canavarlara karşı koyun. Bilgisayarda ve telefonda, tarayıcıda üyeliksiz oynanan ücretsiz 3B oyun.',
     lead: 'Ağaç kesip taş toplayın, üç aşamada evinizi yapın ve gece çoğalan canavarları kılıcınızla yenip altın kazanın.',
     duration: '5–10 dakika',
     updatedAt: '2027-01-01',
     howTo: [
       '“Oyna” düğmesine basın ve oyun yüklenince “Misafir olarak oyna”yı seçin.',
-      'WASD veya ok tuşlarıyla yürüyün. Boşluk tuşu veya sol tıkla vurun; basılı tutabilirsiniz.',
+      'Bilgisayarda WASD veya ok tuşlarıyla yürüyün, boşluk tuşu veya sol tıkla vurun.',
+      'Telefonda ekranı yatay tutun. Sol tarafa dokunup parmağınızı sürükleyerek yürüyün, sağdaki “Vur” düğmesiyle vurun. İkisini de basılı tutabilirsiniz.',
       'Ağaca, kayaya veya canavara yaklaşınca Kaşif doğru aleti kendisi seçer.',
-      'Yeterli malzemeniz olunca ev alanına gidip E tuşuyla yapın. Esc tuşu oyunu duraklatır.'
+      'Yeterli malzemeniz olunca ev alanına gidip E tuşuyla, telefonda “Yap” düğmesiyle inşa edin. Esc veya “II” düğmesi oyunu duraklatır.'
     ],
     sections: [
       {
@@ -225,6 +226,16 @@ export const games: GameItem[] = [
         ]
       },
       {
+        heading: 'Altınla neler yükseltilir?',
+        paragraphs: ['Soldaki “Yükselt” düğmesine veya U tuşuna basın. Oyun durur ve dört yükseltme çıkar. Her seviye altının yanında biraz odun ya da taş ister, bedel seviye arttıkça büyür.'],
+        bullets: [
+          'Yürüme hızı: seviye başına %12, en çok 5 seviye',
+          'Vuruş hızı: seviye başına %15, en çok 5 seviye',
+          'Vuruş gücü: ağaç, kaya ve canavarlar daha az vuruşla biter, en çok 3 seviye',
+          'Ek kalp: seviye başına bir kalp, en çok 3 seviye'
+        ]
+      },
+      {
         heading: 'Kesilen ağaçlar geri gelir mi?',
         paragraphs: ['Evet. Ağaçlar ve kayalar 90 saniye sonra yenilenir, bu yüzden malzeme tükenmez.']
       }
@@ -232,7 +243,7 @@ export const games: GameItem[] = [
     faqs: [
       {
         question: 'Telefonda oynayabilir miyim?',
-        answer: 'Şimdilik hayır. Oyun klavye veya oyun kolu ister; dokunmatik kontroller henüz eklenmedi.'
+        answer: 'Evet. Telefonu yatay çevirin; yürüme kolu ve düğmeler ekranda çıkar. Oyun 3B olduğu için eski telefonlarda yavaş çalışabilir.'
       },
       {
         question: 'İlerlemem kaydediliyor mu?',
@@ -241,7 +252,7 @@ export const games: GameItem[] = [
       },
       {
         question: 'Altın ne işe yarıyor?',
-        answer: 'Şimdilik puanınız gibi birikir. Altınla alışveriş henüz oyunda yok.'
+        answer: 'Yükseltmelere harcanır: daha hızlı yürüyebilir, daha hızlı ve güçlü vurabilir, ek kalp alabilirsiniz. Altını canavarları yenerek kazanırsınız.'
       }
     ]
   }
