@@ -63,8 +63,9 @@ if (REKLAM_ACIK || reklamTest) {
 // Unity bunu çökme sanıp uyarı kutusu açmasın; sonraki tıklama yeniden dener.
 const fareyiBagla = Element.prototype.requestPointerLock;
 if (fareyiBagla) Element.prototype.requestPointerLock = function (...a) {
+  window.kasifFareRed = false;
   const istek = fareyiBagla.apply(this, a);
-  return istek && istek.catch ? istek.catch(() => {}) : istek;
+  return istek && istek.catch ? istek.catch(() => { window.kasifFareRed = true; }) : istek;
 };
 </script>
 <script src="Build/WebCikti.loader.js"></script>

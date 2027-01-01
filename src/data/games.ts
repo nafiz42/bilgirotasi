@@ -218,12 +218,16 @@ export const games: GameItem[] = [
       },
       {
         heading: 'Neler inşa edilir?',
-        paragraphs: ['Her yapı önce saydam bir şablon olarak yerleşir ve siz malzeme koydukça parça parça tamamlanır.'],
+        paragraphs: ['Her yapı önce saydam bir şablon olarak yerleşir ve siz malzeme koydukça parça parça tamamlanır. Menüde her malzemenin yanında elinizdeki ve gereken sayı yazar.'],
         bullets: [
           'Kamp ateşi: 6 taş ve 4 sopa. Isıtır, et pişirir, Gözcüleri uzak tutar',
           'Kulübe: 12 kütük ve 6 sopa. İçi sıcaktır, gece uyuyup sabaha geçebilirsiniz',
           'Kazık duvar: 4 kütük. Gözcülerin yolunu keser',
-          'Direk meşale: 3 sopa ve 2 taş. Çevresini aydınlatır'
+          'Direk meşale: 3 sopa ve 2 taş. Çevresini aydınlatır',
+          'Küçük barınak: 4 kütük ve 4 sopa. Kulübeden ucuzdur, içinde uyunur',
+          'Büyük ateş: 10 taş ve 3 kütük. İki kat uzun yanar, Gözcüleri daha uzakta tutar',
+          'Kazık tuzak: 8 sopa. Üstüne basan Gözcüyü yaralar',
+          'Su toplayıcı: 6 taş ve 3 sopa. Kampta su biriktirir'
         ]
       },
       {
