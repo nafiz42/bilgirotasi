@@ -203,8 +203,8 @@ export const games: GameItem[] = [
     updatedAt: '2027-01-01',
     howTo: [
       '“Oyna” düğmesine basın ve oyun yüklenince “Misafir olarak oyna”yı seçin.',
-      'Bilgisayarda WASD veya ok tuşlarıyla yürüyün, boşluk tuşu veya sol tıkla vurun.',
-      'Telefonda ekranı yatay tutun. Sol tarafa dokunup parmağınızı sürükleyerek yürüyün, sağdaki “Vur” düğmesiyle vurun. İkisini de basılı tutabilirsiniz.',
+      'Bilgisayarda WASD veya ok tuşlarıyla yürüyün, Shift’i basılı tutarak koşun, boşluk tuşu veya sol tıkla vurun.',
+      'Telefonda ekranı yatay tutun. Sol tarafa dokunup parmağınızı sürükleyerek yürüyün, “Koş” düğmesini basılı tutarak koşun, “Vur” düğmesiyle vurun.',
       'Ağaca, kayaya veya canavara yaklaşınca Kaşif doğru aleti kendisi seçer.',
       'Yeterli malzemeniz olunca ev alanına gidip E tuşuyla, telefonda “Yap” düğmesiyle inşa edin. Esc veya “II” düğmesi oyunu duraklatır.'
     ],
@@ -223,6 +223,19 @@ export const games: GameItem[] = [
         paragraphs: [
           'Bir gündüz 80 saniye, bir gece 45 saniye sürer. Gündüz en fazla 3 canavar dolaşır. Gece sayıları artar ve her yeni gün biraz daha çoğalırlar.',
           'Canınız azaldığında kamp ateşinin yanında bekleyin. Ev bitince onun yanında da canınız dolar. Beş kalbiniz de biterse Kaşif bayılır, altınının yarısını kaybeder ve kampta uyanır.'
+        ]
+      },
+      {
+        heading: 'Açlık, susuzluk ve güç nasıl işler?',
+        paragraphs: [
+          'Sağ üstteki çubuklar gücünüzü, tokluğunuzu ve suyunuzu gösterir. Vurmak ve koşmak güç harcar; dolu güçle yaklaşık 7 saniye koşabilirsiniz. Güç biterse Kaşif yorulur ve biraz dinlenmeden koşamaz.',
+          'Göletten su için, mantar toplayıp kamp ateşinde pişirin. Tokluk ya da su biterse canınız azalır. İkisi de yüksekken canınız yavaşça dolar.'
+        ],
+        bullets: [
+          'Çanta: I veya Tab tuşu, telefonda “Çanta” düğmesi',
+          'Mantar şiş: 2 mantar ve 1 odun, ateş başında pişer',
+          'Matara: 5 odun ve 3 taş, yanınızda su taşırsınız',
+          'Ay mantarı: yalnızca gece çıkar, gücünüzü hemen doldurur'
         ]
       },
       {
