@@ -197,23 +197,24 @@ export const games: GameItem[] = [
     title: 'Kaşif: Ormanda Hayatta Kalma ve Ev Yapma Oyunu',
     shortTitle: 'Kaşif',
     description:
-      'Karanlık bir ormanda birinci şahıs hayatta kalma oyunu: ağaç devirin, kulübe yapın, ateş yakın, Gözcülerden korunun. Tarayıcıda ücretsiz ve üyeliksiz.',
+      'Karanlık bir ormanda birinci şahıs hayatta kalma oyunu: ağaç devirin, kulübe yapın, köpek ve kedi sahiplenin, patronlarla savaşın. Tarayıcıda ücretsiz ve üyeliksiz.',
     lead: 'Ormana kendi gözünüzden bakın: ağaçları devirip kütükleri omzunuzda taşıyın, kulübenizi yapın ve karanlıkta sizi izleyen Gözcülere karşı ateşinizi canlı tutun.',
     duration: '10–20 dakika',
-    updatedAt: '2027-01-01',
+    updatedAt: '2027-01-02',
     howTo: [
       '“Oyna” düğmesine basın ve oyun yüklenince “Misafir olarak oyna”yı seçin.',
       'Bilgisayarda WASD ile yürüyün, fareyle bakın, Shift’i basılı tutarak koşun, sol tıkla vurun. E tuşu eşya toplar ve inşaata malzeme koyar.',
       'Telefonda ekranı yatay tutun. Sol taraftaki kolla yürüyün, ekranın boş yerinde parmağınızı kaydırarak çevreye bakın; “Vur”, “Koş” ve “Işık” düğmeleri sağdadır.',
-      'B tuşuyla veya “İnşa” düğmesiyle bir yapı seçin. Şablon yeşilken vurarak yerleştirin, sonra yanına malzeme taşıyın. R veya “Çevir” şablonu döndürür, Q veya “Vazgeç” kapatır.',
-      'Hava kararınca F tuşuyla veya “Işık” düğmesiyle ışığınızı yakın. Esc veya “II” düğmesi oyunu duraklatır.'
+      'B tuşuyla veya “İnşa” düğmesiyle bir yapı seçin. Şablon yeşilken vurarak yerleştirin, sonra yanına malzeme taşıyın. R veya “Çevir” şablonu döndürür, G veya “Vazgeç” kapatır.',
+      'Hava kararınca F tuşuyla veya “Işık” düğmesiyle ışığınızı yakın. Esc veya “II” düğmesi oyunu duraklatır.',
+      'Q tuşu yükseltmeleri, I tuşu çantayı, M tuşu büyük haritayı açar. Telefonda sağ üstteki haritaya dokunmanız yeterlidir.'
     ],
     sections: [
       {
         heading: 'Ağaç nasıl kesilir, kütük nasıl taşınır?',
         paragraphs: [
           'Büyük bir ağaç 6 balta vuruşunda devrilir ve yere çarpınca 4 kütüğe ayrılır. Devrilen gövdenin altında kalmayın, canınızı azaltır.',
-          'Kütükler çantaya girmez; omzunuzda en fazla 2 tane taşırsınız ve bu sırada koşamazsınız. Sopa için fidan kesin, taş için kaya kırın ya da yerden toplayın.'
+          'Kütükler çantaya girmez; omzunuzda en fazla 2 tane taşırsınız (Güçlü omuz yükseltmesiyle 4) ve bu sırada koşamazsınız. Sopa için fidan kesin, taş için kaya kırın ya da yerden toplayın.'
         ]
       },
       {
@@ -231,6 +232,34 @@ export const games: GameItem[] = [
         ]
       },
       {
+        heading: 'Hangi yaratıklar ve patronlar var?',
+        paragraphs: ['Yaratıklar yenilince altın düşürür. Altınla sekiz farklı yükseltme alınır ve kılıç yapılır. Bayılırsanız altınınızın dörtte biri düşer.'],
+        bullets: [
+          'Yeşil balçık: yavaştır, 10 altın düşürür',
+          'Gece balçığı: yalnızca gece çıkar, 15 altın düşürür',
+          'Örümcek: hızlıdır, 5 altın ve bandaj için ip düşürür',
+          'Kurt: ikinci günden itibaren gelir, 10 altın ve bazen et düşürür',
+          'Dev Balçık: Balçık Bataklığı’nda yaşar, 50 altın düşürür',
+          'Orman Devi: Dev Mağarası’nın önündedir, 80 altın düşürür. Kollarını kaldırınca uzaklaşın'
+        ]
+      },
+      {
+        heading: 'Köpek ve kedi nasıl sahiplenilir?',
+        paragraphs: [
+          'İkisi de kampın kenarında bekler. Köpeğe kemik ya da et, kediye et verince peşinizden gelirler; hiçbir zaman ölmezler.',
+          'Köpek size saldıran yaratıkları ısırır, kedi ara sıra altın veya eşya bulur.'
+        ]
+      },
+      {
+        heading: 'Haritada hangi yerler var?',
+        paragraphs: ['Gitmediğiniz yerler haritada soru işaretiyle görünür. Dört yerde sandık vardır ve sandıklar üç gün sonra yeniden dolar.'],
+        bullets: [
+          'Elma Bahçesi: elma ve bal toplanır',
+          'Eski Harabe ve Terk Edilmiş Kamp: içinde altın ve eşya olan sandıklar',
+          'Balçık Bataklığı ve Dev Mağarası: patronların yuvaları'
+        ]
+      },
+      {
         heading: 'Gözcüler nasıl davranır?',
         paragraphs: [
           'Gözcüler hemen saldırmaz. Önce ağaçların arkasından izler, cesaretleri artınca yaklaşıp gözdağı verir, sonra saldırırlar. Gece sayıları ve cesaretleri artar.',
@@ -245,17 +274,23 @@ export const games: GameItem[] = [
         ],
         bullets: [
           'Meşale: 3 sopa, çantadan yapılır ve yaklaşık 2,5 dakika yanar',
-          'Matara: 5 sopa ve 3 taş, yanınızda su taşırsınız'
+          'Matara: 5 sopa ve 3 taş, yanınızda su taşırsınız',
+          'Kılıç: 8 taş, 5 sopa ve 30 altın; yaratıklara iki kat vurur',
+          'Bandaj: 2 örümcek ipi, 3 can verir',
+          'Mantar çorbası: ateş başında 3 mantarla pişer'
         ]
       },
       {
         heading: 'Yükseltmeler nasıl alınır?',
-        paragraphs: ['Soldaki “Yükselt” düğmesine veya U tuşuna basın. Yükseltmeler kemik ile sopa ya da taş ister. Kemiği Gözcüleri yenerek toplarsınız.'],
+        paragraphs: ['Soldaki “Yükselt” düğmesine veya Q tuşuna basın. Yükseltmeler altın ile sopa, taş, kemik, mantar ya da ip ister. Altını yaratıkları yenerek ve sandıklardan kazanırsınız.'],
         bullets: [
           'Yürüme hızı: seviye başına %12, en çok 5 seviye',
           'Vuruş hızı: seviye başına %15, en çok 5 seviye',
-          'Vuruş gücü: en çok 3 seviye',
-          'Ek kalp: seviye başına bir kalp, en çok 3 seviye'
+          'Vuruş gücü: en çok 4 seviye',
+          'Ek kalp: seviye başına bir kalp, en çok 3 seviye',
+          'Nefes ve Tok karın: daha geç yorulur, daha geç acıkırsınız',
+          'Sıcak giysi: soğukta daha geç üşürsünüz',
+          'Güçlü omuz: seviye başına bir kütük fazla taşırsınız'
         ]
       }
     ],
