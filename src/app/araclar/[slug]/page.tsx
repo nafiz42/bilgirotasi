@@ -135,7 +135,7 @@ export default async function ToolDetailPage({ params }: PageProps) {
         <div className="md:col-span-5 p-6 rounded-3xl bg-blue-50/70 dark:bg-blue-950/30 border border-blue-200 dark:border-blue-900/70 space-y-3">
           <h2 className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white flex items-center gap-2">
             <BookOpen className="w-5 h-5 text-blue-600 dark:text-blue-400" />
-            Hesaplama Formülü ve Mantığı
+            {tool.formulaTitle ?? 'Hesaplama Formülü ve Mantığı'}
           </h2>
           <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed font-medium">
             {tool.formulaNote}

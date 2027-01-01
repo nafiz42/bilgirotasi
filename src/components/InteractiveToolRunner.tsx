@@ -12,6 +12,8 @@ import {
   Zap
 } from 'lucide-react';
 
+import ExamCountdown from '@/components/ExamCountdown';
+
 interface InteractiveToolRunnerProps {
   slug: string;
 }
@@ -32,6 +34,8 @@ export default function InteractiveToolRunner({ slug }: InteractiveToolRunnerPro
       return <AgeCalculator />;
     case 'elektrik-tuketimi-ve-fatura-hesaplama':
       return <EnergyCalculatorTool />;
+    case 'sinav-geri-sayim':
+      return <ExamCountdown />;
     default:
       return <VizeFinalCalculator />;
   }

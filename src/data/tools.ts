@@ -9,6 +9,7 @@ export interface ToolItem {
   badge: string;
   lead: string;
   howItWorks: string[];
+  formulaTitle?: string;
   formulaNote: string;
   sections: {
     heading: string;
@@ -350,6 +351,75 @@ export const tools: ToolItem[] = [
       {
         question: 'Klimanın elektrik tüketimi nasıl azaltılır?',
         answer: 'Klimayı 18°C gibi çok düşük derecelere ayarlamak yerine ideal konfor sıcaklığı olan 23-24°C seviyesinde tutmak ve düzenli filtre temizliği yapmak elektrik tüketimini %25’e kadar düşürür.'
+      }
+    ]
+  },
+  {
+    id: 'tool-sinav-geri-sayim',
+    slug: 'sinav-geri-sayim',
+    title: 'Sınav Geri Sayım ve Hatırlatıcı: YKS, LGS, KPSS 2027',
+    shortTitle: 'Sınav Geri Sayım & Hatırlatıcı',
+    description:
+      '2027 YKS, LGS, MSÜ, KPSS, DGS, ALES ve YDS sınavlarına kaç gün kaldığını görün, başvuru ve sınav günlerini telefonunuzun takvimine hatırlatıcı olarak ekleyin.',
+    categoryLabel: 'Eğitim & Sınavlar',
+    iconName: 'Calendar',
+    badge: 'Hatırlatıcı',
+    lead: 'Sınavınızı seçin; kalan günü, başvurunun açık olup olmadığını ve sonuç tarihini görün. Tek dokunuşla başvuru ve sınav günlerini takviminize ekleyin.',
+    howItWorks: [
+      'Listeden hazırlandığınız sınavı seçin. Seçiminiz bu tarayıcıda hatırlanır.',
+      'Kalan gün sayısını ve başvuru durumunu kontrol edin.',
+      '“Takvimime ekle” düğmesine dokunun ve açılan takvim dosyasını onaylayın.',
+      'Takvim uygulamanızın bildirim izninin açık olduğundan emin olun.'
+    ],
+    formulaTitle: 'Gün sayısı nasıl hesaplanır?',
+    formulaNote:
+      'Kalan gün = Sınav tarihi − bugünün tarihi. Türkiye saati esas alınır ve sayı gece 00.00’da bir azalır. Sınav günü “Bugün” yazar. Birden fazla oturumu olan sınavlarda sıradaki oturuma göre sayılır.',
+    sections: [
+      {
+        heading: 'Hatırlatıcı telefonda nasıl çalışır?',
+        paragraphs: [
+          'Hatırlatmayı sitemiz değil, telefonunuzun kendi takvimi yapar. Bu yüzden üye olmanız, e-posta vermeniz veya siteye bildirim izni tanımanız gerekmez. Site kapalıyken de uyarı gelir.',
+          'Uyarılar sabah 09.00 için ayarlanmıştır: başvurunun açıldığı gün, son başvuru gününden bir gün önce ve o gün, sınavdan yedi gün ve bir gün önce. LGS ve bursluluk sınavının başvuru tarihleri MEB takviminde bulunmadığı için bu dosyalarda yalnızca sınav günü vardır.'
+        ],
+        bullets: [
+          'iPhone: Bağlantıyı Safari’de açın. Uygulama içi tarayıcılar takvim dosyasını açmayabilir.',
+          'Android: İnen dosyaya dokunup takvim uygulamanızı seçin. Seçenek çıkmazsa bilgisayardan ekleyin.',
+          'Google Takvim: Bilgisayarda Ayarlar > İçe aktar bölümünden dosyayı yükleyin. Google Takvim dosyadaki uyarı saatlerini kullanmayabilir; ekledikten sonra etkinliğin bildirimini kontrol edin.'
+        ]
+      },
+      {
+        heading: 'Asıl kaçırılan gün çoğu zaman başvuru günüdür',
+        paragraphs: [
+          'Sınav gününü herkes bilir, ama başvuru aylar önce kapanır. 2027’de YKS başvurusu 2 Mart’ta, yani TYT’den 109 gün önce bitiyor. MSÜ başvurusunun son günü ise 10 Şubat; YKS’ye başvurmak MSÜ başvurusunun yerine geçmez.',
+          'ÖSYM sınavlarında kısa bir geç başvuru dönemi vardır, ancak bu günlerde sınav ücreti artırımlı ödenir. Hatırlatıcıyı geç başvuruya göre değil, normal dönemin son gününe göre kurduk.'
+        ]
+      },
+      {
+        heading: 'Kalan günü çalışma planına çevirmek',
+        paragraphs: [
+          'Büyük bir gün sayısı rahatlatır, küçük bir sayı panik yaratır. İkisi de tek başına işe yaramaz. Sayıyı haftaya çevirip konu listenize bölmek daha kullanışlıdır.'
+        ],
+        bullets: [
+          'Kalan günü 7’ye bölün ve çıkan haftaların son üçünü yalnızca tekrar ile denemeye ayırın.',
+          'Kalan konu sayısını geri kalan haftalara bölün. Haftaya düşen konu fazlaysa listeyi öncelik sırasına koyun.',
+          'Her hafta bir günü boş bırakın; aksayan konular bu güne kayar.'
+        ]
+      }
+    ],
+    faqs: [
+      {
+        question: '2027 YKS ne zaman?',
+        answer:
+          'TYT 19 Haziran 2027 Cumartesi, AYT ve YDT 20 Haziran 2027 Pazar günü yapılacak. Başvurular 4 Şubat – 2 Mart 2027 arasında alınacak.'
+      },
+      {
+        question: '2027 LGS ne zaman?',
+        answer: 'MEB’in 2027 Yılı Sınav Uygulama Takvimi’ne göre LGS kapsamındaki merkezî sınav 13 Haziran 2027 Pazar günü yapılacak.'
+      },
+      {
+        question: 'Sınav tarihi değişirse takvimimdeki kayıt güncellenir mi?',
+        answer:
+          'Hayır. Takvime eklenen kayıt bir kopyadır ve kendiliğinden değişmez. Kurum tarihi değiştirirse eski kaydı silip yeni tarihi eklemeniz gerekir.'
       }
     ]
   }

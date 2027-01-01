@@ -99,6 +99,14 @@ export default function Footer() {
               </li>
               <li>
                 <Link
+                  href="/araclar/sinav-geri-sayim"
+                  className="hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
+                >
+                  Sınav Geri Sayım &amp; Hatırlatıcı
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/araclar"
                   className="font-semibold text-blue-600 dark:text-blue-400 hover:underline transition-colors"
                 >
