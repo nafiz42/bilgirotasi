@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Kasif Oyunu</title>
+<style>
+html,body{margin:0;height:100%;background:#1f3333;overflow:hidden;font-family:system-ui,sans-serif;color:#fff7e0}
+canvas{display:block;width:100%;height:100%;outline:none}
+#yukleme{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:#1f3333;text-align:center;padding:16px}
+#yukleme b{font-size:40px;letter-spacing:2px}
+#cubuk{width:min(320px,70%);height:12px;border-radius:6px;background:#ffffff26;overflow:hidden}
+#dolu{height:100%;width:0;background:#e3572e;transition:width .2s}
+</style>
+</head>
+<body>
+<canvas id="unity-canvas" tabindex="0" aria-label="Kaşif oyunu"></canvas>
+<div id="yukleme"><b>KAŞİF</b><div id="cubuk"><div id="dolu"></div></div><span id="yazi" role="status">Oyun yükleniyor…</span></div>
+<script src="Build/WebCikti.loader.js"></script>
+<script>
+const tuval = document.getElementById("unity-canvas");
+const yazi = document.getElementById("yazi");
+createUnityInstance(tuval, {
+  dataUrl: "Build/WebCikti.data.unityweb",
+  frameworkUrl: "Build/WebCikti.framework.js.unityweb",
+  codeUrl: "Build/WebCikti.wasm.unityweb",
+  streamingAssetsUrl: "StreamingAssets",
+  companyName: "Kasif",
+  productName: "Kasif Oyunu",
+  productVersion: "0.1.0",
+  devicePixelRatio: Math.min(window.devicePixelRatio || 1, 1.5),
+}, o => { document.getElementById("dolu").style.width = Math.round(o * 100) + "%"; })
+  .then(() => { document.getElementById("yukleme").remove(); tuval.focus(); })
+  .catch(e => { console.error(e); yazi.textContent = "Oyun açılamadı. Güncel bir bilgisayar tarayıcısıyla tekrar dener misin?"; });
+</script>
+</body>
+</html>

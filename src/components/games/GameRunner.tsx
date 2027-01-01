@@ -6,11 +6,13 @@ import { useClientReady } from './useClientReady';
 import WordGame from './WordGame';
 import MemoryGame from './MemoryGame';
 import ReactionGame from './ReactionGame';
+import KasifGame from './KasifGame';
 
 const gameMap: Record<GameSlug, React.ComponentType> = {
   'kelime-tahmin': WordGame,
   'hafiza-kartlari': MemoryGame,
-  'tepki-suresi-testi': ReactionGame
+  'tepki-suresi-testi': ReactionGame,
+  kasif: KasifGame
 };
 
 export default function GameRunner({ slug }: { slug: GameSlug }) {

@@ -1,4 +1,4 @@
-export type GameSlug = 'kelime-tahmin' | 'hafiza-kartlari' | 'tepki-suresi-testi';
+export type GameSlug = 'kelime-tahmin' | 'hafiza-kartlari' | 'tepki-suresi-testi' | 'kasif';
 
 export interface GameItem {
   slug: GameSlug;
@@ -190,6 +190,59 @@ export const games: GameItem[] = [
     related: [
       { label: 'CS2’de FPS gösterme ve performans ayarları', href: '/kategori/oyun-donanim/cs2-fps-gosterme-ve-performans-ipuclari' },
       { label: 'Counter-Strike 2’ye yeni başlayanlar için rehber', href: '/kategori/oyun-donanim/counter-strike-2-nedir-yeni-baslayan-rehberi' }
+    ]
+  },
+  {
+    slug: 'kasif',
+    title: 'Kaşif: Ormanda Hayatta Kalma ve Ev Yapma Oyunu',
+    shortTitle: 'Kaşif',
+    description:
+      'Ağaç kesin, taş toplayın, evinizi yapın ve gece gelen canavarlara karşı koyun. Bilgisayar tarayıcısında üyeliksiz oynanan ücretsiz 3B oyun.',
+    lead: 'Ağaç kesip taş toplayın, üç aşamada evinizi yapın ve gece çoğalan canavarları kılıcınızla yenip altın kazanın.',
+    duration: '5–10 dakika',
+    updatedAt: '2027-01-01',
+    howTo: [
+      '“Oyna” düğmesine basın ve oyun yüklenince “Misafir olarak oyna”yı seçin.',
+      'WASD veya ok tuşlarıyla yürüyün. Boşluk tuşu veya sol tıkla vurun; basılı tutabilirsiniz.',
+      'Ağaca, kayaya veya canavara yaklaşınca Kaşif doğru aleti kendisi seçer.',
+      'Yeterli malzemeniz olunca ev alanına gidip E tuşuyla yapın. Esc tuşu oyunu duraklatır.'
+    ],
+    sections: [
+      {
+        heading: 'Ev için ne kadar malzeme gerekir?',
+        paragraphs: ['Ev üç aşamada biter ve toplam 24 odun ile 12 taş ister. Her ağaç 3 odun, her kaya 3 taş verir; yani 8 ağaç ve 4 kaya yeter.'],
+        bullets: [
+          'Temel: 8 taş',
+          'Duvarlar: 14 odun',
+          'Çatı: 10 odun ve 4 taş'
+        ]
+      },
+      {
+        heading: 'Geceye nasıl hazırlanmalı?',
+        paragraphs: [
+          'Bir gündüz 80 saniye, bir gece 45 saniye sürer. Gündüz en fazla 3 canavar dolaşır. Gece sayıları artar ve her yeni gün biraz daha çoğalırlar.',
+          'Canınız azaldığında kamp ateşinin yanında bekleyin. Ev bitince onun yanında da canınız dolar. Beş kalbiniz de biterse Kaşif bayılır, altınının yarısını kaybeder ve kampta uyanır.'
+        ]
+      },
+      {
+        heading: 'Kesilen ağaçlar geri gelir mi?',
+        paragraphs: ['Evet. Ağaçlar ve kayalar 90 saniye sonra yenilenir, bu yüzden malzeme tükenmez.']
+      }
+    ],
+    faqs: [
+      {
+        question: 'Telefonda oynayabilir miyim?',
+        answer: 'Şimdilik hayır. Oyun klavye veya oyun kolu ister; dokunmatik kontroller henüz eklenmedi.'
+      },
+      {
+        question: 'İlerlemem kaydediliyor mu?',
+        answer:
+          'Evet, yaklaşık 15 saniyede bir ve menüye dönerken kaydedilir. Kayıt yalnızca kullandığınız tarayıcıda durur, bize gönderilmez. Tarayıcı verilerini silerseniz kaybolur.'
+      },
+      {
+        question: 'Altın ne işe yarıyor?',
+        answer: 'Şimdilik puanınız gibi birikir. Altınla alışveriş henüz oyunda yok.'
+      }
     ]
   }
 ];
