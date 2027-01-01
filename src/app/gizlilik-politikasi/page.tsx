@@ -61,7 +61,7 @@ export default function PrivacyPage() {
             3. Çerezler (Cookies) ve Google AdSense Politikası
           </h2>
           <p>
-            Sitemizde kullanıcı deneyimini iyileştirmek (örneğin açık/koyu tema tercihinizi tarayıcı yerel depolama alanında hatırlamak), site trafiğini anonim olarak analiz etmek ve reklam hizmetlerini sunmak amacıyla çerezler (cookies) kullanılabilmektedir.
+            Sitemizde kullanıcı deneyimini iyileştirmek (örneğin açık/koyu tema tercihinizi ve mini oyun istatistiklerinizi tarayıcı yerel depolama alanında hatırlamak), site trafiğini anonim olarak analiz etmek ve reklam hizmetlerini sunmak amacıyla çerezler (cookies) kullanılabilmektedir.
           </p>
           <ul className="list-disc pl-5 space-y-1.5 text-slate-600 dark:text-slate-400">
             <li>

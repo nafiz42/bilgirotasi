@@ -105,6 +105,14 @@ export default function Footer() {
                   Tüm Araçları Gör &rarr;
                 </Link>
               </li>
+              <li>
+                <Link
+                  href="/oyunlar"
+                  className="font-semibold text-blue-600 dark:text-blue-400 hover:underline transition-colors"
+                >
+                  Mini Oyunlar &rarr;
+                </Link>
+              </li>
             </ul>
           </div>
 

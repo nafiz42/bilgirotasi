@@ -16,7 +16,8 @@ import {
   Lightbulb,
   Sparkles,
   Calculator,
-  Flame
+  Flame,
+  Puzzle
 } from 'lucide-react';
 import { categories } from '@/data/categories';
 import ThemeToggle from '@/components/ThemeToggle';
@@ -123,6 +124,17 @@ export default function Header() {
               >
                 <Calculator className="w-3.5 h-3.5" />
                 Hesaplama Araçları
+              </Link>
+
+              <Link
+                href="/oyunlar"
+                className={`px-3 py-1.5 rounded-lg text-xs font-medium transition-colors ${
+                  pathname.startsWith('/oyunlar')
+                    ? 'text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-950/40 font-semibold'
+                    : 'text-slate-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 hover:bg-slate-100/50 dark:hover:bg-slate-800/50'
+                }`}
+              >
+                Oyunlar
               </Link>
 
               <Link
@@ -252,6 +264,14 @@ export default function Header() {
               >
                 <Calculator className="w-4 h-4" />
                 <span>Hesaplama Araçları</span>
+              </Link>
+              <Link
+                href="/oyunlar"
+                onClick={() => setMobileMenuOpen(false)}
+                className="flex items-center gap-2 px-3 py-2 rounded-xl text-sm font-semibold text-slate-800 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800"
+              >
+                <Puzzle className="w-4 h-4" />
+                <span>Mini Oyunlar</span>
               </Link>
               <div className="pt-2 pb-1 px-3 text-[11px] font-bold tracking-wider uppercase text-slate-400">
                 Kategoriler

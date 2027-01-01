@@ -2,6 +2,7 @@ import { MetadataRoute } from 'next';
 import { posts } from '@/data/posts';
 import { categories } from '@/data/categories';
 import { tools } from '@/data/tools';
+import { games } from '@/data/games';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://www.bilgirotasi.tr';
@@ -64,6 +65,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.9
   }));
 
+  // Mini Game Pages
+  const gamePages: MetadataRoute.Sitemap = [
+    { path: '/oyunlar', updatedAt: games[0].updatedAt },
+    ...games.map((game) => ({ path: `/oyunlar/${game.slug}`, updatedAt: game.updatedAt }))
+  ].map(({ path, updatedAt }) => ({
+    url: `${baseUrl}${path}`,
+    lastModified: new Date(updatedAt),
+    changeFrequency: 'monthly',
+    priority: 0.7
+  }));
+
   // 3. Category Pages
   const categoryPages: MetadataRoute.Sitemap = categories.map((cat) => ({
     url: `${baseUrl}/kategori/${cat.slug}`,
@@ -80,5 +92,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8
   }));
 
-  return [...staticPages, ...toolPages, ...categoryPages, ...postPages];
+  return [...staticPages, ...toolPages, ...gamePages, ...categoryPages, ...postPages];
 }
