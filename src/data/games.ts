@@ -197,14 +197,14 @@ export const games: GameItem[] = [
     title: 'Kaşif: Ormanda Hayatta Kalma ve Ev Yapma Oyunu',
     shortTitle: 'Kaşif',
     description:
-      'Karanlık bir ormanda birinci şahıs hayatta kalma oyunu: ağaç devirin, kulübe yapın, köpek ve kedi sahiplenin, patronlarla savaşın. Tarayıcıda ücretsiz ve üyeliksiz.',
+      'Karanlık bir ormanda birinci şahıs hayatta kalma oyunu: ağaç devirin, kampınızı çitle çevirin, köpek ve kedi sahiplenin, patronlarla savaşın. Tarayıcıda ücretsiz ve üyeliksiz.',
     lead: 'Ormana kendi gözünüzden bakın: ağaçları devirip kütükleri omzunuzda taşıyın, kulübenizi yapın ve karanlıkta sizi izleyen Gözcülere karşı ateşinizi canlı tutun.',
     duration: '10–20 dakika',
     updatedAt: '2027-01-02',
     howTo: [
       '“Oyna” düğmesine basın ve oyun yüklenince “Misafir olarak oyna”yı seçin.',
-      'Bilgisayarda WASD ile yürüyün, fareyle bakın, Shift’i basılı tutarak koşun, sol tıkla vurun. E tuşu eşya toplar ve inşaata malzeme koyar.',
-      'Telefonda ekranı yatay tutun. Sol taraftaki kolla yürüyün, ekranın boş yerinde parmağınızı kaydırarak çevreye bakın; “Vur”, “Koş” ve “Işık” düğmeleri sağdadır.',
+      'Bilgisayarda WASD ile yürüyün, fareyle bakın, Shift’i basılı tutarak koşun, boşluk tuşuyla zıplayın, sol tıkla vurun. E tuşu eşya toplar ve inşaata malzeme koyar.',
+      'Telefonda ekranı yatay tutun. Sol taraftaki kolla yürüyün, ekranın boş yerinde parmağınızı kaydırarak çevreye bakın; “Vur”, “Koş”, “Zıpla” ve “Işık” düğmeleri sağdadır.',
       'B tuşuyla veya “İnşa” düğmesiyle bir yapı seçin. Şablon yeşilken vurarak yerleştirin, sonra yanına malzeme taşıyın. R veya “Çevir” şablonu döndürür, G veya “Vazgeç” kapatır.',
       'Hava kararınca F tuşuyla veya “Işık” düğmesiyle ışığınızı yakın. Esc veya “II” düğmesi oyunu duraklatır.',
       'Q tuşu yükseltmeleri, I tuşu çantayı, M tuşu büyük haritayı açar. Telefonda sağ üstteki haritaya dokunmanız yeterlidir.'
@@ -228,12 +228,29 @@ export const games: GameItem[] = [
           'Küçük barınak: 4 kütük ve 4 sopa. Kulübeden ucuzdur, içinde uyunur',
           'Büyük ateş: 10 taş ve 3 kütük. İki kat uzun yanar, Gözcüleri daha uzakta tutar',
           'Kazık tuzak: 8 sopa. Üstüne basan Gözcüyü yaralar',
-          'Su toplayıcı: 6 taş ve 3 sopa. Kampta su biriktirir'
+          'Su toplayıcı: 6 taş ve 3 sopa. Kampta su biriktirir',
+          'Çit: parça başına 3 sopa. Kampın kenarına kendiliğinden oturur',
+          'Çit kapısı: 4 sopa. Açılıp kapanır, açıkken yaratıklar da girer',
+          'Eşya sandığı: 6 sopa ve 2 taş. 150 eşya saklar'
+        ]
+      },
+      {
+        heading: 'Kamp nasıl çitle korunur?',
+        paragraphs: [
+          'Kamp alanı karedir. Dört kenarını çit ve kapıyla kapatırsanız yaratıklar içeri giremez, önce çiti kırmaları gerekir. Yeşil balçık bir parçayı yaklaşık 17, gece balçığı 7 saniyede kırar.',
+          'Hasarlı çitin yanına gidip E tuşuna basarsanız sopayla onarırsınız. Dışarı çıkarken kapıyı kapatmayı unutmayın.'
+        ]
+      },
+      {
+        heading: 'Çantaya ne kadar eşya sığar?',
+        paragraphs: [
+          'Çanta 40 eşya alır ve dolunca yerden yeni eşya toplayamazsınız. Altın, kılıç ve matara yer kaplamaz.',
+          'Fazla malzemeyi kampa kurduğunuz eşya sandığına koyabilir, Büyük çanta yükseltmesiyle sınırı seviye başına 15 artırabilirsiniz.'
         ]
       },
       {
         heading: 'Hangi yaratıklar ve patronlar var?',
-        paragraphs: ['Yaratıklar yenilince altın düşürür. Altınla sekiz farklı yükseltme alınır ve kılıç yapılır. Bayılırsanız altınınızın dörtte biri düşer.'],
+        paragraphs: ['Yaratıklar yenilince altın düşürür. Altınla dokuz farklı yükseltme alınır ve kılıç yapılır. Bayılırsanız altınınızın dörtte biri düşer.'],
         bullets: [
           'Yeşil balçık: yavaştır, 10 altın düşürür',
           'Gece balçığı: yalnızca gece çıkar, 15 altın düşürür',
@@ -290,7 +307,8 @@ export const games: GameItem[] = [
           'Ek kalp: seviye başına bir kalp, en çok 3 seviye',
           'Nefes ve Tok karın: daha geç yorulur, daha geç acıkırsınız',
           'Sıcak giysi: soğukta daha geç üşürsünüz',
-          'Güçlü omuz: seviye başına bir kütük fazla taşırsınız'
+          'Güçlü omuz: seviye başına bir kütük fazla taşırsınız',
+          'Büyük çanta: seviye başına 15 eşya fazla taşırsınız, en çok 5 seviye'
         ]
       }
     ],

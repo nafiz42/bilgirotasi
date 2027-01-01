@@ -105,7 +105,7 @@ export default function KasifGame() {
       </div>
 
       <div className="flex flex-wrap items-center justify-between gap-3 text-sm text-slate-600 dark:text-slate-300">
-        <p>Bilgisayarda klavyeyle, telefonda ekrandaki kontrollerle oynanır. Telefonu yatay tutun; oyun yaklaşık 20 MB indirir.</p>
+        <p>Bilgisayarda klavyeyle, telefonda ekrandaki kontrollerle oynanır. Telefonu yatay tutun; oyun yaklaşık 30 MB indirir.</p>
         {started && (
           <button
             type="button"
