@@ -3,8 +3,8 @@ import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
 
 export const metadata: Metadata = {
-  title: 'Kaşif Mobil Oyunu Gizlilik Politikası',
-  description: 'Kaşif: Karanlık Orman oyununun Android ve iPhone sürümünde hangi verilerin nerede tutulduğunu açıklar.',
+  title: 'Kaşif: Forest Survivor Gizlilik Politikası',
+  description: 'Kaşif: Forest Survivor oyununun Android ve iPhone sürümünde hangi verilerin nerede tutulduğunu açıklar.',
   alternates: { canonical: '/oyunlar/kasif/gizlilik' }
 };
 
@@ -12,7 +12,7 @@ const sections: { heading: string; paragraphs: string[] }[] = [
   {
     heading: 'Hangi veriler toplanıyor?',
     paragraphs: [
-      'Kaşif: Karanlık Orman kişisel veri toplamaz. Üyelik istemez; adınızı, e-posta adresinizi, konumunuzu, rehberinizi, kameranızı veya mikrofonunuzu kullanmaz.',
+      'Kaşif: Forest Survivor kişisel veri toplamaz. Üyelik istemez; adınızı, e-posta adresinizi, konumunuzu, rehberinizi, kameranızı veya mikrofonunuzu kullanmaz.',
       'Oyunda reklam, uygulama içi satın alma, sohbet ve kullanım takibi yapan bir araç yoktur.'
     ]
   },
@@ -50,7 +50,7 @@ export default function KasifPrivacyPage() {
         items={[{ label: 'Mini Oyunlar', href: '/oyunlar' }, { label: 'Kaşif', href: '/oyunlar/kasif' }, { label: 'Gizlilik' }]}
       />
       <header className="space-y-2">
-        <h1 className="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white">Kaşif Mobil Oyunu Gizlilik Politikası</h1>
+        <h1 className="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white">Kaşif: Forest Survivor Gizlilik Politikası</h1>
         <p className="text-sm text-slate-600 dark:text-slate-400">Son güncelleme: 2 Ocak 2027. Android ve iPhone uygulaması için geçerlidir.</p>
       </header>
       {sections.map((s) => (

@@ -194,7 +194,7 @@ export const games: GameItem[] = [
   },
   {
     slug: 'kasif',
-    title: 'Kaşif: Ormanda Hayatta Kalma ve Ev Yapma Oyunu',
+    title: 'Kaşif: Forest Survivor, Ormanda Hayatta Kalma Oyunu',
     shortTitle: 'Kaşif',
     description:
       'Karanlık bir ormanda birinci şahıs hayatta kalma oyunu: ağaç devirin, kampınızı çitle çevirin, köpek ve kedi sahiplenin, patronlarla savaşın. Tarayıcıda ücretsiz ve üyeliksiz.',
